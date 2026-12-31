@@ -1,0 +1,70 @@
+% Each switch independently selects a final vector figure or a self-contained
+% data table.  Never show a placeholder for absent artwork.
+\newif\ifhasmodel
+\newif\ifhascontrol
+\IfFileExists{figures/fig1.pdf}{\hasmodeltrue}{\hasmodelfalse}
+\IfFileExists{figures/fig2.pdf}{\hascontroltrue}{\hascontrolfalse}
+\newcommand{\modelref}{\ifhasmodel Fig.~\ref{fig:model}\else Table~\ref{tab:model}\fi}
+\newcommand{\controlref}{\ifhascontrol Fig.~\ref{fig:control}\else Table~\ref{tab:control}\fi}
+
+\newcommand{\modeldisplay}{%
+\ifhasmodel
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figures/fig1.pdf}
+\caption{\label{fig:model}An isolated flat band at the minimum hopping range for $E=-3$.
+(a) Each mark denotes one unit hopping from the first site type in the row label
+to the second at cell displacement $d$.
+(b) Nonzero amplitudes of one compact eigenstate, in units of $1/\sqrt{6}$.
+(c) The two Bloch energies in units of $J$. The direct gap reaches its minimum
+at the zone edge. Only $0\leq k\leq\pi$ is shown since the energies are even.}
+\end{figure}
+\else
+\begin{table}[t]
+\caption{\label{tab:model}Range-seven chain. Each displacement $d$ connects a source
+in cell $x$ to a target in $x+d$ with amplitude $J$. The last two rows give
+the cell indices supporting one normalized eigenstate.}
+\begin{ruledtabular}
+\begin{tabular}{lc}
+Hopping & Cell displacements $d$\\
+\hline
+$A\to A$ & $-4,-3,-1,1,3,4$\\
+$B\to B$ & $-7,-5,-2,2,5,7$\\
+$A\to B$ & $-7,-6,-3,-2,-1,0,1,2,4$\\
+$B\to A$ & $-4,-2,-1,0,1,2,3,6,7$\\
+\hline
+Amplitude & Cell indices $x$\\
+\hline
+$\psi_A=+1/\sqrt{6}$ & $0,2,7$\\
+$\psi_B=-1/\sqrt{6}$ & $0,1,4$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\fi}
+
+\newcommand{\controldisplay}{%
+\ifhascontrol
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figures/fig2.pdf}
+\caption{\label{fig:control}Band contact at fixed coordination and range.
+(a) Direct gaps for $P_m=\{0,1,m\}$ and $Q=\{0,2,10\}$.
+At $k=2\pi/3$, the gap is $3$ for $m=4$ and zero for $m=5$.
+(b) On a ring of $L$ cells, $D_5$ counts eigenstates at $-3$ and $T_5$ is the
+rank of the translates of the specified compact state. The deviations from
+$L$ are opposite at multiples of three. For $m=4$ both deviations vanish.}
+\end{figure}
+\else
+\begin{table}[t]
+\caption{\label{tab:control}Two chains with degree 15 and range 10. The first five
+columns after $m$ give the direct gap $\Delta_m(k)$ at the indicated
+$k/\pi$. The last two columns give the dimension at $-3$ and the rank of the
+translated compact states for a ring of $L=30$ cells.}
+\begin{ruledtabular}
+\begin{tabular}{cccccccc}
+$m$ & $0$ & $1/3$ & $1/2$ & $2/3$ & $1$ & $D_m$ & $T_m$\\
+\hline
+$4$ & $18$ & $1$ & $6$ & $3$ & $10$ & $30$ & $30$\\
+$5$ & $18$ & $4$ & $6$ & $0$ & $10$ & $32$ & $28$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\fi}

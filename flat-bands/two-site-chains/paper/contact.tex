@@ -1,0 +1,24 @@
+\textit{Isolating the flat band.---}For every $n\geq2$, minimum coordination is compatible with a positive gap. Keep the marks $P$ of Eq.~\eqref{eq:family} and take $Q=DP$ for an integer $D>\max P$. All positive differences in $Q$ exceed those in $P$, so the degree and connectivity are unchanged. The gap can vanish only if $p(z)$ and $p(z^D)$ have a common zero on the unit circle.
+
+List the zeros of $p$ on the unit circle as $\zeta_1,\ldots,\zeta_t$. There are finitely many since $p(1)=n$. Choose an open arc around 1 free of roots. Partition the circle into finitely many arcs so short that the quotient of two points in any one arc belongs to the root-free arc. For infinitely many positive integers $j$, the tuples $(\zeta_1^j,\ldots,\zeta_t^j)$ lie in the same product of arcs. Choose two such indices whose difference $D$ exceeds $\max P$. Every $\zeta_i^D$ then lies in the root-free arc. Thus $\Delta$ is positive everywhere and has a positive minimum by compactness. This choice may require a larger range than the quadratic bound obtained separately above.
+
+\textit{Changing the gap at fixed range.---}To isolate the effect of bond placement, keep $Q=\{0,2,10\}$ fixed and change just one mark of $P_m=\{0,1,m\}$ from $m=4$ to $m=5$. This move rewires several bonds. The positive differences in $Q$ are $2,8,10$, disjoint from both $\{1,3,4\}$ and $\{1,4,5\}$. Both graphs are connected, have coordination 15 and range 10, and have an exact flat band at $-3$.
+
+\controldisplay
+Let $\Delta_m$ denote the direct gap in Eq.~\eqref{eq:bands} for these chains (\controlref). Three unit complex numbers including 1 sum to zero only if the other two are the two distinct primitive cube roots of unity. Thus $1+z+z^4$ cannot vanish on the circle, since $z^3=1$ would imply $z^4=z$. Continuity gives a strictly positive minimum for $\Delta_4$. For $m=5$, both $1+z+z^5$ and $1+z^2+z^{10}$ vanish at the two primitive cube roots, and there are no other common zeros. With $k_\star=\pm2\pi/3$,
+\begin{equation}
+ \Delta_5(k_\star+\kappa)=105\kappa^2+O(\kappa^3).
+ \label{eq:contact}
+\end{equation}
+To compute the curvature, expand the two squared moduli as $\Delta_5=6+2\sum_{d\in S}\cos(dk)$, where the positive displacements are $S=\{1,2,4,5,8,10\}$. The linear term vanishes at a minimum and $\cos(dk_\star)=-1/2$ for every $d\in S$. The quadratic coefficient is $\sum_{d\in S}d^2/2$.
+
+This contact has a finite-size signature. On a periodic ring of $L>20$ cells let $D_m$ be the dimension of the eigenspace at $-3$ and $T_m$ the rank of the $L$ translates of Eq.~\eqref{eq:cls}. The length restriction keeps the bonds distinct on the ring. A discrete Fourier transform in the translation index separates the allowed momenta $2\pi j/L$. At each such momentum, a nonzero $v$ gives one eigenstate at $-3$ and the translated states span that line. At a common zero the entire two-dimensional block lies at $-3$, while the Fourier transform of the chosen compact state vanishes. Let $\chi_L=1$ when $3$ divides $L$ and zero otherwise. It follows that
+\begin{align}
+ D_4&=T_4=L,\notag\\
+ D_5&=L+2\chi_L,\qquad
+ T_5=L-2\chi_L.
+ \label{eq:ring}
+\end{align}
+Rings with $3\mid L$ sample both contacts. The eigenspace then gains two dimensions while the translated states lose two. The loss of rank concerns this particular generator. It does not imply a singular one-dimensional flat band in the sense of Ref.~\cite{Rhim2019}.
+
+\textit{Outlook.---}A prescribed flat-band energy constrains both the number and the reach of the bonds when hopping strengths cannot be tuned. The mean coordination bound is exact for every $n\geq2$. At $n=3$ the shortest realization also has a nonzero isolation gap. For larger $n$, how large can the gap be at the minimum coordination and a specified range? The two range-ten chains show why a count of bonds alone cannot answer this question. The construction leaves open whether a positive flat-band energy is possible in this class.

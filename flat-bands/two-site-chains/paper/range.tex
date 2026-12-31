@@ -1,0 +1,30 @@
+\textit{Hopping range.---}Define the range $R$ as the largest absolute cell displacement of a bond. The same-sublattice displacements alone give
+\begin{equation}
+ 2R\geq|\AAset\cup\BBset|=a+b-s\geq 2n(n-1)+s .
+ \label{eq:range}
+\end{equation}
+The last inequality follows from $a+b+2n\geq 2c$ and Eq.~\eqref{eq:counts}. A relabeling of the cell containing the $B$ site changes the cross-sublattice shifts but leaves this lower bound intact.
+
+The smallest possible range grows quadratically with $n$, even at minimum coordination. A construction of Chee \textit{et al.}~\cite{Chee2010} gives two sets of $n$ marks with the required distinct differences, each starting at zero and contained in $[0,(2n-1)u]$, where $u$ is the smallest prime power at least $2n-1$. One can take a power of two to bound $u<2(2n-1)$. Divide all marks by their joint greatest common divisor. The range cannot increase, and the resulting same-sublattice shifts generate $\mathbb Z$. The zero cross shift lets a path switch sublattices to use any generator. This gives a connected chain of range $O(n^2)$, shorter asymptotically than the elementary family~\eqref{eq:family}.
+
+A parity obstruction sharpens Eq.~\eqref{eq:range} for $n\equiv3\pmod 4$. Suppose that all same-sublattice shifts have magnitude at most $r=n(n-1)$. Applying the counting argument to these shifts forces $s=0$ and $a=b=r$. Their union exhausts $\{\pm1,\ldots,\pm r\}$. Since $r$ is even, $f(-1)+g(-1)=0$. Write $F=f(-1)$. Odd displacements in $\AAset$ occur in opposite pairs, so $F\equiv a\equiv2\pmod4$. Equation~\eqref{eq:det} at the Brillouin-zone edge now requires
+\begin{equation}
+ h(-1)^2=n^2-F^2\equiv 5\pmod 8 .
+ \label{eq:parity}
+\end{equation}
+An integer square cannot have this residue. Hence at least one same-sublattice bond must span $n(n-1)+1$ cells or more. This exclusion holds for every chain in the model, including chains outside the construction~\eqref{eq:sets}.
+
+\modeldisplay
+\textit{Minimum range at $-3$.---}For $n=3$ at least one bond must span seven cells or more. The choice
+\begin{equation}
+ P=\{0,1,4\},\qquad Q=\{0,2,7\}
+ \label{eq:short}
+\end{equation}
+attains it (\modelref). The positive differences are $\{1,3,4\}$ and $\{2,5,7\}$. All nine cross shifts lie between $-7$ and $4$. Both sites have six neighbors of their own type and nine of the other type. The compact state has just six nonzero amplitudes.
+
+The gap follows from a second difference identity. The positive differences of the four marks $\{0,4,5,7\}$ are exactly the six positive shifts listed above, each once. Thus the nonconstant Fourier coefficients of $\Delta$ are those of a single squared modulus. Their constant terms differ by $6-4=2$, giving
+\begin{equation}
+ \Delta(k)=2+\left|1+z^4+z^5+z^7\right|^2 .
+ \label{eq:gap}
+\end{equation}
+The modulus vanishes at $z=-1$. The flat band is therefore separated by exactly $2J$ from the bottom of the dispersive band, whose energy rises to $15J$ at $k=0$.

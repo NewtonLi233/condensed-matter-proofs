@@ -1,0 +1,36 @@
+{
+  "python": "3.14.5",
+  "matplotlib": "3.10.9",
+  "numpy": "2.4.6",
+  "largest_difference_from_formulas": {
+    "Delta_short": 1.0658141036401503e-14,
+    "Delta_4": 1.0658141036401503e-14,
+    "Delta_5": 8.881784197001252e-15,
+    "E_plus_short": 1.0658141036401503e-14,
+    "E_flat": 0.0
+  },
+  "fig1": {
+    "page_pt": [
+      243.78,
+      283.46
+    ],
+    "page_mm": [
+      86.0,
+      100.0
+    ],
+    "panel_edge_spread_pt": 0.0,
+    "overlaps": []
+  },
+  "fig2": {
+    "page_pt": [
+      243.78,
+      255.12
+    ],
+    "page_mm": [
+      86.0,
+      90.0
+    ],
+    "panel_edge_spread_pt": 0.0,
+    "overlaps": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "momenta": 3601,
+  "models": [
+    "short",
+    "m4",
+    "m5"
+  ],
+  "max_abs_error": 1.2434497875801753e-14,
+  "ring_matrices": 32,
+  "rank_method": "exact integer row elimination",
+  "anchors_k_over_pi": [
+    "0",
+    "1/3",
+    "1/2",
+    "2/3",
+    "1"
+  ],
+  "sha256": {
+    "bands.csv": "ab10a04e6029acfedd1e1978b4f82ce5b00f8f6e7556c0976b720ffda97c45d6",
+    "fig1_state.csv": "0b829fa2f25ed5de549287e3884b631fe03c1b61e8993be072d6785d83c7de56",
+    "hoppings.csv": "7fe87ee0d854344ad540bafe25037d02fbf56faafd95512558d0c86c9ea6928a",
+    "rings.csv": "5e8dbe007e45eee480be3285b5faec777ad01f316a21ad34475e2d9d507af588"
+  }
+}

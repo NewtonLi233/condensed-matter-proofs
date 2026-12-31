@@ -1,0 +1,361 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "checked_utc": "2026-12-31T05:01:19.550563+00:00",
+  "platform": "win32",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "flags": [
+    "-j2",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "--root=."
+  ],
+  "sha256": {
+    "FlatBand/Basic.lean": "5307705174e87825aafb365a289b7d5dbc6f2134aff409292294d71a56d86418",
+    "FlatBand/Graph.lean": "5e8177ad627ed212e01cc6ddcca72a591d4348f633de44579b688760aa98ad39",
+    "FlatBand/Rulers.lean": "b76f20889ed8e9d96d429d0159a8a8cb4b83f321121412c537cb6fd52b5eba17",
+    "FlatBand/Compact.lean": "b610c2ba8e4f3216d3aed1880e90686e534cdf53db50afef0d87a1aae0279942",
+    "FlatBand/Lower.lean": "90c39cab356abe6be92eec8032c4eac95c3dc52f07fdb256cf0999e3d62b7162",
+    "FlatBand/Bloch.lean": "23200171bcd125cc3c0b28e807cb1a4b8fc8e79038d0ad6e0ec7646d36b18f70",
+    "FlatBand/Gap.lean": "695886fe12294d0cea19798b1e24bfe8913a1682674bab13ce4865074b3d4f95",
+    "FlatBand/Radius.lean": "0e4ee4c73c06e5a5ccd703312c52b473c322795ee22483e359b8e554a3192579",
+    "FlatBand.lean": "b9d34803727ec549eb572f3ff1db0edf37c968e6fe7501c310a8cbc0d137bb42",
+    "Comparison.lean": "8e7f9c2499e2b97ec488b5f75db9564d9503039edc6030db8da20a36f2398f1f"
+  },
+  "axioms": {
+    "FlatBand.mem_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.mem_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.inside_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.inside_rev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.cell_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FlatBand.valid_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.small_residue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FlatBand.longP_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FlatBand.longP_ruler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.longQ_ruler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.long_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.pulses_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.pulses_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.compact_expand_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.compact_expand_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.pulse_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.compact_flip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FlatBand.compact_reverse_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.compact_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.lower_arithmetic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.lower_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.constant_extractor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.lower_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.sharp_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.sharp_lower_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.two_by_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.flat_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.poly_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.symb_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.symb_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.unit_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.bloch_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.size_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.size_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.degrees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.min_degree_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.optimal_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.beyond_three_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.example_polys": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.example_edges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.square_on_circle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.two_energies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.gap_ruler": [],
+    "FlatBand.gap_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.gap_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.gap_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.exact_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.union_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.shell_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.power_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.alternating_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.alternating_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.alternating_shell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.square_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FlatBand.not_square_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.radius_three_mod_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.radius_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.radius_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.radius_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.short_optimal_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.matched_controls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.control_spectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.control_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.four_isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.cube_root_contrast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FlatBand.touching_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "status": "PASS",
+  "base": 62,
+  "comparison": 6,
+  "seconds": 76.02
+}
