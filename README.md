@@ -32,3 +32,7 @@ Entries are grouped by topic, one folder per topic. New topics are added as new 
 - AI tools are used for searching, proving and writing. Each entry says which tool did what.
 
 Found a gap or an earlier reference? Please open an issue.
+
+## License
+
+Code, meaning the Lean and Python files, is under the [MIT License](LICENSE). Text, papers, figures and data are under [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0).
