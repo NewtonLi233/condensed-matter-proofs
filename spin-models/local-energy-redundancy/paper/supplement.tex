@@ -1,0 +1,412 @@
+% Supplemental Material. Independent REVTeX 4.2 build with pdfLaTeX and BibTeX.
+\documentclass[aps,prl,onecolumn,amsmath,amssymb,10pt,groupedaddress,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{microtype}
+\setcounter{secnumdepth}{1}
+\renewcommand{\thesection}{S\Roman{section}}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ee}{\bm e}
+\newcommand{\ff}{\bm f}
+\newcommand{\vv}{\bm v}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\cg}{C_6}
+\newcommand{\dg}{D_6}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\spc}[1]{\texttt{\small\detokenize{#1}}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\Roman{table}}
+\begin{document}
+\hypersetup{pdftitle={Supplemental Material for Geometry Controls the Redundancy of Local Energies in Lattice Spin Systems},pdfauthor={Zhiwei Li},pdfsubject={Proofs, exact integer checks and Lean theorem index}}
+\title{Supplemental Material for\texorpdfstring{\\}{ }Geometry Controls the Redundancy of Local Energies in Lattice Spin Systems}
+\author{Zhiwei Li}
+\noaffiliation
+\date{December 31, 2026}
+\maketitle
+
+\section{Physical definition and an exact finite test}
+
+Identify a local spin configuration with its subset $X$ of up sites in a finite cluster $S\subset\Z^2$. Every spin assignment is allowed. A finite group $G$ of additive lattice automorphisms preserves $S$. These maps fix the origin. Write $h=|G|$, $z=|S|$, $n_G$ for the number of local pattern orbits and $d_G$ for the dimension of the space of $G$-invariant energy displacements. The cluster specifies which sites are observed at each center. A second set $T$ will specify the region of centers used to average the energy.
+
+\subsection{The role of the constant}
+
+Let $N_i(\eta)$ count occurrences of structure label $i$ among the $V$ translated windows of a periodic sample. Each actual orbit gives one label. Under the uniform measure on all spin configurations define
+\begin{equation}
+ C_{ij}=V^{-1}\operatorname{Cov}(N_i,N_j),\qquad
+ \mu_i=V^{-1}\mathbb E N_i,\qquad
+ {\cal H}_u=\sum_i u_i N_i .
+ \label{sm:cov}
+\end{equation}
+Then $u^TCu=\operatorname{Var}({\cal H}_u)/V$. Every configuration has positive weight, so $Cu=0$ implies a constant total energy. The converse follows by taking the covariance of this constant with each $N_i$. On this kernel the linear functional $\mu^Tu$ gives the energy density. It takes the value one on the all-ones vector. Consequently
+\begin{equation}
+ \{u:{\cal H}_u\equiv0\}=\ker C\cap\ker\mu^T,\qquad
+ \dim\ker C=\dim(\ker C\cap\ker\mu^T)+1.
+ \label{sm:gauge}
+\end{equation}
+A torus that separates sites in $S$ gives $\mu_i=|\mathcal O_i|/2^z$, where $\mathcal O_i$ is a local orbit. The stronger separation condition below makes the kernel independent of the chosen size. This argument recovers Eq.~(11) of Ref.~\cite{ronceray} without an entropy expansion.
+
+\subsection{Translation classes}
+
+Set $\chi_A(X)={\bf 1}_{A\subseteq X}$ for $A\subseteq S$. The matrix $\chi_A(X)$ is triangular for an inclusion-compatible order and has unit diagonal. The coefficients in $u(X)=\sum_{A\subseteq X}c_A$ are unique, including $c_\varnothing$. Invariance is equivalent to $c_{gA}=c_A$. Such product expansions and the transfer of interactions between placements occur in zero-potential and cluster-expansion methods~\cite{gruber,derzhko,huang}. In a dual formulation, stationary marginals have equal moments on translated supports~\cite{pivato,arnesen,goldstein}. The linear equalities used here do not require that every locally consistent probability vector admit an infinite-volume extension~\cite{chazottes}.
+
+Let $\pi$ denote reduction modulo a side length $L$. Suppose $\pi$ is injective on $S-S$. If $\pi(A)+x=\pi(B)$ with $A,B\ne\varnothing$, match $a_0\in A$ with $b_0\in B$. Subtracting the anchors gives $\pi(A-a_0)=\pi(B-b_0)$. Both sets before reduction lie in $S-S$, so $B=A+b_0-a_0$. Conversely, two placements of the same support yield identical global sums by reindexing the centers. In the global monomial basis, any representative of a translation class occurs with a common positive multiplicity in the sum from each member and with zero multiplicity from other classes. The empty monomial has multiplicity $L^2$. The exact test for a displacement is
+\begin{equation}
+  \sum_{A\in Y}c_A=0\quad\text{for each translation class }Y
+  \text{ of subsets of }S.
+  \label{sm:balance}
+\end{equation}
+Necessity uses one separating torus. Sufficiency holds for every finite quotient, even when some spins coincide after projection, because the index translation is still a permutation. In particular, $S=H_r$ admits every $L\ge4r+1$ since each coordinate of a difference lies in $[-2r,2r]$. This is a sufficient threshold.
+
+\subsection{Thermodynamic interpretation}
+
+A nonzero energy density on a finite torus persists under replication on arbitrarily large multiples. Thus vanishing on every torus is equivalent to convergence of the periodic energy density to zero uniformly over configurations as the period grows. For nonperiodic configurations choose one support $A_0(Y)$ from each class and write $A=A_0([A])+v_A$, taking $v_\varnothing=0$. By Eq.~(\ref{sm:balance}), subtracting the representative monomial in each term leaves the sum unchanged. For every nonempty region $T$ of centers and every infinite configuration,
+\begin{equation}
+ \left|\frac1{|T|}\sum_{x\in T}u(\eta|_{x+S})\right|
+ \le \sum_{A\subseteq S}|c_A|\,\frac{|(T+v_A)\setminus T|}{|T|}.
+ \label{sm:boundary}
+\end{equation}
+Here $\eta|_{x+S}$ is the pattern pulled back to $S$. The two unmatched sets of centers have equal size. Each Boolean monomial lies in $[0,1]$, so the absolute difference of their sums costs at most the size of one unmatched set. At fixed $S$ the right-hand side tends to zero on every F{\o}lner sequence, uniformly even if the spin configuration changes with $T$.
+
+\section{A geometric test for all finite clusters}
+
+\subsection{Reduction to two sites}
+
+For $v\in(S-S)\setminus\{0\}$ put $K_v=S\cap(S-v)$. It suffices to test the sets $W=\{p,q\}\subseteq K_v$ with $p=q$ allowed. The condition is
+\begin{equation}
+ \exists A\subseteq K_v\ \ \forall g\in G,\ gA\ne A+v
+ \quad\Longleftrightarrow\quad
+ \exists p,q\in K_v\ \ \forall g\in G,\ g\{p,q\}\ne \{p+v,q+v\}.
+ \label{sm:pair}
+\end{equation}
+Assume that every singleton and pair has some match. The group preserves the positive definite form $Q(x)=\sum_{g\in G}[(gx)_1^2+(gx)_2^2]$, with polar inner product $\langle\cdot,\cdot\rangle_G$. Every point of $K_v$ then satisfies
+\begin{equation}
+   2\langle x,v\rangle_G=-Q(v).
+ \label{sm:line}
+\end{equation}
+If $Q(p)\ne Q(q)$, a match of the unordered pair cannot exchange the radii because $Q(w+v)=Q(w)$ for $w=p,q$. A single linear map $g$ therefore agrees with $x\mapsto x+v$ at two distinct points of the affine line~(\ref{sm:line}). It agrees everywhere on this line. If $Q$ is constant on $K_v$, a positive definite quadratic restricted to a line takes a fixed value at most twice. Every subset then has size at most two, so separate matches suffice. This proves the forward implication by contraposition. The converse takes $A=\{p,q\}$.
+
+For a given group, form the lists $K_v$ by inserting each ordered pair of distinct sites into the bucket indexed by its difference. The total list length is $z(z-1)$. After scanning singletons one needs at most one pair of unequal radii, or the sole two-point set if all radii are equal. With expected constant-time hashing this costs $O(hz^2)$ arithmetic operations and $O(z^2)$ stored lattice vectors. This is a bound for finding $M$. Bit costs depend on the input coordinates, and the exact rank calculation below can require exponentially many intersections.
+
+For Fig.~1(b) take $p=-\ee$, $q=-\ff$ and $v=\ee+\ff$. The endpoints move to $\ff$ and $\ee$. The two singleton matches use different rotations in $C_3$. Neither rotation matches the whole unordered pair. The half turn belongs to $\cg$ and matches the pair by swapping the target assignments.
+
+\subsection{From the test to the dimension}
+
+If $c_A\ne0$ in a displacement, some other placement must have a different coefficient, by Eq.~(\ref{sm:balance}). It belongs to another point-group orbit. The vector $v$ relating the two is therefore retained by Eq.~(\ref{sm:pair}). Restricting the coefficient vector to the union of the power sets of the retained overlaps is injective, proving the upper bound of the Letter.
+
+For each retained translation take a support $W$ distinguishing the placements. Every $g\in G$ supplies a site $a_g\in W$ with $ga_g\notin W+v$, because $gW$ and $W+v$ have the same size. Put $P=\{a_g:g\in G\}$ and $N=\{ga_g-v:g\in G\}$. Then $P\cap N=\varnothing$. The family
+\begin{equation}
+ \mathcal F=\{P\cup X:X\subseteq K_v\setminus(P\cup N)\}
+\end{equation}
+contains at least $2^{\max(0,|K_v|-2h)}$ supports. For all $A,B\in\mathcal F$ one has $gA\ne B+v$ for every $g$. This also excludes $gA=g'(B+v)$ by applying $(g')^{-1}$. Thus in the orbit sums of monomial differences the positive terms cannot cancel against any negative term. Choosing one representative per orbit leaves at least $|\mathcal F|/h$ independent vectors. If $0,v\in S$, the simpler requirement $0\in A,\,-v\notin A$ gives
+\begin{equation}
+ 2^{\max(0,|K_v|-2)}\le h d_G.
+ \label{sm:center}
+\end{equation}
+Positive supports then contain the center and negative supports exclude it.
+
+Let $M$ be the largest retained overlap, zero if none survive. For $z\ge1$ we have the uniform estimate
+\begin{equation}
+ -\frac{2h+\log_2h}{z}\le
+ \frac{\log_2(1+d_G)-M}{z}
+ \le\frac{1+2\log_2 z}{z}.
+ \label{sm:uniform}
+\end{equation}
+At fixed $G$ with $z\to\infty$ the two normalized sequences have identical subsequential limits, even for irregular clusters whose exponents do not converge.
+
+\subsection{A large overlap that contributes nothing}
+
+For the reflection $\gamma(x,y)=(-x-y,y)$ take $G=\{1,\gamma\}$ and the $2N$ points $(\pm1-3^j,2\cdot3^j)$ with $0\le j<N$. A horizontal shift of two matches an entire column by the same reflection. The negative shift has the analogous property. All other nonzero horizontal shifts have empty overlap. For a nonhorizontal shift, the second coordinate determines a nonzero difference $3^j-3^i$. Its sign identifies the order, its largest power-of-three divisor determines the smaller index, and the magnitude then determines the larger. At most two starting points remain. The vector $(-2,4)$ distinguishes a singleton in the bottom row and has two possible starts when $N\ge2$. Thus $M=2$ while the unfiltered overlap maximum is $N$. This gives $d_G\le4z^2$.
+
+\section{Sharp ranges of growth exponents}
+
+Use axial vectors $\ee=(1,0)$ and $\ff=(0,1)$ making an angle of $60^\circ$. The six unit vectors are
+$U=\{\pm\ee,\pm\ff,\pm(\ff-\ee)\}$. For $r\ge0$ set
+\begin{equation}
+ H_r=\{(x,y):\max(|x|,|y|,|x+y|)\le r\},\qquad
+ Z_r=|H_r|=3r(r+1)+1 .
+\end{equation}
+The size follows by summing the $2r+1-|y|$ sites of each row. A unit translation along $\ee$ loses one endpoint in every row, so $|H_r\cap(H_r-\ee)|=3r^2+r$. A general nonzero step changes at least two of the three strip coordinates. Each changed coordinate excludes an entire extreme edge of $r+1$ sites. Two different edges share at most one site. Thus every nonzero translation loses at least $2r+1$ sites. For $r\ge1$ the unit step passes the test because $0$ cannot be sent to $\ee$ by a point symmetry.
+
+\subsection{Connected lower bound}
+
+Assume that the origin belongs to $S$ and every site is reachable by nearest-neighbor steps in $S$. A spanning tree has $z-1$ edges. The number of undirected edges in direction $v$ is $|K_v|$ for a chosen sign, so the largest of the three axial overlaps is at least $\lceil(z-1)/3\rceil$. If $z>1$ and $S$ has sixfold rotation symmetry, connectivity supplies one neighbor of the origin and its rotations supply all six. Equation~(\ref{sm:center}) implies
+\begin{equation}
+ \frac{1}{h}2^{\max(0,\lceil(z-1)/3\rceil-2)}
+      \le d_G(S)\le 2^z .
+ \label{sm:conn}
+\end{equation}
+For a connected cluster containing the center and first shell, the same bound applies even if the local energy assignment has lower symmetry. If every noncentral site has a neighbor and $H_1\subseteq S$, counting directed edges instead gives a denominator of six in the ceiling.
+
+\subsection{Explicit constructions}
+
+The three straight axes satisfy $x=0$, $y=0$ or $x+y=0$. Write $A_R$ for their union inside $H_R$ and $B_k=\{0\}\cup\bigcup_{0\le j<k}5^jU$. The two constructions in the Letter are $H_r\cup A_{r+k}$ and $H_r\cup B_k$. Their symmetries include all rotations and reflections of $H_r$. Each family is nested whenever $k=k(r)$ is nondecreasing and exhausts the lattice because it includes $H_r$.
+
+For the arms, $|A_R|=6R+1$ and $H_r\cap A_{r+k}=A_r$. Hence $z=Z_r+6k$. At most one axis is parallel to a given nonzero translation. Pairs from distinct axes have at most one possible starting point for each of six ordered choices of axes. Thus $|A_R\cap(A_R-v)|\le 2R+7$. Cross terms between the core and any translate of the three axes have at most $3(2r+1)$ sites in each direction. Along $\ee$ the two extended ends contribute $2k$ additional starting points on the same row. Combining the bounds and allowing a loose additive constant gives
+\begin{equation}
+  3r^2+r+2k\le |K_{\ee}|\le \max_{v\ne0}|K_v|
+     \le 3r^2+17r+2k+14 .
+ \label{sm:arms}
+\end{equation}
+
+For the separated shells, each site apart from $0$ has the form $5^ju$ with $u\in U$. A difference has vector digits in $\{-2,-1,0,1,2\}^2$. These digits are unique by successive reduction modulo five and division by five. If two scales occur, the difference determines the two endpoint vectors up to which digit comes from the start. If just one scale occurs, a pair with both endpoints noncentral must lie on the same circle. Its start lies at the intersection of that circle with a nontrivial translate, giving at most two candidates. A zero endpoint gives at most two more. Hence $|B_k\cap(B_k-v)|\le4$ for $v\ne0$. Since the core intersection is contained in $A_r$, and a translate of the core meets the three axes in at most $3(2r+1)$ sites,
+\begin{align}
+ Z_r+6k-6r &\le z\le Z_r+6k,\notag\\
+ 3r^2+r &\le |K_{\ee}|\le \max_{v\ne0}|K_v|\le 3r^2+9r+8 .
+ \label{sm:dilute}
+\end{align}
+The last bound counts all starts in the core, then starts in the sparse part ending in the core, and finally pairs internal to the sparse part.
+
+Equations~(\ref{sm:uniform}), (\ref{sm:arms}) and (\ref{sm:dilute}) give explicit choices for every allowable limiting exponent $\rho$, in bits per site,
+\begin{align}
+ k_{\rm arm}(r)&=
+ \begin{cases}
+ r^3,&\rho=1/3,\\
+ \left\lfloor 3(1-\rho)r^2/(6\rho-2)\right\rfloor,&1/3<\rho\le1 ,
+ \end{cases}
+ \notag\\
+ k_{\rm sep}(r)&=
+ \begin{cases}
+ r^4,&\rho=0,\\
+ \left\lfloor(1-\rho)r^2/(2\rho)\right\rfloor,&0<\rho\le1 .
+ \end{cases}
+ \label{sm:schedules}
+\end{align}
+All examples work for $\cg$ and $\dg$ simultaneously. These are statements about limiting rates when a limit exists. For a fixed finite point group, Eq.~(\ref{sm:uniform}) also applies to sequences that oscillate. The separated construction has an extremely large diameter in units of the core size. It demonstrates the logical significance of a shape condition and need not model a compact physical interaction range.
+
+\section{Exact counts on the complete hexagon}
+
+\subsection{Trace identity}
+
+Let $X$ be the power set of $H_r$ and let $Y$ be its set of translation classes. The linear map $D:\R[X]\to\R[Y]$ sends a unit vector at $A$ to the unit vector at $[A]$. It is onto and equivariant. By Eq.~(\ref{sm:balance}), the displacement space in coefficient coordinates is $(\ker D)^G$. Any invariant vector in $\R[Y]$ has an invariant preimage by averaging an arbitrary preimage. Therefore
+\begin{align}
+ d_G&=|X/G|-|Y/G|=\frac1h\sum_{g\in G}\chi(g),\notag\\
+ \chi(g)&=|\Fix_X(g)|-|\Fix_Y(g)|.
+ \label{sm:trace}
+\end{align}
+The same argument applies to any finite stable cluster. The empty set contributes one to both fixed-point counts and cancels. The integer $\chi(g)$ can have either sign.
+
+The Lean proof implements this calculation with an explicit projection. Choose one representative per class, let $J$ send each class to that representative, and let $U_g$ act on coefficients by pulling back the permutation of supports. Then $DJ=I$ and
+\begin{equation}
+   P=h^{-1}\sum_{g\in G}U_g(I-JD)
+ \label{sm:proj}
+\end{equation}
+maps onto the invariant kernel and acts as the identity there. It is unnecessary for $J$ to commute with $G$. The diagonal of $U_g$ counts fixed supports. The trace of $U_gJD$ counts fixed classes since there is one selected representative per class. This proves Eq.~(\ref{sm:trace}) after conjugating by the Boolean expansion.
+
+\subsection{One representative per fixed class}
+
+Here is a discrete derivation of the counts in the Letter that avoids homology. Write
+\begin{equation}
+ R(x,y)=(-y,x+y),\qquad \sigma(x,y)=(y,x),\qquad
+ \tau=\sigma R,\quad \tau(x,y)=(x+y,-y).
+\end{equation}
+The six rotations are $R^j$, $0\le j<6$. The other six symmetries are $\sigma R^j$. Inverse rotations give the same character. Conjugation by $R$ leaves the counts invariant, so the three mirrors of each type have the same character.
+
+If a nonempty support $A$ has a fixed translation class under $g$, write $gA=A+t$. The offset $t$ is unique because no nonempty finite set has a nonzero translation period. Replacing $A$ by $A+w$ changes this offset to
+\begin{equation}
+ t'=t+(g-I)w .
+ \label{sm:change}
+\end{equation}
+A step $u$ is called feasible at $A$ if $A+u\subseteq H_r$. Table~\ref{sm:tab} gives a canonical placement rule for each symmetry. In the last column $m=3r^2+r$, $b=3r^2$ and $s=\lceil r/2\rceil$. Offsets apply to the final placement.
+
+\begin{table}[ht]
+\caption{Canonical representatives of nonempty fixed classes and their signed trace differences. The third column lists steps that must be infeasible. A dash imposes no additional restriction.}
+\label{sm:tab}
+\begin{ruledtabular}
+\begin{tabular}{c l l l}
+$g$ & Allowed offsets & Excluded steps & $\chi(g)$\\
+\hline
+$I$ & $0$ & $\ee,\ff,\ff-\ee$ & $3(2^m-1)-2(2^b-1)$\\
+$R$ & $0$ & --- & $0$\\
+$R^2$ & $0,\ee,-\ee$ & --- & $-2(2^{r^2}-1)$\\
+$R^3$ & $0,\ee,\ff,\ff-\ee$ & --- & $-3(2^{m/2}-1)$\\
+$\tau$ & $0$ & $\ee$ & $2^{m/2+r}-1$\\
+$\sigma$ & $0,\ee-\ff$ & $\ee$ & $2(2^{m/2}-1)-(2^{m/2+s}-1)$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\emph{Identity.} The possible translations of $A$ are described by three integer intervals for $w_1,w_2,w_1+w_2$, each containing zero if $A$ is already inside. Maximize $w_2$ and then $w_1$. This is the only placement admitting none of the three indicated forward steps. Indeed, if a later placement is reachable by $v$, then $v_2=0$, $v_1>0$ allows $\ee$. With $v_2>0$, one can take $\ff$ if $v_1\ge0$, and $\ff-\ee$ if $v_1<0$. In each case the three step coordinates are between zero and the corresponding coordinates of $v$.
+
+\emph{Rotations.} For $g\ne I$ a rotation, $(I-g)w_*=t$ has a unique real solution. The real placement region of $A$ is convex. The affine action $w\mapsto t+gw$ permutes this region and its orbit of zero has average $w_*$. Thus $w_*$ is feasible. Write $t=(a,b')$. The following integral choices of $w$ give the rows for the rotations,
+\begin{align}
+ R &: \quad w=(-b',a+b'),\notag\\
+ R^2 &: \quad l=\left\lfloor(a-b'+1)/3\right\rfloor,\qquad w=(l,l+b'),\notag\\
+ R^3 &: \quad w=\left(\left\lfloor(a+(b'\bmod 2))/2\right\rfloor,\ \left\lfloor b'/2\right\rfloor\right).
+ \label{sm:round}
+\end{align}
+For $R^2$ the two coordinate errors relative to $w_*$ are equal and at most $1/3$ in magnitude. For $R^3$ the two errors are at most $1/2$ in magnitude and their sum is at most $1/2$ in magnitude. All three strip coordinates thus change by strictly less than one in each case. Integer strip endpoints imply that $w$ is feasible. Equation~(\ref{sm:change}) gives precisely the offset choices in the table. For $R^2$ the first coordinate minus the second modulo three distinguishes the three offsets, and for $R^3$ the two coordinate parities distinguish the four offsets. Since $I-g$ is invertible on the plane, exactly one placement has the selected offset.
+
+\emph{Reflections.} Both satisfy $t+gt=0$. For $\tau$, write $t=(a,-2a)$ and take $w=(\lfloor a/2\rfloor,-a)$. It lies within one unit in every strip coordinate of the feasible midpoint $t/2$ and removes the offset. All other zero-offset placements differ by multiples of $\ee$. The last one along this axis has no forward $\ee$ step.
+
+For $\sigma$, write $t=(a,-a)$ and take $w=(\lfloor a/2\rfloor,-\lfloor a/2\rfloor)$. Again the midpoint ensures feasibility. The new offset is $0$ or $\ee-\ff$. Starting at offset zero, feasibility of $\ee$ is equivalent to feasibility of $\ff$ by reflection. A step by $\ff$ leads to offset $\ee-\ff$. At offset $\ee-\ff$, a step by $\ee$ returns to zero offset. Each move increases $w_1+w_2$. To check uniqueness, consider two allowed placements separated by $(u,v)$. Equation~(\ref{sm:change}) forces $u-v$ to be $0$ or $-1$ from zero offset, and $0$ or $1$ from offset $\ee-\ff$. If the sum increases, both coordinates are nonnegative. From offset zero a step by $\ff$ is then feasible, hence so is $\ee$. From offset $\ee-\ff$ a step by $\ee$ is feasible directly. Equal sums force equal placements. Exactly the last placement obeys the step restriction.
+
+\subsection{Evaluation of the six characters}
+
+Use the two overlap patches
+\begin{align}
+ E&=H_r\cap(H_r-\ee)
+   =\{(x,y):-r\le x,x+y\le r-1,\ -r\le y\le r\},\notag\\
+ F&=E\cap(H_r-\ff)=\{(x,y):-r\le x,y,x+y\le r-1\}.
+ \label{sm:patches}
+\end{align}
+There are $m$ sites in $E$. Removing its $r$ sites with $y=r$ leaves $b$ in $F$. The notation $-r\le x,y,x+y\le r-1$ imposes the bounds separately on all three quantities. If $gA=A+t$, the map $a\mapsto ga-t$ preserves $A$. The number of nonempty fixed supports of a permutation with $k$ cycles is $2^k-1$. Each cycle may be occupied or empty, excluding the all-empty choice. The maps needed here are listed in Table~\ref{sm:cycles}.
+
+\begin{table}[ht]
+\caption{Affine permutations of the intersections in Eq.~(\ref{sm:patches}). Involutions have one cycle for each fixed site and one for every two other sites.}
+\label{sm:cycles}
+\begin{ruledtabular}
+\begin{tabular}{c l c c c}
+Patch & Site permutation & Order on the lattice & Fixed sites & Cycles\\
+\hline
+$E$ & $(-x-1,-y)$ & 2 & $0$ & $m/2$\\
+$E$ & $(x+y,-y)$ & 2 & $2r$ & $m/2+r$\\
+$E$ & $(-x-y-1,y)$ & 2 & $2\lceil r/2\rceil$ & $m/2+\lceil r/2\rceil$\\
+$F$ & $(-x-y-1,x)$ & 3 & $0$ & $r^2$\\
+$F$ & $(y,x)$ & 2 & $r$ & $m/2$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+Each map preserves the displayed coordinate bounds. The edge half turn would require $2x=-1$. The parallel edge mirror fixes $y=0$. The other edge mirror fixes $2x+y=-1$, giving one point for each odd $y\in[-r,r]$. The face rotation would require $3x=-1$. The face mirror fixes $x=y$ with $-r\le 2x\le r-1$, giving exactly $r$ sites. For $r=0$ the intersections are empty and all the fixed-support counts are zero after excluding the empty set.
+
+\emph{Identity.} Every support is fixed locally. The noncanonical supports admit at least one of $\ee,\ff,\ff-\ee$. Each feasibility set has $2^m-1$ members. A support admitting both $\ee$ and $\ff-\ee$ also admits $\ff$, by the strip constraints. That intersection cancels with the triple intersection in inclusion-exclusion. The two remaining intersections each contribute $2^b-1$.
+
+\emph{Rotations.} For a sixth turn each fixed class has exactly one locally fixed support. For a third turn each of the two nonzero offsets contributes negatively. If $R^2 A=A+\ee$, applying $R^2$ again shows that $A+\ff$ fits as well. The support lies in $F$ and is fixed by the rotation in Table~\ref{sm:cycles}. The opposite offset has the same count by inversion. For a half turn the three nonzero offsets are related by rotation. Each contributes the negative of the fixed-support count of the first row of Table~\ref{sm:cycles}.
+
+\emph{Reflections.} For $\tau$ the difference counts exactly the fixed supports admitting the $\ee$ step. This is the second edge row. For $\sigma$ first count all supports of offset zero or $\ee-\ff$, and then remove those that permit $\ee$. Let $X_0,X_1$ be these offset sets and $D$ the step condition. The difference of fixed counts is
+\begin{equation}
+  \chi(\sigma)=-|X_1|+|X_0\cap D|+|X_1\cap D| .
+\end{equation}
+Rotating $\ee-\ff$ to $\ee$ identifies $X_1$ with the third edge row. Reflection exchanges the steps $\ee$ and $\ff$ on $X_0$, so $X_0\cap D$ gives the face mirror. Finally $A\mapsto -A-\ee$ is an involution exchanging $X_1\cap D$ and $X_0\cap D$. This accounts for the factor two in the last line of Table~\ref{sm:tab}.
+
+The rotation multiplicities are $1,2,2,1$ in table order. The two reflection types have multiplicity three each. With $s=\lceil r/2\rceil$ the result is
+\begin{align}
+ 6d_{\cg}&=3(2^m-2^{m/2})-2(2^b+2\cdot 2^{r^2}-3),\label{sm:c}\\
+ 12d_{\dg}&=3(2^m-2^{m/2}+2^{m/2+r}-2^{m/2+s})
+   -2(2^b+2\cdot2^{r^2}-3\cdot 2^{m/2}).
+ \label{sm:d}
+\end{align}
+The empty support cancels in Eq.~(\ref{sm:trace}), but the individual counts on $E,F$ must use nonempty supports. Omitting this restriction would lose the constant correction in Eq.~(\ref{sm:c}).
+
+\subsection{Relation to the oriented mesh argument}
+
+For a fixed nonempty shape the real placement region is an intersection of strips with integer endpoints. The mesh cut by the lines $x,y,x+y\in\Z$ (one family of lines for each form) is a triangulation of this region. A degenerate segment splits into unit edges. A point is a single vertex. Convexity makes the augmented simplicial chain complex exact. After summing over all nonempty translation classes, the augmentation maps a vertex to its shape. Hence the oriented chains fit into an exact sequence
+\begin{equation}
+ 0\longrightarrow C_2\xrightarrow{\partial_2} C_1
+ \xrightarrow{\partial_1} \ker D\longrightarrow 0 .
+\end{equation}
+The empty class adds no kernel dimension. Fixed subspaces under a finite group over $\R$ preserve exactness by averaging. In particular $\dim(\ker D)^G=\dim C_1^G-\dim C_2^G$.
+
+Represent a cell by an unordered template $B$ and its base support $A$, with vertices $A+u$, $u\in B$. For a fixed template two base supports giving the same cell would differ by a translation stabilizing $B$. Such a translation is zero. A point symmetry taking $B$ to $B+t_g$ acts on the base by $A\mapsto gA+t_g$. This explains the plus sign in the Letter. In the canonical placement test $gA=A+t$, the affine map fixing $A$ instead uses $-t$. These conventions agree at a fixed cell, where $t=-t_g$.
+
+The edge stabilizer for rotations has two elements, with orientation signs $+,-$. Adding the two mirrors contributes signs $+,-$ in the order of Table~\ref{sm:cycles}. The face stabilizer for rotations has three elements, all with positive sign. Its three mirrors have negative sign. The stabilizer average suffices because the group is transitive on types in each dimension. An invariant vector is determined by the component on a representative type, and precisely the vectors invariant under the stabilizer can be transported consistently to the other types. This gives Eqs.~(\ref{sm:c}) and (\ref{sm:d}) independently of the canonical-placement enumeration. The Lean development uses the latter enumeration.
+
+\subsection{Denominator and limiting fraction}
+
+Averaging the fixed local patterns, including the empty pattern, gives
+\begin{align}
+ 6n_{\cg}&=2^z+2\cdot2^{1+(z-1)/6}+2\cdot2^{1+(z-1)/3}+2^{(z+1)/2},\notag\\
+ 12n_{\dg}&=6n_{\cg}
+       +3\cdot2^{(z+2r+1)/2}+3\cdot2^{(z+2\lfloor r/2\rfloor+1)/2}.
+ \label{sm:local}
+\end{align}
+Nontrivial rotations fix the center. Every other site has period six, three or two according to the order of the rotation. The two mirror axes contain $2r+1$ and $2\lfloor r/2\rfloor+1$ sites. Since $b=m-r$ and $z=m+2r+1$, Eqs.~(\ref{sm:c})--(\ref{sm:local}) imply
+\begin{equation}
+ \lim_{r\to\infty}\frac{d_G}{2^m}=\frac{3}{h},\qquad
+ \lim_{r\to\infty}\frac{d_G-(3/h)2^m}{2^b}=-\frac{2}{h},\qquad
+ \lim_{r\to\infty}2^{2r+1}\frac{d_G}{n_G}=3 .
+\end{equation}
+For example, each remaining power of two has an exponent smaller than $b$ by an amount growing without bound. These are limits of exact counts, with no regression or extrapolation from small clusters.
+
+\section{Independent finite checks and shape conventions}
+
+\subsection{An integer calculation for finite clusters}
+
+The two 43-site clusters in Fig.~2 have $(r,k)=(3,1)$ for the arms and $(3,2)$ for the separated shells. Both add six sites to $H_3$. For each we computed the two fixed counts in Eq.~(\ref{sm:trace}) directly. The calculation below applies to arbitrary finite windows and uses neither the hexagonal formulas nor a numerical eigensolver.
+
+Fix a translation-compatible total order on the lattice. Normalize every nonempty support by subtracting its least site. It then contains $0$. A normalized set $A$ has a placement in $S$ if and only if
+\begin{equation}
+ 0\in A\subseteq D_p,\qquad
+ D_p=\{q-p:q\in S,\ q\ge p\}
+ \quad\text{for some }p\in S .
+\end{equation}
+Count this union of families by inclusion-exclusion. Equal intersections of domains are merged. In an intersection $D$ a fixed translation class under $g$ obeys $gA+t=A$ for a unique $t$. Since $0\in A$, one has $t\in D$. For each such $t$, decompose the map $x\mapsto gx+t$ into cycles fully contained in $D$ and paths that leave $D$. If the orbit of zero escapes, the count is zero. Otherwise, with $k$ complete cycles, the count is $2^{k-1}$ because the cycle containing zero is required. Summing over $t$ counts each normalized support once. Add the empty class separately. For the local fixed count, use the cycles of the symmetry on the entire window.
+
+We repeated this calculation ordering sites lexicographically by both $(x,y)$ and $(2x+5y,y)$. The numbers of nonzero intersection weights were 288 and 287 for the arms, and 438 and 380 for the separated shells. All fixed counts agreed. Independently, we selected the last legal placement of each support. Inclusion-exclusion over forward shifts left 82 and 227 nonzero intersection weights, respectively. All fixed counts again agreed. Table~\ref{sm:43} reports the dimensions. These finite examples were checked by integer arithmetic. The Lean evaluations cover complete hexagons.
+
+\begin{table}[ht]
+\caption{Two clusters with the same number of sites and the same local orbit counts. Here $M$ is computed by the two-site test, for which the two symmetry choices agree on these examples.}
+\label{sm:43}
+\begin{ruledtabular}
+\begin{tabular}{l r r r r r}
+Construction & $M$ & $n_{\cg}$ & $d_{\cg}$ & $n_{\dg}$ & $d_{\dg}$\\
+\hline
+Connected arms &32&1\,466\,016\,213\,760&2\,179\,267\,425&733\,026\,981\,248&1\,089\,844\,688\\
+Separated shells &30&1\,466\,016\,213\,760&505\,032\,622&733\,026\,981\,248&252\,575\,668
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+A second calculation for full hexagons normalizes supports by their separate minimum coordinates. It groups them by the exact extrema of $x,y,x+y$, excludes sets that miss any required extremum, and counts cycles of each of the twelve point symmetries. This gives all twelve character values for $0\le r\le10$. A separate enumeration of every nonempty subset for $0\le r\le2$ checks both orbit counts. The largest exhaustive case has $2^{19}-1=524\,287$ nonempty subsets. The three routes agree throughout their common range. For 851 small patch and group combinations we compared the two-site test with a search over all subsets of each overlap, covering 12\,302 nonzero translations counted across the cases. In 96 instances a pair was needed after every singleton had been matched.
+
+\subsection{Reading Table I of the source preprint}
+
+The growth question concerns increasing cluster size in Sec.~II.E of Ref.~\cite{ronceray}. The source columns in Table~\ref{sm:table} refer specifically to \href{https://arxiv.org/pdf/1908.04285\#page=4}{arXiv:1908.04285, Table I}. The complete hexagons in that table have 7 and 19 sites. For a window whose symmetry center is not a lattice site, the fixed-orientation calculation uses the affine stabilizer of the displayed window and one translate of that window per lattice site. Its linear part acts on the translation classes. An orientation sum is a different operation when some lattice rotations do not preserve the window up to translation.
+
+\begin{table}[ht]
+\caption{Comparison with the displayed shapes of the source preprint. Each entry gives $(n,d)$, with reflections identified first and proper rotations alone second. A dash marks a value or pair of values not separately printed in the source.}
+\label{sm:table}
+\begin{ruledtabular}
+\begin{tabular}{l r c c c c}
+& &\multicolumn{2}{c}{Preprint Table I}&\multicolumn{2}{c}{Fixed window with translations}\\
+Shape & $z$ & Mirrors & Proper & Mirrors & Proper\\
+\hline
+Edge &2&$(3,0)$&\textemdash&$(3,0)$&$(3,0)$\\
+Triangle &3&$(4,0)$&\textemdash&$(4,0)$&$(4,0)$\\
+Rhombus &4&$(9,2)$&$(10,\text{\textemdash})$&$(9,1)$&$(10,1)$\\
+$H_1$ &7&$(26,3)$&$(28,3)$&$(26,3)$&$(28,3)$\\
+Triangle of side three &10&$(208,20)$&$(352,37)$&$(208,20)$&$(352,37)$\\
+$H_2$ minus its six corners &13&$(828,59)$&$(1400,103)$&$(828,59)$&$(1400,103)$\\
+$H_2$ &19&$(45\,336,3504)$&$(87\,600,6753)$&$(45\,336,3504)$&$(87\,600,6753)$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+For the four-site rhombus $\{0,\ee,\ff,\ee+\ff\}$, the long diagonal, short diagonal and four external edges are distinct local pair types under the affine stabilizer with mirrors. After summing only translations, the short diagonal direction is still distinct from the two side directions. The sole redundancy relates the two singleton orbits. Summing over the three rhombus orientations also identifies the short diagonal with an edge, providing a second independent relation. This reproduces the printed nonchiral count of two. Without mirrors, the corresponding orientation sum gives three.
+
+We checked both conventions by evaluating the actual pattern counts on a $5\times5$ torus. The three oriented templates have coordinate spans at most two. All multilinear polynomials involved have degree at most four, so configurations with at most four up spins determine their coefficients by triangularity. Evaluating all $\sum_{j=0}^{4}\binom{25}{j}=15\,276$ such configurations and reducing the integer Gram matrices over the rationals gives ranks $8$ and $7$ in the nine-label convention, and ranks $9$ and $7$ in the ten-label convention. For the ten-site triangle we separately enumerated all 1024 local supports. Summing every orientation changes the two dimensions from $20,37$ to $31,64$. The preprint does not specify a single embedding prescription that resolves both comparisons. The rhombus row is therefore recorded as convention-sensitive. All rotations already preserve a complete hexagon, so the main formulas are insensitive to this distinction.
+
+\section{Formal proof and reproducibility}
+
+The root module is \spc{LEL.lean}. The project fixes Lean 4.19.0 and mathlib at the corresponding release. It defines the Hamiltonian directly, with the parameter of \spc{Torus n} equal to the side length minus one. The definitions of $\Delta_G$ and $d_G$ precede the constructions and contain no closed-form counts. The following identifiers are in namespace \spc{LEL}.
+
+\begin{table}[ht]
+\caption{Selected theorem entry points. The final row lists checks at specific radii.}
+\label{sm:lean}
+\begin{ruledtabular}
+\begin{tabular}{l l}
+Claim & Lean entry point\\
+\hline
+One separating torus and all finite quotients & \spc{single_torus_test}, \spc{null_iff_finite_quotients}\\
+Uniform limits of finite and infinite samples & \spc{null_iff_thermodynamic}, \spc{NullEnergy.foelner_uniform}\\
+Covariance and constant mode & \spc{orbit_labelGauge_dim}, \spc{orbit_covariance_nullity}\\
+Support balance and fixed counts & \spc{null_iff_balanced}, \spc{dimension_sum}\\
+Two-site criterion & \spc{distinguishes_pair_iff}, \spc{positive_iff_pair}\\
+Bounds and limiting discrepancy & \spc{pair_overlap_bounds}, \spc{pair_overlap_rate_error}\\
+Sharp rate intervals & \spc{connected_spectrum}, \spc{unrestricted_spectrum}\\
+One group at a time & \spc{one_group_connected_spectrum}, \spc{one_group_unrestricted_spectrum}\\
+Full boundary-to-volume regime & \spc{foelner_log_rate}\\
+Hexagon counts & \spc{exact_C6}, \spc{exact_D6}, \spc{structures_C6}, \spc{structures_D6}\\
+First corrections and fractions & \spc{C6_correction}, \spc{D6_correction}, \spc{C6_scaled_fraction}, \spc{D6_scaled_fraction}\\
+Concrete checks, 7 through 61 sites & \spc{row_seven}, \spc{row_nineteen}, \spc{row_thirty_seven}, \spc{row_sixty_one}
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The verifier elaborates all project modules in a new build directory and then replays the logical declarations in the Lean kernel over the imported dependencies. It checks all replayed constants for nonstandard axioms. The two symmetry conventions, the sharp intervals, and the full-hexagon formulas are proved within Lean. The oriented chain proof is an alternative mathematical argument. The finite-window comparisons and the Python implementation of the geometric test are separately checked calculations. Neither the speed of the implementation nor an assertion of publication priority is a formal theorem.
+
+\bibliography{references}
+\end{document}

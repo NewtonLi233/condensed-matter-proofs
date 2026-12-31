@@ -1,0 +1,4446 @@
+{
+  "start_utc": "2026-12-31T06:41:28+00:00",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "lean_executable_sha256": "f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c",
+  "controls": {
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "f0d27bac64d2f4c755afce27dd52340e421581238d92163d889dc3471c04f41a",
+    "lake-manifest.json": "0a2cca4e4857e6cbd667250c103f68fb96089ba20d902bb82684f84e2a64e5aa",
+    "scripts/lean.py": "3b3a9af7b04988678408a2a86ff9d28b9eb9b0f675240d79d6c13cbbfd30839f",
+    "scripts/Replay.lean": "997c2df7c39862bb593eb929242e33c9951d97673e4804d45a0f17b3edd24006",
+    "scripts/verify.py": "8fbf09a63dba417bc437b9e687ca83476d08aaa28787fed165a64c9e64655ec4"
+  },
+  "flags": [
+    "-j1",
+    "--trust=0",
+    "-DwarningAsError=true"
+  ],
+  "pins": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "external_modules": [
+    "Mathlib.Algebra.Group.Prod",
+    "Mathlib.Algebra.Order.Group.Abs",
+    "Mathlib.Algebra.Order.Group.Int",
+    "Mathlib.Algebra.Ring.Int.Defs",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecificLimits.Normed",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Prod",
+    "Mathlib.Data.Finset.SymmDiff",
+    "Mathlib.Data.Int.Interval",
+    "Mathlib.Data.Real.Archimedean",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Trace",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ],
+  "modules": {
+    "LEL.Model": {
+      "path": "LEL/Model.lean",
+      "sha256": "dcdb90dd70f5d29bdbb8a4e296fa293246aab8dccc01ff2a4e77ace8704ae6be",
+      "imports": [
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Finset.Powerset"
+      ],
+      "source_theorems": [
+        "inside",
+        "pattern_count",
+        "dimD_le",
+        "subset_sums_injective",
+        "expand_apply",
+        "expand_injective",
+        "expand_coeff"
+      ],
+      "lines": 145,
+      "seconds": 34.285,
+      "olean_sha256": "e53a75a30381de76238b6c2a9839b09514d3e1df625b6c0825d9250da4b798fb",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Translations": {
+      "path": "LEL/Translations.lean",
+      "sha256": "9bab0f3a9e020768bf8dc3a2b8b4f7e205e9b0e299ff35055ef87133f3e95648",
+      "imports": [
+        "LEL.Model"
+      ],
+      "source_theorems": [
+        "shift_zero",
+        "shift_add",
+        "Translates.refl",
+        "Translates.symm",
+        "Translates.trans",
+        "place_zero",
+        "place_shift",
+        "sum_places_eq",
+        "cast_separates",
+        "exists_separating",
+        "placement_lifts"
+      ],
+      "lines": 113,
+      "seconds": 20.52,
+      "olean_sha256": "2e999d686e81497b1f7b31243a159dcf57429f7ba1c8d32adc1abb664bab7077",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Kernel": {
+      "path": "LEL/Kernel.lean",
+      "sha256": "da936cfa926de36784511f9f099690f2b28eeb2a70b6dca60952132243741f1e",
+      "imports": [
+        "LEL.Translations"
+      ],
+      "source_theorems": [
+        "subset_window",
+        "total_expand",
+        "global_expand",
+        "globalCoeff_zero",
+        "multiplicity_pos",
+        "globalCoeff_class",
+        "balanced_of_period",
+        "sum_by_key",
+        "tkey_eq",
+        "sum_class_zero",
+        "null_of_balanced",
+        "null_iff_balanced",
+        "single_torus_test"
+      ],
+      "lines": 162,
+      "seconds": 10.625,
+      "olean_sha256": "6ea89815b134446486a8f401d1182728342ee15c0e0e591f4b9b032185c2174d",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Actions": {
+      "path": "LEL/Actions.lean",
+      "sha256": "58bf7ed82827f075f7e9bb1f220e6d5a43038c9ff7e18a7da22327ce20782909",
+      "imports": [
+        "LEL.Kernel"
+      ],
+      "source_theorems": [
+        "Stable.transform_inj",
+        "Stable.perm_val",
+        "PointGroup.comp",
+        "Translates.image",
+        "translates_image_iff",
+        "invariant_iff_perm",
+        "expand_pull",
+        "invariant_expand_iff",
+        "balanced_pull",
+        "symSum_apply",
+        "invariant_symSum",
+        "balanced_symSum",
+        "mem_delta_expand",
+        "symSum_eq"
+      ],
+      "lines": 142,
+      "seconds": 9.27,
+      "olean_sha256": "4d493daf779c1044284ba14b6cac88ced99799d86a3a9c050d26a0c669f2444c",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Projector": {
+      "path": "LEL/Projector.lean",
+      "sha256": "94b9c3c3ba43b16ee550854f27ea157ade4976b723f6168627ae5c8e6f9bae32",
+      "imports": [
+        "LEL.Actions",
+        "Mathlib.LinearAlgebra.Trace"
+      ],
+      "source_theorems": [
+        "key_nonempty",
+        "anchor_trans",
+        "anchor_eq",
+        "removeTotals_apply",
+        "removeTotals_balanced",
+        "removeTotals_id",
+        "kernelSum_mem",
+        "kernelSum_on_delta",
+        "group_card_ne_zero",
+        "kernelSum_trace"
+      ],
+      "lines": 131,
+      "seconds": 15.442,
+      "olean_sha256": "161f4f620efb5f31087d19f8ae09ea98524e32944499c57e889a2c577a7c9d50",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Character": {
+      "path": "LEL/Character.lean",
+      "sha256": "1ee7607707e344531c48d36a50c0f5b958cb1a55929f89503b2576f515407957",
+      "imports": [
+        "LEL.Projector"
+      ],
+      "source_theorems": [
+        "shape_eq",
+        "fixed_patterns_card",
+        "fixed_anchors_card",
+        "diagonal_trace",
+        "pull_trace",
+        "pulled_trace",
+        "kernelSum_decomp",
+        "dimension_sum"
+      ],
+      "lines": 120,
+      "seconds": 7.613,
+      "olean_sha256": "178f148c63e0b6d55323f844c98067283d27a75185866c7272c94b79798a251b",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Hexagon": {
+      "path": "LEL/Hexagon.lean",
+      "sha256": "fbba0780ebf59049d5d71369d3fc71e149def1d5997e53a46304d505c4c12c39",
+      "imports": [
+        "Mathlib.Algebra.Group.Prod",
+        "Mathlib.Algebra.Order.Group.Abs",
+        "Mathlib.Data.Finset.Prod",
+        "Mathlib.Data.Int.Interval",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "hex_mem",
+        "hex_mem_bounds",
+        "segment_card",
+        "corner_card",
+        "hex_card",
+        "hex_shift_card",
+        "hex_shift_le"
+      ],
+      "lines": 126,
+      "seconds": 9.382,
+      "olean_sha256": "6477c2e2a3c8689176fc30e260c173e7f30410ca79433a73a257e780e878247e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Symmetry": {
+      "path": "LEL/Symmetry.lean",
+      "sha256": "5a130dfebb35fea2ac5ed7c29005ce9d812963ba674e279e99ba9b1a90c0fbab",
+      "imports": [
+        "Mathlib.Algebra.Group.Prod",
+        "Mathlib.Algebra.Order.Group.Abs",
+        "Mathlib.Algebra.Order.Group.Int",
+        "Mathlib.Data.Finset.Card"
+      ],
+      "source_theorems": [
+        "rot60_apply",
+        "axisSwap_apply",
+        "rotN_add",
+        "rotN_six",
+        "axisSwap_square",
+        "axisSwap_rot60",
+        "mem_cSix",
+        "mem_dSix",
+        "rotN_mem_cSix",
+        "cSix_id",
+        "cSix_mul",
+        "cSix_subset_dSix",
+        "dSix_id",
+        "postRot",
+        "postSwap",
+        "dSix_mul",
+        "rot_test",
+        "mirror_test",
+        "cSix_card",
+        "dSix_card",
+        "rot_inside",
+        "swap_inside",
+        "cSix_preserves",
+        "dSix_preserves"
+      ],
+      "lines": 191,
+      "seconds": 6.359,
+      "olean_sha256": "dc5abe9b95c4da699bde3e53dc31f6afdc1be38f10d6a082a87a9cba8f77faf9",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CanonDefs": {
+      "path": "LEL/CanonDefs.lean",
+      "sha256": "f2637a8c7d2f92535165e7c7a798b5c7395a4e2001f819700dddc23b2955f90b",
+      "imports": [
+        "LEL.Translations",
+        "LEL.Hexagon",
+        "LEL.Symmetry"
+      ],
+      "source_theorems": [
+        "fits_iff",
+        "fits_shift_iff",
+        "shift_inj",
+        "image_shift",
+        "shift_image_iff",
+        "shift_fixed_iff"
+      ],
+      "lines": 92,
+      "seconds": 6.768,
+      "olean_sha256": "f5aa6b78f896db2ab81a4aaad62553f14237c9fb20d436fa39d533f294034acd",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CanonTools": {
+      "path": "LEL/CanonTools.lean",
+      "sha256": "521e355757cf9a62ac804ba59ceeb78c341637b9d18f5480d560318088634ea3",
+      "imports": [
+        "LEL.CanonDefs"
+      ],
+      "source_theorems": [
+        "forwardE",
+        "forwardF",
+        "forwardFE",
+        "shift_nonempty",
+        "canonical_from_forward",
+        "maximal",
+        "offset_fits",
+        "offset_comp",
+        "offset_involution",
+        "fits_half",
+        "fits_third",
+        "fits_E",
+        "fits_F",
+        "fits_FE"
+      ],
+      "lines": 163,
+      "seconds": 8.719,
+      "olean_sha256": "7c5a855ef78f038ff2a571e0134ce78e8acc6512bc81dfe46d8d095e024213a5",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CanonRotation": {
+      "path": "LEL/CanonRotation.lean",
+      "sha256": "400b98b3e6f66e10f9578edb22442e9c72b4bcc78cbedd70734011e3e6554e1b",
+      "imports": [
+        "LEL.CanonTools"
+      ],
+      "source_theorems": [
+        "rotTwo",
+        "rotThree",
+        "canonical_60",
+        "placed120",
+        "canonical_120",
+        "placed180",
+        "canonical_180"
+      ],
+      "lines": 113,
+      "seconds": 8.226,
+      "olean_sha256": "405217eecd5747775df048f189b89d0a016790ff127b877b38775c716dfebd10",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Canonical": {
+      "path": "LEL/Canonical.lean",
+      "sha256": "678376763317682ffd2f16e222755b36b27fdbe50b8fa159c8a5ee8a948e24cf",
+      "imports": [
+        "LEL.CanonRotation"
+      ],
+      "source_theorems": [
+        "canonical_id",
+        "axisApply",
+        "canonical_axis",
+        "mirrorFits",
+        "placedSwap",
+        "canonical_swap"
+      ],
+      "lines": 131,
+      "seconds": 7.325,
+      "olean_sha256": "31937b06ebf4a7ad0c808c75dfcda6d442441ec3ca544573934013c3e67e88f0",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CountDefs": {
+      "path": "LEL/CountDefs.lean",
+      "sha256": "48698d346bdf0691c4168a77320c72a7edfe41b6b5678b32e1d5a1258612d074",
+      "imports": [
+        "LEL.Model",
+        "LEL.Hexagon"
+      ],
+      "source_theorems": [],
+      "lines": 18,
+      "seconds": 5.92,
+      "olean_sha256": "ad823968734df54390e4b08768b7eeede281a853aa237dba1e62f1a11f11b546",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Fixed": {
+      "path": "LEL/Fixed.lean",
+      "sha256": "bda7fde96ee1be0db037cea9ee7d39e95a1ce51532fceb941a3c02b653498f5d",
+      "imports": [
+        "LEL.Model"
+      ],
+      "source_theorems": [
+        "fixedCount_empty",
+        "fixedCount_id",
+        "fixedCount_disjoint",
+        "fixedCount_cycle",
+        "fixedCount_step",
+        "fixedCount_involution",
+        "iterates_in",
+        "fixedCount_uniform",
+        "fixedCount_third"
+      ],
+      "lines": 210,
+      "seconds": 11.428,
+      "olean_sha256": "e2a9740180514cacc78fb22ef66fb0b8daa7d741f920c1cd38599de5fd7c4439",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CountBasic": {
+      "path": "LEL/CountBasic.lean",
+      "sha256": "5afd5c5c08cd51200e97cfb32ad62a21dd68f5fd261269c692cd2ebf29f7fe40",
+      "imports": [
+        "LEL.CountDefs",
+        "LEL.CanonDefs",
+        "LEL.Fixed"
+      ],
+      "source_theorems": [
+        "cnt_congr",
+        "cnt_or",
+        "cnt_none",
+        "cnt_disj",
+        "cnt_drop",
+        "cnt_fixed",
+        "cnt_subsets",
+        "cnt_bij",
+        "image_subset_hex",
+        "cnt_symm",
+        "fits_image",
+        "cnt_moved_symm",
+        "moved_fits",
+        "moved_ne",
+        "held_ne",
+        "moved_affine"
+      ],
+      "lines": 176,
+      "seconds": 11.052,
+      "olean_sha256": "80df63f26a1ac86e817488fdf116f62e3977dcf86ac1b612c240423c06c050f8",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CellCounts": {
+      "path": "LEL/CellCounts.lean",
+      "sha256": "9f726737c271b680d18aabe550716272a0ae311758f3b262a4e1d78b05c3857e",
+      "imports": [
+        "LEL.Fixed",
+        "LEL.Hexagon"
+      ],
+      "source_theorems": [
+        "edgePatch_mem",
+        "trianglePatch_mem",
+        "edgePatch_bounds",
+        "trianglePatch_bounds",
+        "edgePatch_card",
+        "trianglePatch_card",
+        "edgeHalf_preserves",
+        "edgeAxis_preserves",
+        "edgeNormal_preserves",
+        "triTurn_preserves",
+        "triMirror_preserves",
+        "edgeHalf_sq",
+        "edgeAxis_sq",
+        "edgeNormal_sq",
+        "triTurn_cube",
+        "triMirror_sq",
+        "edgeHalf_free",
+        "triTurn_free",
+        "edgeHalf_fixedSites",
+        "triTurn_fixedSites",
+        "edgeAxis_fixedSites",
+        "edgeNormal_fixedSites",
+        "triMirror_fixedSites",
+        "fixedCount_edgeHalf",
+        "fixedCount_edgeAxis",
+        "fixedCount_edgeNormal",
+        "fixedCount_triTurn",
+        "fixedCount_triMirror"
+      ],
+      "lines": 242,
+      "seconds": 13.399,
+      "olean_sha256": "796255bf3ebde3439e8418a2481030db7417f77bb75800a4e283bbdc608de5d9",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CountCells": {
+      "path": "LEL/CountCells.lean",
+      "sha256": "bdbd4430edd60fd969207f0415f8238d9290078f53e4ff48607a12cc6ac16c09",
+      "imports": [
+        "LEL.CountBasic",
+        "LEL.CellCounts"
+      ],
+      "source_theorems": [
+        "rot_mem",
+        "swap_mem",
+        "edge_iff",
+        "triangle_iff",
+        "cnt_edge",
+        "cnt_triangle",
+        "cnt_edge_move",
+        "cnt_half",
+        "cnt_axis",
+        "cnt_normal",
+        "cnt_turn",
+        "cnt_mirror",
+        "cnt_other_mirror"
+      ],
+      "lines": 145,
+      "seconds": 9.133,
+      "olean_sha256": "5d731b0a4e697abb6a45f5466d9a283297bf57cb9b68e329b8715eae93cb0a76",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.CountFinal": {
+      "path": "LEL/CountFinal.lean",
+      "sha256": "ba9da8e5635e6e336c7cbcc63905e068382c6d3f5f589d10be0fa1fbe7827b88",
+      "imports": [
+        "LEL.CountCells"
+      ],
+      "source_theorems": [
+        "middle_step",
+        "next_direction",
+        "diff_id",
+        "diff_60",
+        "diff_120",
+        "diff_180",
+        "diff_axis",
+        "diff_swap"
+      ],
+      "lines": 161,
+      "seconds": 7.409,
+      "olean_sha256": "1bfc8d82a0007e1a4fd32eb1ff48edd156de693492c47610078a813b4d4d312b",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.GroupSum": {
+      "path": "LEL/GroupSum.lean",
+      "sha256": "495f64fce1abe931532a5966bb30bbbf21b151a9bd347de59777514542b0c0de",
+      "imports": [
+        "LEL.Model",
+        "LEL.Symmetry"
+      ],
+      "source_theorems": [
+        "sumRotations",
+        "opposite_turns",
+        "groupSumC",
+        "reflected_step",
+        "sumMirrors",
+        "groupSumD"
+      ],
+      "lines": 88,
+      "seconds": 7.326,
+      "olean_sha256": "6f012111f3737fcbec9cef3a81010d226184d51059acf8620f5e75536273c8c9",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Reduction": {
+      "path": "LEL/Reduction.lean",
+      "sha256": "9e64f9b5fece21dad2ed79a8d03948d670cba87fae265e85e18b8e233e935cd8",
+      "imports": [
+        "LEL.Character",
+        "LEL.Canonical",
+        "LEL.CountFinal",
+        "LEL.GroupSum"
+      ],
+      "source_theorems": [
+        "image_undo",
+        "image_redo",
+        "character_inverse",
+        "rotate_shape",
+        "rotateShape_injective",
+        "character_conjugate",
+        "hex_character_conj",
+        "loc_count",
+        "shape_empty_iff",
+        "shape_canonical",
+        "char_canonical"
+      ],
+      "lines": 175,
+      "seconds": 10.696,
+      "olean_sha256": "13050655e5d835d8be11406c95fe8a1848b6911dd4ce7829103afb9c43e5f473",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Upper": {
+      "path": "LEL/Upper.lean",
+      "sha256": "3f3cdf4981c754262eea86f633b591537a379d4ebac8b2838f08a16a955d28cf",
+      "imports": [
+        "LEL.Kernel"
+      ],
+      "source_theorems": [
+        "mem_mobile",
+        "zero_outside_mobile",
+        "mobile_card_bound",
+        "coeff_balanced",
+        "restrictMobile_injective",
+        "dimD_le_overlap"
+      ],
+      "lines": 108,
+      "seconds": 7.152,
+      "olean_sha256": "1679bb4f0d677bcbbea7deb752540e8572df9b0ba7579ecf63dad0f52fc2bf22",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Lower": {
+      "path": "LEL/Lower.lean",
+      "sha256": "939336c50deada1740f4a7179b2c0d3965d503b1d1c2d14779f7cac40ea2a37a",
+      "imports": [
+        "LEL.Actions",
+        "LEL.Upper"
+      ],
+      "source_theorems": [
+        "PointGroup.orbit_eq",
+        "PointGroup.self_mem",
+        "cores_card",
+        "marked_card",
+        "marked_pair",
+        "pair_balanced",
+        "read_moved",
+        "dimD_ge_separated",
+        "dimD_ge_witnesses",
+        "dimD_ge_marked",
+        "dimD_ge_overlap"
+      ],
+      "lines": 202,
+      "seconds": 7.576,
+      "olean_sha256": "f720a3f5dc8e5f8b2b6e4ac0f2d5b512257e7c7b24f07d82755e4cbd35e220eb",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.SymmetryComplete": {
+      "path": "LEL/SymmetryComplete.lean",
+      "sha256": "41a40ffc7ae143a4b3cb5a9c10e0f028d45aadc2f11a9f15ce5e4c2dbca2de34",
+      "imports": [
+        "LEL.Symmetry"
+      ],
+      "source_theorems": [
+        "by_axes",
+        "unitHex_orbit",
+        "fixes_first_axis",
+        "dSix_of_unitTriangle",
+        "dSix_iff_unitHex",
+        "rot60_area",
+        "swap_area",
+        "cSix_preserves_axialDet",
+        "cSix_iff_unitHex_orientation",
+        "dSix_symm",
+        "cSix_symm"
+      ],
+      "lines": 147,
+      "seconds": 5.441,
+      "olean_sha256": "bef4fb9c6d898902fb83de7132c69bdf1eaccf76b1423008a8e66fa92a5f5930",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Connected": {
+      "path": "LEL/Connected.lean",
+      "sha256": "158694cbb4876e936539d626ebd4d5ffd10d4a5934fed2b2e3517144d3d59b5b",
+      "imports": [
+        "LEL.Model",
+        "LEL.Hexagon",
+        "LEL.SymmetryComplete"
+      ],
+      "source_theorems": [
+        "NN.ne_zero",
+        "NN.neg",
+        "NN.orbit",
+        "nn_card",
+        "ConnectedPatch.build",
+        "Reached.mono",
+        "connectedPatch_iff",
+        "hex_predecessor",
+        "hex_connected",
+        "starts_mono",
+        "starts_grow",
+        "bonds_grow",
+        "max_overlap",
+        "ConnectedPatch.overlap",
+        "neighbour_overlap",
+        "ConnectedPatch.contains_hex_one",
+        "ConnectedPatch.unit_overlap"
+      ],
+      "lines": 297,
+      "seconds": 8.223,
+      "olean_sha256": "d22cfcfe4308755e3850ccef5603aef01055e40cf804c62003bd075bc3b6a3c7",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Sparse": {
+      "path": "LEL/Sparse.lean",
+      "sha256": "78fe5f62ade2e9676f312278ab649ac80cd17db5359b73199cb84ac82d5255ed",
+      "imports": [
+        "LEL.Model",
+        "LEL.Symmetry"
+      ],
+      "source_theorems": [
+        "sparseUnit_card",
+        "sparseUnit_mem",
+        "quint_inj",
+        "quint_add",
+        "quint_sub",
+        "quint_not_unit",
+        "same_unit_residue",
+        "sparse_card",
+        "sparse_zero",
+        "sparse_nested",
+        "map_quint",
+        "sparse_stableD",
+        "sparse_stableC",
+        "sparseUnit_pairs",
+        "sparseUnit_overlap",
+        "quint_overlap",
+        "nonquint_overlap",
+        "sparse_shift_le",
+        "sparse_shift_eq"
+      ],
+      "lines": 212,
+      "seconds": 13.93,
+      "olean_sha256": "b24ee6a9a5c2c6fdf67ca9251d042c72e8cbc1ca3c0cf3f1a6b107c463014f56",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Growth": {
+      "path": "LEL/Growth.lean",
+      "sha256": "49ec197a65a5af2d25c41b48b5ce1348ab6f58117c0cd0b4cb8d73f62c46c903",
+      "imports": [
+        "LEL.Lower",
+        "LEL.Connected",
+        "LEL.Sparse"
+      ],
+      "source_theorems": [
+        "cGroup",
+        "dGroup",
+        "hexC",
+        "hexD",
+        "growth_connected",
+        "growth_no_isolates",
+        "connected_C6",
+        "connected_D6",
+        "hex_bounds",
+        "sparse_bound",
+        "sparse_contains",
+        "overlap_union",
+        "thin_large",
+        "thin_contains",
+        "thin_nested",
+        "thin_exhausts",
+        "thin_stableD",
+        "thin_stableC",
+        "thin_bound"
+      ],
+      "lines": 148,
+      "seconds": 12.533,
+      "olean_sha256": "a8d3b91860a6f7c5482bc7b573814237db4320f697cf28344b88a4db69846d5e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Formula": {
+      "path": "LEL/Formula.lean",
+      "sha256": "d766f3a1cb21a5af0a8b3512a06e2bb308e4df1e7b8a8ae659d7bb8f78d33caa",
+      "imports": [
+        "Mathlib.Algebra.Ring.Int.Defs"
+      ],
+      "source_theorems": [],
+      "lines": 25,
+      "seconds": 6.331,
+      "olean_sha256": "8623a684212d335954a59fb5e315f29494c6a40bb1af7e68b455ebe69046b19e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Exact": {
+      "path": "LEL/Exact.lean",
+      "sha256": "b5040bfd1ef3b1826c4d4f89a3f1ba6acb5bc86fd257254e838d02ae75a27cef",
+      "imports": [
+        "LEL.Reduction",
+        "LEL.Growth",
+        "LEL.Formula",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "same_placement",
+        "offset_placement",
+        "char_id",
+        "char_60",
+        "char_120",
+        "char_180",
+        "char_axis",
+        "char_swap",
+        "exact_C6",
+        "exact_D6",
+        "C6_integer",
+        "D6_integer"
+      ],
+      "lines": 88,
+      "seconds": 9.152,
+      "olean_sha256": "9c711945e31657c83d848d24fe03dad17ea6d0d181cedd7ecf419115bb2cc96d",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Covariance": {
+      "path": "LEL/Covariance.lean",
+      "sha256": "8b6f50776e19e92f964689a0ce1706fde0043912e546b1901679faac15d11517",
+      "imports": [
+        "LEL.Lower",
+        "Mathlib.Data.Finset.SymmDiff"
+      ],
+      "source_theorems": [
+        "exchange",
+        "mean_dot",
+        "density_dot",
+        "cov_dot",
+        "gram_zero",
+        "cov_kernel_iff",
+        "zero_iff",
+        "total_structures",
+        "null_iff_covariance",
+        "null_iff_pattern_covariance",
+        "mem_delta_iff_covariance",
+        "flip_window",
+        "window_equiprobable",
+        "structureMean_sum",
+        "structureMean_pattern",
+        "structureMean_eq_fiber",
+        "mem_labelGauge_iff",
+        "constant_mem_covariance_kernel",
+        "covariance_nullity",
+        "OrbitLabelling.pull_bijective",
+        "OrbitLabelling.nullity",
+        "structureLabels_nonempty",
+        "structureLabel_orbits",
+        "structureMean_orbit",
+        "orbit_labelGauge_dim",
+        "orbit_covariance_nullity"
+      ],
+      "lines": 455,
+      "seconds": 10.28,
+      "olean_sha256": "c837b97bc528253b284b4da2018ee5a2b8f59d3164673e714b52eb77960b8bc2",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.LocalSize": {
+      "path": "LEL/LocalSize.lean",
+      "sha256": "d8d92e7a5b831c8416880202e30ae7f4d4f215ac007c9da6ab623c973b206ced",
+      "imports": [
+        "LEL.CountDefs",
+        "LEL.Fixed",
+        "LEL.GroupSum"
+      ],
+      "source_theorems": [
+        "ev_plus_one",
+        "inverse_ev",
+        "conjugate_ev",
+        "maps_ball",
+        "maps_punctured",
+        "origin_factor",
+        "turn_iterate",
+        "turn_free",
+        "ev_divisor",
+        "axis_ball_sites",
+        "mirror_ball_sites",
+        "ev_axis",
+        "ev_mirror",
+        "local_rotations",
+        "localSumC",
+        "localSumD"
+      ],
+      "lines": 236,
+      "seconds": 8.724,
+      "olean_sha256": "d2a5e8141e27d867e1bbc49bba3d66a10f505a251c0d68f4673fe4ea5a6fa244",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Numbers": {
+      "path": "LEL/Numbers.lean",
+      "sha256": "a910da43e2619bc9ea55433de1b1cc83656dd31be81488eccfb3befc8b20f965",
+      "imports": [
+        "LEL.Exact",
+        "LEL.Covariance",
+        "LEL.LocalSize"
+      ],
+      "source_theorems": [
+        "sample_lift",
+        "invariant_lift",
+        "lift_sample",
+        "local_average_trace",
+        "local_burnside",
+        "structures_C6",
+        "structures_D6",
+        "C6_local_integer",
+        "D6_local_integer"
+      ],
+      "lines": 89,
+      "seconds": 6.445,
+      "olean_sha256": "f18867efade60287fe6079e9ded9baf397ba370484182e440e8295bfaf90113e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Asymptotics": {
+      "path": "LEL/Asymptotics.lean",
+      "sha256": "00be84f1140ed25c67a8644a29ad321bda6ada287b8efb8c17e572be205f3e25",
+      "imports": [
+        "LEL.Formula",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "half_power",
+        "negligible",
+        "rotation_numerator",
+        "dihedral_numerator",
+        "normalize_second",
+        "closedC_second",
+        "closedD_second",
+        "ratio_of_second",
+        "closedC_ratio",
+        "closedD_ratio",
+        "site_limit",
+        "exponent_ratio",
+        "log_of_ratio",
+        "closedC_log",
+        "closedD_log"
+      ],
+      "lines": 180,
+      "seconds": 11.291,
+      "olean_sha256": "4fe486ab52d6feb830e4ef7cc24b13e298e1936a113e7fd6a6580242f11a6b56",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.AsymptoticsLocal": {
+      "path": "LEL/AsymptoticsLocal.lean",
+      "sha256": "cc81689915c3e5f604b1ebec846f5876e9cbcfe5f9e7674c42d9ae88d12f5086",
+      "imports": [
+        "LEL.Asymptotics",
+        "LEL.LocalSize"
+      ],
+      "source_theorems": [
+        "local_negligible",
+        "localC_ratio",
+        "localD_ratio",
+        "localC_normalized",
+        "localD_normalized",
+        "share_of_normalized",
+        "localC_share",
+        "localD_share",
+        "fraction_of_share",
+        "localC_fraction",
+        "localD_fraction"
+      ],
+      "lines": 136,
+      "seconds": 8.559,
+      "olean_sha256": "7640efbd9b1155c0f1cffd3e339172abca360903a15bba2b97fa01d5cf588a6e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.HexResults": {
+      "path": "LEL/HexResults.lean",
+      "sha256": "d2be0e0fda6b307c9405076ad116fccb505442f587fba4a52d022a446a2f5a77",
+      "imports": [
+        "LEL.Numbers",
+        "LEL.AsymptoticsLocal"
+      ],
+      "source_theorems": [
+        "C6_limit",
+        "D6_limit",
+        "C6_correction",
+        "D6_correction",
+        "C6_exponent",
+        "D6_exponent",
+        "C6_scaled_fraction",
+        "D6_scaled_fraction",
+        "C6_fraction",
+        "D6_fraction",
+        "row_formula",
+        "row_zero",
+        "row_seven",
+        "row_nineteen",
+        "dim_thirty_seven"
+      ],
+      "lines": 82,
+      "seconds": 6.798,
+      "olean_sha256": "961f914f4d60eca6f0fed3d6d715bcd580ba497dfcc014b99a4517b9ec7fce0f",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Thermo": {
+      "path": "LEL/Thermo.lean",
+      "sha256": "78a4c63f4a707bb07aff76af87909393b129ba98901e96b6f9d329786fed9973",
+      "imports": [
+        "LEL.Kernel"
+      ],
+      "source_theorems": [
+        "average_pullback",
+        "torus_card",
+        "proj_surjective",
+        "periodMap_proj",
+        "periodMap_surjective",
+        "window_repeat",
+        "density_repeat",
+        "larger_multiple",
+        "repeating_density_gap",
+        "null_iff_thermodynamic",
+        "subset_quotientWindow",
+        "quotientPlace_shift",
+        "quotientTotal_expand",
+        "NullEnergy.quotient",
+        "null_iff_finite_quotients"
+      ],
+      "lines": 202,
+      "seconds": 11.249,
+      "olean_sha256": "bb34adac5a08f496032412e130b309439bd34c18885e77cb37711b5d12f17c22",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Period": {
+      "path": "LEL/Period.lean",
+      "sha256": "6f87c381e99bad6a99078f1a170351f198939596c77f157e9b2d4293a2b80f06",
+      "imports": [
+        "LEL.HexResults",
+        "LEL.Thermo"
+      ],
+      "source_theorems": [
+        "bounded_differences",
+        "hex_separates",
+        "hex_test",
+        "C6_covariance",
+        "D6_covariance"
+      ],
+      "lines": 47,
+      "seconds": 8.019,
+      "olean_sha256": "08519761228d492b2a6932cc1d3b4c74ff1492e8952e231afebd78d0064dc7c7",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Infinite": {
+      "path": "LEL/Infinite.lean",
+      "sha256": "a2873e4ffca55aef14eec05fe5ec46568225a3e49dc95a441af41fb0521c9dd9",
+      "imports": [
+        "LEL.Projector",
+        "Mathlib.Analysis.SpecificLimits.Normed"
+      ],
+      "source_theorems": [
+        "subset_infiniteWindow",
+        "infiniteDensity_expand",
+        "shift_sum_monomial",
+        "finite_sum_difference",
+        "monomial_boundary",
+        "anchor_average_zero",
+        "anchorOffset_spec",
+        "NullEnergy.infinite_bound",
+        "displacementBoundary_tendsto",
+        "NullEnergy.foelner_uniform",
+        "NullEnergy.foelner_density"
+      ],
+      "lines": 189,
+      "seconds": 7.681,
+      "olean_sha256": "a375a568b3718f42555a45514257612975c679a101f3608c444091eb94913675",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.EffectiveUpper": {
+      "path": "LEL/EffectiveUpper.lean",
+      "sha256": "f4147f7a06a9a301d07c7295ccdbb3eca46791e5ae86de0fba8bc4dfa0d6dfe7",
+      "imports": [
+        "LEL.Lower"
+      ],
+      "source_theorems": [
+        "diff_eligible",
+        "zero_ineligible",
+        "eligible_bound",
+        "upper_effective"
+      ],
+      "lines": 116,
+      "seconds": 6.237,
+      "olean_sha256": "1a2a485b09765c99652ad92456dd1998e4946e610ae9688d5e3df2ad5585f80b",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.EffectiveLower": {
+      "path": "LEL/EffectiveLower.lean",
+      "sha256": "90ad2a0c11f5baefd123a082bd674ba68a55cfbb28f717d3d393b390be9eecb8",
+      "imports": [
+        "LEL.EffectiveUpper"
+      ],
+      "source_theorems": [
+        "witness_sites",
+        "small_witness",
+        "effective_families",
+        "lower_witness",
+        "lower_effective",
+        "positive_iff_good"
+      ],
+      "lines": 168,
+      "seconds": 6.546,
+      "olean_sha256": "326b15b3e6be162f00077e8001d8d2148928ecfa42295ed8e8492cadc787429d",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.PairWitnessGeometry": {
+      "path": "LEL/PairWitnessGeometry.lean",
+      "sha256": "0c88f99aad6d3da61e1aa87fb9cad71a57c5f768ff88fd3d155f499dd6359fbd",
+      "imports": [
+        "LEL.EffectiveLower",
+        "LEL.Symmetry",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "radiusSq_pos",
+        "radiusSq_preserved",
+        "inner_add",
+        "inner_sub",
+        "inner_smul",
+        "radiusSq_add",
+        "radiusSq_smul",
+        "perpendicular",
+        "decompose",
+        "scalar_cancel",
+        "dependence",
+        "forced_match",
+        "chord",
+        "two_at_radius"
+      ],
+      "lines": 179,
+      "seconds": 6.717,
+      "olean_sha256": "855c30f9aad0e9718bd5b2623b311b404f16e472ee795f8711bdb6685060f96c",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.PairWitness": {
+      "path": "LEL/PairWitness.lean",
+      "sha256": "4182976b8846a189f859828d4bdc3fab84b42ff11103fbabd12ff36cc1e36fc9",
+      "imports": [
+        "LEL.PairWitnessGeometry"
+      ],
+      "source_theorems": [
+        "pair_first",
+        "common_match_of_pairs",
+        "distinguishes_pair_iff_of_subset",
+        "distinguishes_pair_iff",
+        "distinguishes_pair_iff_dSix"
+      ],
+      "lines": 106,
+      "seconds": 5.829,
+      "olean_sha256": "1377cc2164087efcfe0a91973cea061231696ceffd5a506d13a06beee8bc2c2c",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.ExponentBasic": {
+      "path": "LEL/ExponentBasic.lean",
+      "sha256": "3d4b00d0670f9a3e41178d85e1d0a613a45f1a3a5afaf4231729b47f59e27060",
+      "imports": [
+        "LEL.Growth",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "logRate_nonneg",
+        "lower_le",
+        "le_upper",
+        "lower_limit",
+        "upper_limit",
+        "card_ratio_one",
+        "log_rate_squeeze",
+        "log_rate_zero",
+        "overlap_log_rate",
+        "full_overlap_log_rate"
+      ],
+      "lines": 152,
+      "seconds": 8.108,
+      "olean_sha256": "4f6b5833fbeafedcc6c03065650840f8cb297da31c7b8e08ce096288279b2598",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.FreeAnchor": {
+      "path": "LEL/FreeAnchor.lean",
+      "sha256": "78198f0ea4d49cd78ba4ca043768e95760e6d708e89ee89c81d3dcb3a1b52028",
+      "imports": [
+        "LEL.Lower",
+        "LEL.CanonDefs"
+      ],
+      "source_theorems": [
+        "PointGroup.siteOrbit_move",
+        "escape_orbit",
+        "dimD_escape",
+        "free_anchor_bound"
+      ],
+      "lines": 132,
+      "seconds": 6.444,
+      "olean_sha256": "162d85e09dd9966b068dd1a08bcc040c6dc75c0518a8d625786c8d6c6dfb1954",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.ExponentFull": {
+      "path": "LEL/ExponentFull.lean",
+      "sha256": "c96e3cc214efdbd984006c9b00770cbcd1bd537937ac767c648ba1b3f119ea6e",
+      "imports": [
+        "LEL.ExponentBasic",
+        "LEL.FreeAnchor"
+      ],
+      "source_theorems": [
+        "deficit_ratio",
+        "retained_ratio",
+        "free_overlap_log_rate",
+        "overlap_miss_card",
+        "boundary_log_rate",
+        "foelner_card_tendsto",
+        "foelner_log_rate"
+      ],
+      "lines": 131,
+      "seconds": 7.889,
+      "olean_sha256": "ed83e6d444071c536c6a82ea29cf7c73dbb446a9a949c2ec6d3593f4222908e6",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Exponent": {
+      "path": "LEL/Exponent.lean",
+      "sha256": "6846cd4322fa239b783eaffe93f194b340862a4a2d28768fe5b71e31e62bbf06",
+      "imports": [
+        "LEL.ExponentFull"
+      ],
+      "source_theorems": [
+        "thin_card_tendsto",
+        "thin_exponent_small",
+        "thin_exponent_limit",
+        "thin_overlap_zero",
+        "thin_boundary_one",
+        "thin_log_rate",
+        "sparse_log_rate",
+        "eventually_from_density",
+        "connected_log_eventually",
+        "rotational_connected_log_eventually",
+        "no_isolates_log_eventually"
+      ],
+      "lines": 150,
+      "seconds": 8.251,
+      "olean_sha256": "b1ff751e19ad7543a8d9d474c25378f142d647caef3058b4dfe19029557224b8",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Criterion": {
+      "path": "LEL/Criterion.lean",
+      "sha256": "04beb63df043b030fbe71b47886aae0df7d0189d69a951bcde90504fe127a7a9",
+      "imports": [
+        "LEL.EffectiveLower",
+        "LEL.Exponent"
+      ],
+      "source_theorems": [
+        "overlap_rate_error",
+        "overlap_rate_iff"
+      ],
+      "lines": 52,
+      "seconds": 6.885,
+      "olean_sha256": "022f3e8dc4f489625a4e606786c2f1c478a75874d79a971f0ad84aeef81889ab",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.PairWitnessCriterion": {
+      "path": "LEL/PairWitnessCriterion.lean",
+      "sha256": "766ed24399efd3591395a4e64193858e05c1e8e713ec953807bc0516e87b21bf",
+      "imports": [
+        "LEL.PairWitness",
+        "LEL.Criterion"
+      ],
+      "source_theorems": [
+        "pairDirs_eq",
+        "pairMaxOverlap_eq",
+        "positive_iff_pair",
+        "pair_overlap_bounds",
+        "pair_overlap_rate_error",
+        "pair_overlap_rate_iff"
+      ],
+      "lines": 71,
+      "seconds": 6.552,
+      "olean_sha256": "3a97cdefa94d14218fb1c6d02ca6b9b069ef647e2a8a1a29d7b30ba9521a1976",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.SpectrumBounds": {
+      "path": "LEL/SpectrumBounds.lean",
+      "sha256": "b0dad2c160ffcf251668fca233a7ea8b9c1ae0181b3ebd2c7b156dd1f81e58a9",
+      "imports": [
+        "LEL.PairWitnessCriterion"
+      ],
+      "source_theorems": [
+        "pairMaxOverlap_le",
+        "possible_rate",
+        "possible_connected_rate",
+        "exhaustive_core"
+      ],
+      "lines": 71,
+      "seconds": 6.867,
+      "olean_sha256": "a3e9cc8d317614836131e6d359de1af9be57846530a83a5787c5f6d8c6b164f0",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.StarDefs": {
+      "path": "LEL/StarDefs.lean",
+      "sha256": "63b7df4136456df683d139b0578b013a96ea749a5168b044ba667a7e7298c393",
+      "imports": [
+        "LEL.Growth"
+      ],
+      "source_theorems": [
+        "star_mem",
+        "star_subset_hex",
+        "spoked_contains",
+        "spoked_contains_star",
+        "star_zero",
+        "star_e",
+        "spoked_zero",
+        "spoked_e"
+      ],
+      "lines": 43,
+      "seconds": 5.882,
+      "olean_sha256": "5fe7fd572fe025f5fe175d9db1265a4e37d5ee1fcf9aab6c93baee08bacf7285",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.StarGeometry": {
+      "path": "LEL/StarGeometry.lean",
+      "sha256": "c98bf39409534c00f0276e73079fa625b4a1f14a52a9c7007fdc288534973260",
+      "imports": [
+        "LEL.StarDefs"
+      ],
+      "source_theorems": [
+        "star_card",
+        "star_mono",
+        "spoked_mono",
+        "spoked_exhausts",
+        "spoked_card",
+        "on_axis_rot",
+        "on_axis_swap",
+        "on_axis_cSix",
+        "star_stableD",
+        "star_stableC",
+        "spoked_stableD",
+        "spoked_stableC"
+      ],
+      "lines": 131,
+      "seconds": 7.193,
+      "olean_sha256": "58f0f57f714fd1f2bb4e0407200756bdc0b9a1928e813f675b6711ca1644d8ad",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.RealizationLog": {
+      "path": "LEL/RealizationLog.lean",
+      "sha256": "071b5c62b4a08ebb862b78d64f0370bd4b6e574be5ce1aca03b0da4ce672cca0",
+      "imports": [
+        "LEL.ExponentBasic",
+        "LEL.StarGeometry"
+      ],
+      "source_theorems": [
+        "log_of_logRate",
+        "spoked_card_tendsto",
+        "spoked_dim_pos",
+        "spoked_log_of_logRate"
+      ],
+      "lines": 65,
+      "seconds": 7.281,
+      "olean_sha256": "ea8ab45fb8ce43a89a6cb2561b3a3f9d7f1028036b6630c2c7538c767bae7df8",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.RealizationScale": {
+      "path": "LEL/RealizationScale.lean",
+      "sha256": "af88dd9afd71e96e30f14d49b959de7de1bf3745ed2dd34efb7e0e9825ef23a0",
+      "imports": [
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Data.Real.Archimedean",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_theorems": [
+        "quadFloor_mono",
+        "inv_radius",
+        "quadratic_scale_linear",
+        "quadratic_scale_const",
+        "quadratic_scale_self",
+        "cubic_scale_quadratic",
+        "cubic_scale_self",
+        "quadFloor_ratio",
+        "scaled_ratio"
+      ],
+      "lines": 93,
+      "seconds": 6.78,
+      "olean_sha256": "1017a7fd996c34258bb345f15be69b651e211a36c8fc4f8ca0a4261ec501cc9e",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.RealizationRatio": {
+      "path": "LEL/RealizationRatio.lean",
+      "sha256": "e80cff00b03faf1d12313bf1bb3ee759b821d65cd7455ec716d7f9024bb6413e",
+      "imports": [
+        "LEL.RealizationScale",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "source_theorems": [
+        "spoked_ratios_scaled",
+        "spoked_ratios_quadratic",
+        "spoked_ratios_dominant",
+        "spoked_ratios_cubic",
+        "armWeight_nonneg",
+        "armWeight_ratio",
+        "armSchedule_third",
+        "armSchedule_gt",
+        "armSchedule_one",
+        "armSchedule_mono",
+        "armSchedule_ratios"
+      ],
+      "lines": 140,
+      "seconds": 7.709,
+      "olean_sha256": "6fc7b050919a3b83493e4c02b93391d675eb12357d1d6a17056dc02a976c34ff",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.StarCross": {
+      "path": "LEL/StarCross.lean",
+      "sha256": "7147c687218439060eebb7781190d191268445a29f8b5d1a98ba4bc103a5d7e4",
+      "imports": [
+        "LEL.StarDefs"
+      ],
+      "source_theorems": [
+        "strip_coords",
+        "strip_size",
+        "hex_line_union",
+        "hex_star_cross",
+        "star_hex_cross",
+        "overlap_union_four",
+        "star_upper"
+      ],
+      "lines": 120,
+      "seconds": 11.071,
+      "olean_sha256": "69e90ba4ae174f8342574a37fe43e714a0be4ab23ca5e013f4cb9a7bf78f6944",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.StarBounds": {
+      "path": "LEL/StarBounds.lean",
+      "sha256": "05d53ab40024b70c43a923caf5b15ad3b7cef3e504a32a2d000642932b34f645",
+      "imports": [
+        "LEL.StarCross",
+        "LEL.StarGeometry"
+      ],
+      "source_theorems": [
+        "armStarts_card",
+        "armStarts_mem",
+        "armStarts_sub",
+        "star_lower",
+        "overlap_mono'",
+        "spoked_lower_strong",
+        "spoked_lower",
+        "spoked_upper_strong",
+        "spoked_upper"
+      ],
+      "lines": 79,
+      "seconds": 6.287,
+      "olean_sha256": "1353886aedec92389e9a4d309ec3006f12579378b9a52dc433b4feeeb126f3c5",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Star": {
+      "path": "LEL/Star.lean",
+      "sha256": "23b491265104284eba7098ee82da64d1eca1e1f345318f646e94e56e9500e11a",
+      "imports": [
+        "LEL.StarBounds"
+      ],
+      "source_theorems": [
+        "star_predecessor",
+        "star_connected",
+        "spoked_connected"
+      ],
+      "lines": 76,
+      "seconds": 6.623,
+      "olean_sha256": "4e53ee22addb73ea8dfc07623885598fd1b1ddc677daa6719303b5d2c9857db6",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Realization": {
+      "path": "LEL/Realization.lean",
+      "sha256": "ae8712b7cdbaa9f0416cb41d0dd88518ee73035233eae0d5e32aa13e19c5f64d",
+      "imports": [
+        "LEL.RealizationLog",
+        "LEL.RealizationRatio",
+        "LEL.Star"
+      ],
+      "source_theorems": [
+        "spoked_overlap_limit",
+        "spoked_log_rate",
+        "spoked_quadratic_rate",
+        "spoked_dominant_rate",
+        "all_spoked_C6",
+        "all_spoked_D6",
+        "armSchedule_rates",
+        "armSchedule_logs",
+        "spoked_realization"
+      ],
+      "lines": 102,
+      "seconds": 6.719,
+      "olean_sha256": "f6a85523c4ea539391e4daf21eed76cc537e26fcf8b1880e2c3f89fe9948d0d2",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.StarRate": {
+      "path": "LEL/StarRate.lean",
+      "sha256": "9b4b7e15f5957d07090b0c79ed759a4ed917e0bdf131729ffded8deb5a83b8a0",
+      "imports": [
+        "LEL.Star",
+        "LEL.ExponentBasic",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "source_theorems": [
+        "star_card_tendsto",
+        "star_ratio",
+        "star_log_rate",
+        "star_log_rate_C6",
+        "star_log_rate_D6"
+      ],
+      "lines": 57,
+      "seconds": 6.967,
+      "olean_sha256": "590a25705ac572e8b207997369b4c8e5044f5fd76899c2994200e6472d524d6d",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.DiluteDefs": {
+      "path": "LEL/DiluteDefs.lean",
+      "sha256": "958552eb879b66fbe6d6a811a455840b823616eb930c00e4455c28d4cfa60fb5",
+      "imports": [
+        "LEL.StarDefs"
+      ],
+      "source_theorems": [
+        "dilute_contains",
+        "dilute_zero",
+        "dilute_e",
+        "dilute_stableD",
+        "dilute_stableC",
+        "dilute_nested",
+        "dilute_exhausts",
+        "sparse_subset_star",
+        "dilute_core_inter",
+        "dilute_overlap_lower",
+        "dilute_card_ge",
+        "dilute_card_le",
+        "dilute_overlap_cover"
+      ],
+      "lines": 105,
+      "seconds": 7.633,
+      "olean_sha256": "7099de22dec1120ab75dead266328dd27fe00159a92bbfae032159d42467be6d",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.DiluteScale": {
+      "path": "LEL/DiluteScale.lean",
+      "sha256": "94adf4f9db0a462295e3166e1e668f4d801fb713bf5faab002cbeeac55b8d22d",
+      "imports": [
+        "LEL.DiluteDefs",
+        "LEL.Exponent",
+        "LEL.RealizationScale"
+      ],
+      "source_theorems": [
+        "dilute_card_tendsto",
+        "core_quadratic",
+        "full_card",
+        "ratio",
+        "rate"
+      ],
+      "lines": 87,
+      "seconds": 7.158,
+      "olean_sha256": "d080e172412632e3d95bbfa103981ce960ff52765ced4c27eb27961bcdbc21d2",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.DiluteFamily": {
+      "path": "LEL/DiluteFamily.lean",
+      "sha256": "eb49f161a30ead06b20187c6b779904bb896f97feac186147d08dfc1991ae553",
+      "imports": [
+        "LEL.DiluteScale"
+      ],
+      "source_theorems": [
+        "shellWeight_nonneg",
+        "shellWeight_ratio",
+        "shellSchedule_pos",
+        "shellSchedule_mono",
+        "diluteFamily_zero",
+        "diluteFamily_one",
+        "diluteFamily_C",
+        "diluteFamily_D",
+        "diluteFamily_contains",
+        "diluteFamily_exhausts",
+        "diluteFamily_card_tendsto",
+        "diluteFamily_strict"
+      ],
+      "lines": 103,
+      "seconds": 6.994,
+      "olean_sha256": "5a122d49c04b4961d397ace8f8040dde0dfd14f9c0cf6617ac75276fe6fd4bc2",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Dilute": {
+      "path": "LEL/Dilute.lean",
+      "sha256": "f292744913fcf3e6c9888b5f592beec108277c97f5004e511c9539040e2f0d3a",
+      "imports": [
+        "LEL.DiluteFamily",
+        "LEL.StarGeometry",
+        "LEL.StarCross"
+      ],
+      "source_theorems": [
+        "dilute_card_lower",
+        "dilute_overlap_upper",
+        "dilute_area_limit",
+        "dilute_log_rate",
+        "diluteFamily_log_rate",
+        "dilute_realization"
+      ],
+      "lines": 85,
+      "seconds": 6.344,
+      "olean_sha256": "4de8d48cab88ff5dd6e7a47f50afdd6dd932793a436c9e79b1a682399215ae2a",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.Spectrum": {
+      "path": "LEL/Spectrum.lean",
+      "sha256": "200e1fd256415bdbd97551998c8b4425f076f443bc6163cb9b0ffda916b8853a",
+      "imports": [
+        "LEL.SpectrumBounds",
+        "LEL.Realization",
+        "LEL.StarRate",
+        "LEL.Dilute"
+      ],
+      "source_theorems": [
+        "connected_spectrum",
+        "unrestricted_spectrum",
+        "one_group_connected_spectrum",
+        "one_group_unrestricted_spectrum"
+      ],
+      "lines": 71,
+      "seconds": 6.36,
+      "olean_sha256": "6f32346d9b6ba261f6880a3f86fce9f712bd3408c659f586dbb19d6e438b5061",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL.MirrorExample": {
+      "path": "LEL/MirrorExample.lean",
+      "sha256": "0a5aa516080f099c4e8ade383406c7c50075509180949196c36e008aee2413cd",
+      "imports": [
+        "LEL.EffectiveUpper",
+        "LEL.Symmetry"
+      ],
+      "source_theorems": [
+        "mirrorRef_apply",
+        "mirrorRef_square",
+        "mirrorGroup_subset",
+        "mirrorGroup_card",
+        "mem_mirrorColumn",
+        "mem_mirrorPatch",
+        "height_strict",
+        "mirrorColumn_card",
+        "mirror_card",
+        "mirror_nested",
+        "mirror_pointGroup",
+        "mirror_horizontal",
+        "mirror_not_distinguishes",
+        "mirror_column_overlap",
+        "mirror_right_overlap",
+        "mirror_left_overlap",
+        "height_gap",
+        "gap_contradiction",
+        "ternary_difference_unique",
+        "row_pair",
+        "mirror_nonhorizontal",
+        "mirror_max_le",
+        "mirror_max_eq",
+        "mirror_dim_bound"
+      ],
+      "lines": 245,
+      "seconds": 7.72,
+      "olean_sha256": "bdecb5ec0abe46cb215b9187b1d1b34a8d0633aac53af281930f358becd37700",
+      "output": "",
+      "status": "PASS"
+    },
+    "LEL": {
+      "path": "LEL.lean",
+      "sha256": "fc6309417e632d6000a32c59d9d625d885965c98af2387336e27829acbd78efa",
+      "imports": [
+        "LEL.Period",
+        "LEL.Infinite",
+        "LEL.Spectrum",
+        "LEL.MirrorExample"
+      ],
+      "source_theorems": [
+        "hex_pair_max",
+        "row_thirty_seven",
+        "row_sixty_one"
+      ],
+      "lines": 52,
+      "seconds": 6.713,
+      "olean_sha256": "3c05d8ad5da29560dbb83679ff233d7d674659429dafebe1b454b5b48ec16474",
+      "output": "",
+      "status": "PASS"
+    }
+  },
+  "source_theorems": 653,
+  "source_lines": 8669,
+  "replay": {
+    "status": "PASS",
+    "seconds": 20.306,
+    "modules": 65,
+    "constants": 1551,
+    "theorem_declarations_including_auxiliary": 1354,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "nonlogical_compiler_entries": 695,
+    "log": "claude_kernel.log",
+    "log_sha256": "82051e81dd7759ae9ac32465880f0c424801c1d0ffda045db5b851718b08f778"
+  },
+  "public": {
+    "seconds": 86.173,
+    "commands": 552,
+    "report": {
+      "LEL.C6_correction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_covariance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_exponent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_integer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_local_integer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.C6_scaled_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ConnectedPatch.build": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ConnectedPatch.contains_hex_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ConnectedPatch.overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ConnectedPatch.unit_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_axis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_bij": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_congr": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_disj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_drop": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_edge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_edge_move": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_fixed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_half": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_mirror": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_moved_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_normal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_or": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_other_mirror": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_subsets": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_triangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.cnt_turn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.edge_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.fits_image": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.held_ne": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.image_subset_hex": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.moved_affine": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.moved_fits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.moved_ne": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.rot_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.swap_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Count.triangle_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_correction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_covariance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_exponent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_integer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_local_integer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.D6_scaled_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.DiluteScale.core_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.DiluteScale.full_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.DiluteScale.rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.DiluteScale.ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NN.ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NN.neg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NN.orbit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NullEnergy.foelner_density": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NullEnergy.foelner_uniform": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NullEnergy.infinite_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.NullEnergy.quotient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.OrbitLabelling.fibers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.OrbitLabelling.nullity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.OrbitLabelling.onto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.OrbitLabelling.pull_bijective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PairGeometry.forced_match": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PairGeometry.radiusSq_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PairGeometry.radiusSq_preserved": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PairGeometry.two_at_radius": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.canonical_from_forward": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.fits_E": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.fits_F": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.fits_FE": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.fits_half": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.fits_third": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.maximal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.offset_comp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.offset_fits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.offset_involution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.shift_nonempty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.comp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.mul": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.one": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.orbit_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.self_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.siteOrbit_move": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.PointGroup.stable": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.RateBounds.card_ratio_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.RateBounds.le_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.RateBounds.lower_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.RateBounds.lower_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.RateBounds.upper_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Reached.brecOn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Reached.mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Samples.cov_dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Samples.cov_kernel_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Samples.density_dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Samples.mean_dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Samples.zero_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Stable.perm_val": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Stable.transform_inj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Translates.image": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Translates.refl": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Translates.symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Translates.trans": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.anchorOffset_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.anchor_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.anchor_trans": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_gt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_logs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_rates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_ratios": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armSchedule_third": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armWeight_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.armWeight_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.average_pullback": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.axisSwap_apply": [
+        "Quot.sound"
+      ],
+      "LEL.axisSwap_rot60": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.axisSwap_square": [
+        "Quot.sound"
+      ],
+      "LEL.balanced_of_period": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.balanced_pull": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.balanced_symSum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.boundary_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.bounded_differences": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cGroup": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_iff_unitHex_orientation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_preserves_axialDet": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_subset_dSix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cSix_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_120": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_180": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_60": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_axis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.canonical_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cast_separates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_120": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_180": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_60": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_axis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_canonical": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.char_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.character_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.character_inverse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedC_log": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedC_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedC_second": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedD_log": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedD_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.closedD_second": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.coeff_balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.common_match_of_pairs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.connectedPatch_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.connected_C6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.connected_D6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.connected_log_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.connected_spectrum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.constant_mem_covariance_kernel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cores_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.covariance_nullity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cubic_scale_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.cubic_scale_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dGroup": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_iff_unitHex": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_of_unitTriangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dSix_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.density_repeat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diagonal_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_120": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_180": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_60": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_axis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_eligible": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diff_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_C": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_D": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_contains": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_exhausts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_strict": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.diluteFamily_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_area_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_card_ge": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_card_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_card_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_contains": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_core_inter": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_e": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_exhausts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_nested": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_overlap_cover": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_overlap_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_overlap_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_realization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_stableC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_stableD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dilute_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_escape": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_ge_marked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_ge_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_ge_separated": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_ge_witnesses": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimD_le_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dim_thirty_seven": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.dimension_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.displacementBoundary_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.distinguishes_pair_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.distinguishes_pair_iff_dSix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.distinguishes_pair_iff_of_subset": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeAxis_fixedSites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeAxis_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeAxis_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeHalf_fixedSites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeHalf_free": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.edgeHalf_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeHalf_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeNormal_fixedSites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeNormal_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgeNormal_sq": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.edgePatch_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgePatch_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.edgePatch_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.effective_families": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.eligible_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.escape_orbit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ev_axis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ev_divisor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ev_mirror": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ev_plus_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.exact_C6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.exact_D6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.exhaustive_core": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.exists_separating": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.expand_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.expand_coeff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.expand_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.expand_pull": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fits_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fits_shift_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_disjoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_edgeAxis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_edgeHalf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_edgeNormal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_empty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_involution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_third": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_triMirror": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_triTurn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixedCount_uniform": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixed_anchors_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.fixed_patterns_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.foelner_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.foelner_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.free_anchor_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.free_overlap_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.full_overlap_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.globalCoeff_class": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.globalCoeff_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.global_expand": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.groupSumC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.groupSumD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.group_card_ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.growth_connected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.growth_no_isolates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hexC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hexD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_character_conj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_connected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_mem_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_pair_max": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_separates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_shift_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_shift_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_star_cross": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.hex_test": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.image_redo": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.image_shift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.image_undo": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.infiniteDensity_expand": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.inside": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.invariant_expand_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.invariant_iff_perm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.invariant_lift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.invariant_symSum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.kernelSum_decomp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.kernelSum_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.kernelSum_on_delta": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.kernelSum_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.key_nonempty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.larger_multiple": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.lift_sample": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.loc_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localC_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localC_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localC_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localC_share": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localD_fraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localD_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localD_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localD_share": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localSumC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.localSumD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.local_average_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.local_burnside": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.logRate_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.log_of_logRate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.log_rate_squeeze": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.log_rate_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.lower_effective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.lower_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.marked_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.marked_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_cSix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_dSix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_delta_expand": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_delta_iff_covariance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_labelGauge_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_mirrorColumn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_mirrorPatch": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mem_mobile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirrorColumn_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirrorGroup_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirrorGroup_subset": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirrorRef_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirrorRef_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_dim_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_horizontal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_left_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_max_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_max_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_nested": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_nonhorizontal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_not_distinguishes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_pointGroup": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mirror_right_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.mobile_card_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.monomial_boundary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.multiplicity_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.neighbour_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.nn_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.no_isolates_log_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_iff_balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_iff_covariance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_iff_finite_quotients": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_iff_pattern_covariance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_iff_thermodynamic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.null_of_balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.offset_placement": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.one_group_connected_spectrum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.one_group_unrestricted_spectrum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.orbit_covariance_nullity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.orbit_labelGauge_dim": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_miss_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_rate_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_rate_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_union": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.overlap_union_four": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.pairDirs_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pairMaxOverlap_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pairMaxOverlap_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pair_balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pair_overlap_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pair_overlap_rate_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pair_overlap_rate_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pattern_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.periodMap_proj": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.periodMap_surjective": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.place_shift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.place_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.placement_lifts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.positive_iff_good": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.positive_iff_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.possible_connected_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.possible_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.proj_surjective": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.pull_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.pulled_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quadFloor_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quadFloor_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quadratic_scale_const": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quadratic_scale_linear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quadratic_scale_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quotientPlace_shift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.quotientTotal_expand": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.read_moved": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.removeTotals_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.removeTotals_balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.removeTotals_id": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.repeating_density_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.restrictMobile_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.rot60_apply": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.rotN_add": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.rotN_mem_cSix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.rotN_six": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.rotateShape_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.rotate_shape": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.rotational_connected_log_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_formula": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_nineteen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_seven": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_sixty_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_thirty_seven": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.row_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.same_placement": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sample_lift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.scaled_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shape_canonical": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shape_empty_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shape_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shellSchedule_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shellSchedule_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shellWeight_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shellWeight_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shift_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shift_fixed_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shift_image_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shift_inj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.shift_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.single_torus_test": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.small_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparseUnit_card": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.sparseUnit_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_contains": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_nested": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_shift_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_shift_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_stableC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_stableD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_subset_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sparse_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_connected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_contains": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_contains_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_dim_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_dominant_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_e": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_exhausts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_log_of_logRate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_lower_strong": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_overlap_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_quadratic_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_ratios_cubic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_ratios_dominant": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_ratios_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_ratios_scaled": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_realization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_stableC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_stableD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_upper_strong": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.spoked_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_connected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_e": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_hex_cross": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_log_rate_C6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_log_rate_D6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_stableC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_stableD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_subset_hex": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.star_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureLabel_orbits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureLabels_nonempty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureMean_eq_fiber": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureMean_orbit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureMean_pattern": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structureMean_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structures_C6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.structures_D6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.subset_infiniteWindow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.subset_quotientWindow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.subset_sums_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.subset_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sum_by_key": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sum_class_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.sum_places_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.symSum_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.symSum_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.ternary_difference_unique": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_boundary_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_card_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_contains": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_exhausts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_large": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_log_rate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_nested": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_overlap_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_stableC": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.thin_stableD": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.tkey_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.torus_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.total_expand": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.total_structures": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.translates_image_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.triMirror_fixedSites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.triMirror_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.triTurn_cube": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.triTurn_fixedSites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.triTurn_free": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LEL.triTurn_preserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.trianglePatch_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.trianglePatch_card": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.trianglePatch_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.unitHex_orbit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.unrestricted_spectrum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.upper_effective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.window_equiprobable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.window_repeat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.witness_sites": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.zero_ineligible": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.zero_ineligible.key_nonempty'": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.zero_outside_mobile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LEL.Placement.forwardE": [],
+      "LEL.Placement.forwardF": [],
+      "LEL.Placement.forwardFE": [],
+      "LEL.triMirror_sq": []
+    }
+  },
+  "status": "PASS",
+  "end_utc": "2026-12-31T06:52:44+00:00"
+}

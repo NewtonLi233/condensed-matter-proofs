@@ -1,0 +1,2862 @@
+{
+  "edge": {
+    "sites": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "intersections": [
+      1,
+      1
+    ],
+    "result": {
+      "z": 2,
+      "proper": {
+        "order": 2,
+        "n": 3,
+        "classes": 3,
+        "d": 0
+      },
+      "all": {
+        "order": 4,
+        "n": 3,
+        "classes": 3,
+        "d": 0
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            1,
+            0
+          ],
+          "local": 2,
+          "global_fixed": 3,
+          "difference": -1
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            1,
+            0
+          ],
+          "local": 2,
+          "global_fixed": 3,
+          "difference": -1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 3,
+          "difference": 1
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 3,
+          "difference": 1
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      3,
+      0,
+      null,
+      null
+    ]
+  },
+  "triangle": {
+    "sites": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "intersections": [
+      3,
+      3
+    ],
+    "result": {
+      "z": 3,
+      "proper": {
+        "order": 3,
+        "n": 4,
+        "classes": 4,
+        "d": 0
+      },
+      "all": {
+        "order": 6,
+        "n": 4,
+        "classes": 4,
+        "d": 0
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            1,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 4,
+          "difference": 0
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            1,
+            0
+          ],
+          "local": 2,
+          "global_fixed": 3,
+          "difference": -1
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            1
+          ],
+          "local": 2,
+          "global_fixed": 3,
+          "difference": -1
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 4,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            1
+          ],
+          "local": 4,
+          "global_fixed": 4,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 6,
+          "difference": 2
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      4,
+      0,
+      null,
+      null
+    ]
+  },
+  "rhombus": {
+    "sites": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "intersections": [
+      3,
+      3
+    ],
+    "result": {
+      "z": 4,
+      "proper": {
+        "order": 2,
+        "n": 10,
+        "classes": 9,
+        "d": 1
+      },
+      "all": {
+        "order": 4,
+        "n": 9,
+        "classes": 8,
+        "d": 1
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            1,
+            1
+          ],
+          "local": 4,
+          "global_fixed": 7,
+          "difference": -3
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            1,
+            1
+          ],
+          "local": 8,
+          "global_fixed": 7,
+          "difference": 1
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 7,
+          "difference": 1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 11,
+          "difference": 5
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      9,
+      2,
+      10,
+      null
+    ]
+  },
+  "hex1": {
+    "sites": [
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "intersections": [
+      5,
+      5
+    ],
+    "result": {
+      "z": 7,
+      "proper": {
+        "order": 6,
+        "n": 28,
+        "classes": 25,
+        "d": 3
+      },
+      "all": {
+        "order": 12,
+        "n": 26,
+        "classes": 23,
+        "d": 3
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 17,
+          "difference": -1
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 10,
+          "difference": -2
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 25,
+          "difference": -9
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32,
+          "global_fixed": 25,
+          "difference": 7
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32,
+          "global_fixed": 25,
+          "difference": 7
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 4,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 10,
+          "difference": -2
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 17,
+          "difference": -1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 17,
+          "difference": -1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 97,
+          "difference": 31
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4,
+          "global_fixed": 4,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32,
+          "global_fixed": 25,
+          "difference": 7
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      26,
+      3,
+      28,
+      3
+    ]
+  },
+  "triangle10": {
+    "sites": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "intersections": [
+      7,
+      8
+    ],
+    "result": {
+      "z": 10,
+      "proper": {
+        "order": 3,
+        "n": 352,
+        "classes": 315,
+        "d": 37
+      },
+      "all": {
+        "order": 6,
+        "n": 208,
+        "classes": 188,
+        "d": 20
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            3,
+            0
+          ],
+          "local": 64,
+          "global_fixed": 61,
+          "difference": 3
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            3,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 20,
+          "difference": -4
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            3
+          ],
+          "local": 16,
+          "global_fixed": 20,
+          "difference": -4
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 64,
+          "global_fixed": 61,
+          "difference": 3
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            3
+          ],
+          "local": 64,
+          "global_fixed": 61,
+          "difference": 3
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 1024,
+          "global_fixed": 905,
+          "difference": 119
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      208,
+      20,
+      352,
+      37
+    ]
+  },
+  "shell13": {
+    "sites": [
+      [
+        -2,
+        1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        -1
+      ]
+    ],
+    "intersections": [
+      31,
+      31
+    ],
+    "result": {
+      "z": 13,
+      "proper": {
+        "order": 6,
+        "n": 1400,
+        "classes": 1297,
+        "d": 103
+      },
+      "all": {
+        "order": 12,
+        "n": 828,
+        "classes": 769,
+        "d": 59
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 249,
+          "difference": 7
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32,
+          "global_fixed": 38,
+          "difference": -6
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 185,
+          "difference": -57
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 233,
+          "difference": 23
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 233,
+          "difference": 23
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 8,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32,
+          "global_fixed": 38,
+          "difference": -6
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 249,
+          "difference": 7
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 249,
+          "difference": 7
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8192,
+          "global_fixed": 7505,
+          "difference": 687
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8,
+          "global_fixed": 8,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 233,
+          "difference": 23
+        }
+      ]
+    },
+    "direct_power_set_check": true,
+    "raw_published_fields": [
+      828,
+      59,
+      1400,
+      103
+    ]
+  },
+  "hex2": {
+    "sites": [
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "intersections": [
+      19,
+      13
+    ],
+    "result": {
+      "z": 19,
+      "proper": {
+        "order": 6,
+        "n": 87600,
+        "classes": 80847,
+        "d": 6753
+      },
+      "all": {
+        "order": 12,
+        "n": 45336,
+        "classes": 41832,
+        "d": 3504
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2048,
+          "global_fixed": 2049,
+          "difference": -1
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 158,
+          "difference": -30
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 1024,
+          "global_fixed": 1405,
+          "difference": -381
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4096,
+          "global_fixed": 3585,
+          "difference": 511
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4096,
+          "global_fixed": 3585,
+          "difference": 511
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 16,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 158,
+          "difference": -30
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2048,
+          "global_fixed": 2049,
+          "difference": -1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2048,
+          "global_fixed": 2049,
+          "difference": -1
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 524288,
+          "global_fixed": 483329,
+          "difference": 40959
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 16,
+          "global_fixed": 16,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4096,
+          "global_fixed": 3585,
+          "difference": 511
+        }
+      ]
+    },
+    "direct_power_set_check": false,
+    "raw_published_fields": [
+      45336,
+      3504,
+      87600,
+      6753
+    ]
+  },
+  "hex3": {
+    "sites": [
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "intersections": [
+      45,
+      31
+    ],
+    "result": {
+      "z": 37,
+      "proper": {
+        "order": 6,
+        "n": 22906582400,
+        "classes": 22414467455,
+        "d": 492114945
+      },
+      "all": {
+        "order": 12,
+        "n": 11454601920,
+        "classes": 11208495296,
+        "d": 246106624
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 1048576,
+          "global_fixed": 1114113,
+          "difference": -65537
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8192,
+          "global_fixed": 9214,
+          "difference": -1022
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 524288,
+          "global_fixed": 622589,
+          "difference": -98301
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4194304,
+          "global_fixed": 3932161,
+          "difference": 262143
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4194304,
+          "global_fixed": 3932161,
+          "difference": 262143
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 128,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8192,
+          "global_fixed": 9214,
+          "difference": -1022
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 1048576,
+          "global_fixed": 1114113,
+          "difference": -65537
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 1048576,
+          "global_fixed": 1114113,
+          "difference": -65537
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 137438953472,
+          "global_fixed": 134486163457,
+          "difference": 2952790015
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 128,
+          "global_fixed": 128,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4194304,
+          "global_fixed": 3932161,
+          "difference": 262143
+        }
+      ]
+    },
+    "direct_power_set_check": false,
+    "raw_published_fields": null
+  },
+  "hex4": {
+    "sites": [
+      [
+        -4,
+        0
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -4,
+        2
+      ],
+      [
+        -4,
+        3
+      ],
+      [
+        -4,
+        4
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -3,
+        4
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -2,
+        4
+      ],
+      [
+        -1,
+        -3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        -1,
+        4
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        -4
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        -4
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        -4
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -4
+      ],
+      [
+        4,
+        -3
+      ],
+      [
+        4,
+        -2
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "intersections": [
+      83,
+      53
+    ],
+    "result": {
+      "z": 61,
+      "proper": {
+        "order": 6,
+        "n": 384307168560896000,
+        "classes": 382149193773045759,
+        "d": 2157974787850241
+      },
+      "all": {
+        "order": 12,
+        "n": 192153595017866240,
+        "classes": 191074607389060096,
+        "d": 1078987628806144
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8589934592,
+          "global_fixed": 8724152321,
+          "difference": -134217729
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2097152,
+          "global_fixed": 2228222,
+          "difference": -131070
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2147483648,
+          "global_fixed": 2348810237,
+          "difference": -201326589
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 34359738368,
+          "global_fixed": 33285996545,
+          "difference": 1073741823
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 34359738368,
+          "global_fixed": 33285996545,
+          "difference": 1073741823
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2048,
+          "global_fixed": 2048,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2097152,
+          "global_fixed": 2228222,
+          "difference": -131070
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8589934592,
+          "global_fixed": 8724152321,
+          "difference": -134217729
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8589934592,
+          "global_fixed": 8724152321,
+          "difference": -134217729
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2305843009213693952,
+          "global_fixed": 2292895160285003777,
+          "difference": 12947848928690175
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 2048,
+          "global_fixed": 2048,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 34359738368,
+          "global_fixed": 33285996545,
+          "difference": 1073741823
+        }
+      ]
+    },
+    "direct_power_set_check": false,
+    "raw_published_fields": null
+  },
+  "arm43": {
+    "sites": [
+      [
+        -4,
+        0
+      ],
+      [
+        -4,
+        4
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        -4
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "intersections": [
+      288,
+      287
+    ],
+    "result": {
+      "z": 43,
+      "proper": {
+        "order": 6,
+        "n": 1466016213760,
+        "classes": 1463836946335,
+        "d": 2179267425
+      },
+      "all": {
+        "order": 12,
+        "n": 733026981248,
+        "classes": 731937136560,
+        "d": 1089844688
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8560769,
+          "difference": -172161
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32768,
+          "global_fixed": 33790,
+          "difference": -1022
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4194304,
+          "global_fixed": 4434877,
+          "difference": -240573
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66092801,
+          "difference": 1016063
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66092801,
+          "difference": 1016063
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 256,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32768,
+          "global_fixed": 33790,
+          "difference": -1022
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8560769,
+          "difference": -172161
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8560769,
+          "difference": -172161
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8796093022208,
+          "global_fixed": 8783017175041,
+          "difference": 13075847167
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 256,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66092801,
+          "difference": 1016063
+        }
+      ]
+    },
+    "direct_power_set_check": false,
+    "raw_published_fields": null
+  },
+  "sep43": {
+    "sites": [
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        5
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        0,
+        -5
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        -5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "intersections": [
+      438,
+      380
+    ],
+    "result": {
+      "z": 43,
+      "proper": {
+        "order": 6,
+        "n": 1466016213760,
+        "classes": 1465511181138,
+        "d": 505032622
+      },
+      "all": {
+        "order": 12,
+        "n": 733026981248,
+        "classes": 732774405580,
+        "d": 252575668
+      },
+      "signatures": [
+        {
+          "linear": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8463003,
+          "difference": -74395
+        },
+        {
+          "linear": [
+            -1,
+            -1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32768,
+          "global_fixed": 33792,
+          "difference": -1024
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 4194304,
+          "global_fixed": 4310617,
+          "difference": -116313
+        },
+        {
+          "linear": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66797041,
+          "difference": 311823
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66797041,
+          "difference": 311823
+        },
+        {
+          "linear": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 256,
+          "difference": 0
+        },
+        {
+          "linear": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 32768,
+          "global_fixed": 33792,
+          "difference": -1024
+        },
+        {
+          "linear": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8463003,
+          "difference": -74395
+        },
+        {
+          "linear": [
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8388608,
+          "global_fixed": 8463003,
+          "difference": -74395
+        },
+        {
+          "linear": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 8796093022208,
+          "global_fixed": 8793062708115,
+          "difference": 3030314093
+        },
+        {
+          "linear": [
+            1,
+            1,
+            -1,
+            0
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 256,
+          "global_fixed": 256,
+          "difference": 0
+        },
+        {
+          "linear": [
+            1,
+            1,
+            0,
+            -1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "local": 67108864,
+          "global_fixed": 66797041,
+          "difference": 311823
+        }
+      ]
+    },
+    "direct_power_set_check": false,
+    "raw_published_fields": null
+  }
+}

@@ -6,11 +6,32 @@ Each entry takes one precise question, answers it, and gives everything needed t
 
 ## Entries
 
-### Flat bands
-
-| Entry | Result | Lean 4 | Date |
-|---|---|---|---|
-| [Exact flat bands with two sites per cell](flat-bands/two-site-chains/) | With equal positive hopping $`J`$ and no on-site energies, a flat band at $`-nJ`$ exists for every integer $`n\ge 2`$. It needs at least $`2n^2-n`$ neighbors per site on average, and this minimum is reached. | Main theorems | 2026-12-31 |
+<table>
+  <tr>
+    <th align="left" width="25%">Entry</th>
+    <th align="left" width="49%">Result</th>
+    <th width="12%">Lean&nbsp;4</th>
+    <th width="14%">Date</th>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Flat bands</b></td>
+  </tr>
+  <tr>
+    <td><a href="flat-bands/two-site-chains/">Exact flat bands with two sites per cell</a></td>
+    <td>With equal positive hopping <i>J</i> and no on-site energies, a flat band at &minus;<i>nJ</i> exists for every integer <i>n</i>&nbsp;&ge;&nbsp;2. It needs at least 2<i>n</i><sup>2</sup>&nbsp;&minus;&nbsp;<i>n</i> neighbors per site on average, and this minimum is reached.</td>
+    <td align="center">Main theorems</td>
+    <td align="center">2026&#8209;12&#8209;31</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Spin models</b></td>
+  </tr>
+  <tr>
+    <td><a href="spin-models/local-energy-redundancy/">How many ways can the local energy be rewritten?</a></td>
+    <td>Local energies can be changed without changing any total energy. For binary spins in two dimensions, cluster geometry fixes how fast the number of such changes grows. For full hexagons the number is exact.</td>
+    <td align="center">Main theorems</td>
+    <td align="center">2026&#8209;12&#8209;31</td>
+  </tr>
+</table>
 
 Entries are grouped by topic, one folder per topic. New topics are added as new folders.
 
@@ -19,10 +40,10 @@ Entries are grouped by topic, one folder per topic. New topics are added as new 
 | Path | Content |
 |---|---|
 | `README.md` | The question, the result, why it works, and what is not proved |
-| `PROOF.md` | The full argument, readable on GitHub |
+| `PROOF.md` | The main argument, readable on GitHub |
 | `paper/` | LaTeX source, PDF and figures, if there is a paper |
 | `lean/` | Lean 4 source, pinned versions and a checking script |
-| `data/` | Numbers used in the figures and the script that generates them |
+| `data/` | Numbers used in the figures, and the scripts that generate or check them |
 
 ## How far to trust an entry
 

@@ -1,0 +1,201 @@
+% Physical Review Letters format, APS REVTeX 4.2.
+% Research draft. Build with build.py, or pdfLaTeX, BibTeX, pdfLaTeX, pdfLaTeX.
+\documentclass[aps,prl,reprint,amsmath,amssymb,groupedaddress,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{microtype}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Dg}{\Delta_G}
+\newcommand{\cg}{C_6}
+\newcommand{\dg}{D_6}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\ee}{\bm e}
+\newcommand{\ff}{\bm f}
+\newcommand{\vv}{\bm v}
+\newcommand{\xx}{\bm x}
+\hypersetup{pdftitle={Geometry Controls the Redundancy of Local Energies in Lattice Spin Systems},pdfauthor={Zhiwei Li},pdfsubject={Binary spin systems and local energy displacements},pdfkeywords={energy displacement, triangular lattice, geometric frustration, Lean}}
+
+\begin{document}
+
+\title{Geometry Controls the Redundancy of Local Energies in Lattice Spin Systems}
+\author{Zhiwei Li}
+\noaffiliation
+\date{December 31, 2026}
+\begin{abstract}
+Different assignments of local spin energies can favor different motifs while preserving every total energy. For binary spins on a two-dimensional Bravais lattice, we show that a geometric test on at most two sites determines the growth rate of this freedom. In bits per site, the possible rates for centered sixfold clusters of the triangular lattice fill $[1/3,1]$ with connectivity and $[0,1]$ without it. For full hexagons we obtain exact counts. The dimension grows exponentially in area while its fraction of the local parameters falls exponentially with radius.
+\end{abstract}
+\maketitle
+
+A nearest-neighbor bond of a triangular lattice can be counted inside a cluster as a bond from its center or as a bond along the first shell. Moving its energy between these two assignments can change the locally preferred spin pattern. After summing over cluster centers, the change cancels on every periodic configuration. This freedom matters whenever a comparison between local preferences and global ground states is used to quantify frustration.
+
+Ronceray and Le Floch~\cite{ronceray} removed the ambiguity by optimizing over all changes of local energy that preserve the Hamiltonian. They called these changes \emph{energy displacements} and conjectured that their number grows exponentially with the cluster size. The relevant count is the dimension of a vector space. A direct calculation uses a covariance matrix indexed by local structures. Even a 19-site hexagon has 45\,336 structures when rotations and reflections are identified~\cite{ronceray}.
+
+The same cancellation enters ground-state proofs through zero potentials. Examples include three transfers on a seven-site hexagon~\cite{gruber} and a classification on a square plaquette~\cite{derzhko}. Translated interactions also enter convex bounds on ground-state energies~\cite{huang}. Counting candidate interactions leaves two issues unresolved. Different transfers can be linearly dependent, and a symmetry can identify their two placements. We establish a geometric criterion that accounts for both effects and use it to determine precisely when the conjectured growth occurs.
+
+\emph{Hamiltonian and gauge space.}---Let $S\subset\Z^2$ be a finite cluster of $z$ sites. Let $G$ be a group of $h$ linear lattice symmetries preserving $S$. For binary occupation variables $\eta_{\xx}\in\{0,1\}$, a real $G$-invariant function $u$ specifies a local energy. Its total on the torus $\Lambda_L=(\Z/L\Z)^2$ is
+\begin{equation}
+ {\cal H}_u(\eta)=\sum_{\xx\in\Lambda_L}
+ u\big((\eta_{\xx+a})_{a\in S}\big).
+ \label{eq:ham}
+\end{equation}
+Let $n_G$ count the $G$ orbits of local configurations. Define $\Dg(S)$ to be the subspace of the $n_G$ local parameters for which Eq.~(\ref{eq:ham}) vanishes for every $L$ and $\eta$, and set $d_G=\dim\Dg(S)$. We allow every spin assignment and every interaction order. There is no identification under global spin inversion.
+
+This definition gives the zero-mean part of the covariance kernel in Ref.~\cite{ronceray}. At infinite temperature every configuration has positive weight. A direction of zero variance gives a constant total, and its mean fixes that constant. Thus the covariance has nullity $d_G+1$ on a sufficiently large torus. The extra mode is the uniform shift of all local energies. Repetition of any periodic configuration preserves its energy density on larger multiples, so the same definition applies if the density must vanish uniformly in the thermodynamic limit.
+
+The gauge freedom can tighten a lower bound on the ground-state energy per site~\cite{ronceray}. With $X$ running over local patterns, define
+\begin{equation}
+ B_S(u)=\sup_{\delta\in\Dg(S)}
+              \min_X\,[u(X)+\delta(X)].
+ \label{eq:ground}
+\end{equation}
+Each local minimum bounds the spatial average from below. Taking the supremum preserves this bound and removes the dependence on how the energy was initially assigned. The dimension $d_G$ counts the independent directions in this optimization.
+
+\begin{figure}[t]
+ \includegraphics[width=\columnwidth]{figures/geometry.pdf}
+ \caption{Translating a bond changes its local symmetry class. Arrows carry the dark circles to the squares. (a) In a radius-two hexagon, 14 sites can start a unit step to the right. The five open circles cannot. The marked radial and peripheral bonds are inequivalent even under $\dg$. (b) On the six-site ring the center is absent. For rotations by multiples of $120^\circ$, the two endpoints separately admit matches, but the pair does not. A half turn exchanges the endpoints and matches the pair if $\cg$ is allowed.}
+ \label{fig:geometry}
+\end{figure}
+
+\emph{Which overlaps count?}---For a nonzero lattice translation $\vv$ define $K_{\vv}=S\cap(S-\vv)$. Retain $\vv$ if there are $p,q\in K_{\vv}$, possibly identical, for which
+\begin{equation}
+   \{gp,gq\}\ne\{p+\vv,q+\vv\}\quad\text{for every }g\in G.
+   \label{eq:pair}
+\end{equation}
+The pair is unordered. Let $M_G(S)$ be the maximum $\abs{K_{\vv}}$ over retained translations, or zero if there are none. This number depends only on the lattice sites and their symmetry. A nonzero displacement exists precisely when a translation is retained.
+
+Our main bounds, with $M=M_G(S)$ and $x_+=\max(x,0)$, are
+\begin{equation}
+ \frac{2^{(M-2h)_+}}{h}\le 1+d_G,\qquad
+ d_G\le z^2 2^M .
+ \label{eq:bounds}
+\end{equation}
+In particular, at fixed $G$ and $z\to\infty$,
+\begin{equation}
+ \frac{\log_2(1+d_G)}{z}=\frac{M_G(S)}{z}
+      +O_G\!\left(\frac{\log z}{z}\right).
+ \label{eq:law}
+\end{equation}
+No regularity or convergence of the cluster shapes is assumed. The check in Eq.~(\ref{eq:pair}) avoids enumerating spin configurations.
+
+\emph{Proof of the overlap law.}---Expand $u$ in the Boolean monomials $\chi_A=\prod_{a\in A}\eta_a$ for $A\subseteq S$. Evaluating on the set of occupied sites gives the triangular inclusion matrix, with diagonal entries one. The monomials therefore form a basis. They are permuted by $G$. Write $c_A$ for their coefficients and $[A]$ for the class of $A$ under translations alone. The cancellation condition is
+\begin{equation}
+ \sum_{\substack{B\subseteq S\\ [B]=[A]}} c_B=0
+       \qquad (A\subseteq S).
+ \label{eq:balance}
+\end{equation}
+Indeed, translating a monomial permutes the centers in Eq.~(\ref{eq:ham}). Conversely, choose $L$ greater than twice each coordinate span of $S$. When two nonempty supports coincide up to translation modulo $L$, subtract corresponding anchor sites. Differences now agree as integers, so the supports were translates in $\Z^2$. Distinct classes give disjoint sets of global monomials and cannot cancel. The empty support contributes only the constant. Related orbit constraints arise in the extension of stationary marginals and in binary Markov random fields~\cite{pivato,arnesen,goldstein}.
+
+To see why a pair suffices, equip the plane with the invariant norm $\|x\|_G^2=\sum_{g\in G}|gx|^2$. If every singleton can be matched to its translate, all points of $K_{\vv}$ obey $\|x\|_G=\|x+\vv\|_G$. They lie on a line, the perpendicular bisector of $0$ and $-\vv$. If two radii differ, a group element matching that pair must match the points individually. Linearity then makes it agree with the translation on the whole line. If all radii agree, the line meets the circle in at most two points. These points constitute the entire remaining test [Fig.~\ref{fig:geometry}(b)]. Consequently there exists a support that changes orbit if and only if a singleton or an unordered pair does. For a given group, expected constant-time hashing of lattice differences gives a test using $O(hz^2)$ unit-cost arithmetic operations. Each overlap requires a scan of the singletons and at most one further pair, and $\sum_{\vv\ne0}|K_{\vv}|=z(z-1)$.
+
+By Eq.~(\ref{eq:balance}), a nonzero $c_A$ needs a translate in $S$ outside the $G$ orbit of $A$. Otherwise all coefficients in the sum are identical. Thus $A$ lies in one of fewer than $z^2$ retained overlaps for $z>0$, each with at most $2^M$ subsets. This proves the upper bound.
+
+For the lower bound choose a retained translation attaining $M$ and a distinguishing set $W$ from Eq.~(\ref{eq:pair}). For each $g$, choose $a_g\in W$ with $ga_g\notin W+\vv$. Mark $a_g$ as required and $ga_g-\vv$ as forbidden. The requirements are compatible since $W$ satisfies all of them. The family $\mathcal F$ of subsets of $K_{\vv}$ respecting the marks has at least $2^{(M-2h)_+}$ members. For any $A,B\in\mathcal F$ and $g\in G$, $gA$ contains $ga_g$ whereas $B+\vv$ does not. Hence the functions
+\begin{equation}
+ u_A=\sum_{g\in G}\big(\chi_{gA}-\chi_{g(A+\vv)}\big)
+ \label{eq:move}
+\end{equation}
+are independent when one $A$ per represented orbit is kept. Reading the coefficient of $\chi_A$ gives a positive value in its own orbit sum and zero for all the others. Each function belongs to $\Dg(S)$. There are at least $|\mathcal F|/h$ represented orbits. When no translation is retained the upper-bound argument gives $d_G=0$. This proves Eq.~(\ref{eq:bounds}).
+
+The restriction in Eq.~(\ref{eq:pair}) can change the exponent. Consider $N$ pairs of sites $(\pm1-3^j,2\cdot3^j)$, $0\le j<N$, with the mirror $(x,y)\mapsto(-x-y,y)$. The shift $(2,0)$ has overlap $N$ and fails the test because the mirror realizes it on the entire overlap. Any shift with a vertical component connects at most one ordered pair of rows, since differences of distinct powers of three determine their exponents. Thus $M\le2$ and the dimension grows at most quadratically.
+
+\begin{figure*}[t]
+ \includegraphics[width=\textwidth]{figures/families.pdf}
+ \caption{Tuning the exponent while preserving sixfold symmetry. (a),(b) Both examples add six sites to the same 37-site core, at the same lattice scale. In (a) the added sites extend the three axes by one step at each end. In (b) they lie at radius five and are isolated. (c) The two limiting exponents as functions of the limiting core fraction $p$. The lines are analytic results for growing sequences. The finite drawings illustrate the construction.}
+ \label{fig:families}
+\end{figure*}
+
+\emph{Geometric scope.}---Write $\rho$ for the limit of $\log_2(1+d_G)/z$ when it exists. For a connected triangular-lattice cluster containing its center and invariant under sixfold rotations, at least $z-1$ nearest-neighbor edges lie along three unoriented axes. One unit shift therefore has overlap at least $(z-1)/3$. For $z>1$ the first shell is present, and the center alone distinguishes the shift. It follows that $\rho\ge1/3$. The bound $d_G\le2^z$ gives $\rho\le1$. Here connectedness uses nearest-neighbor bonds.
+
+For a sequence of nonempty clusters with $z\to\infty$ and $|K_{\vv}|/z\to1$ for one fixed nonzero $\vv$, Eq.~(\ref{eq:law}) gives the full rate one. Indeed, if all singletons in $K_{\vv}$ were matched, every $G$ orbit would meet $S\setminus K_{\vv}$. An orbit contained in $K_{\vv}$ would otherwise be closed under a nonzero translation despite being finite. This would require at least $z/h$ missing sites. The result covers all F{\o}lner sequences, for which the relative loss tends to zero under every fixed translation.
+
+\emph{All possible rates.}---Both endpoints are sharp. In fact every intermediate rate occurs even for nested, reflection-symmetric clusters exhausting the lattice. Let $U$ be the set of six unit lattice vectors, and let $H_r$ be the complete hexagon of graph radius $r$. Compare the two extensions in Fig.~\ref{fig:families},
+\begin{align}
+ S^{\rm arm}_{r,k}&=H_r\cup\bigcup_{j=1}^{k}(r+j)U,\notag\\
+ S^{\rm sep}_{r,k}&=H_r\cup\bigcup_{0\le j<k}5^j U .
+ \label{eq:sparse}
+\end{align}
+For both families $z=3r^2+6k+O(r)$. The first extends six connected arms. A unit step along one axis retains $2k+O(r)$ arm sites in addition to the core contribution. No other shift retains more at leading order. A nonzero translation preserves at most one axial line, and distinct lines intersect in at most one point.
+
+For the separated shells, any nonzero shift retains at most four sites of the sparse part, including the center. In a difference of two sites, each axial coordinate has a unique balanced base-five expansion. Two nonzero vector digits fix the two shells up to their order and determine the sites in each ordering. At a single scale a given chord has at most two starting points, by intersection of two circles. The center can supply at most two further ordered pairs. In either construction, a translated axis meets $H_r$ in at most $2r+1$ sites, so mixed contributions are $O(r)$. A unit step retains $3r^2+r$ sites of the core and is distinguished by the center. Thus
+\begin{align}
+ M^{\rm arm}&=3r^2+2k+O(r),\notag\\
+ M^{\rm sep}&=3r^2+O(r).
+ \label{eq:overlaps}
+\end{align}
+If $p=\lim |H_r|/z$, the corresponding rates are
+\begin{equation}
+ \rho_{\rm arm}=(1+2p)/3,\qquad \rho_{\rm sep}=p .
+ \label{eq:spectrum}
+\end{equation}
+Taking $k=\lfloor\lambda r^2\rfloor$ with $\lambda\ge0$ gives $p=(1+2\lambda)^{-1}$, and superquadratic growth of $k$ gives $p=0$. The possible limits are therefore exactly $[1/3,1]$ for connected centered sixfold clusters and $[0,1]$ without connectedness. Each construction realizes its rate simultaneously for both symmetry conventions. In particular, nesting, symmetry, and exhaustion alone do not guarantee exponential growth.
+
+The two 43-site examples in Fig.~\ref{fig:families} have the same $\dg$ orbit count, $733\,026\,981\,248$. Direct integer counting of translation classes gives $1\,089\,844\,688$ independent displacements for the connected example and $252\,575\,668$ for the separated one. Moving six sites thus changes the gauge dimension by a factor of $4.31$ with no change in the local parameter count. The Supplemental Material describes this finite calculation.
+
+\begin{figure}[t]
+ \includegraphics[width=\columnwidth]{figures/scaling.pdf}
+ \caption{Absolute and relative gauge freedom for full hexagons with mirrors identified. Each circle is an exact count or ratio for one radius $r=1,\ldots,8$, with $d=d_{\dg}$ and $n=n_{\dg}$. (a) The logarithm of the dimension grows almost linearly with the number of sites. The line connects the values. (b) The redundant fraction falls toward the asymptote $3/2^{2r+1}$ (dashed).}
+ \label{fig:scaling}
+\end{figure}
+
+\emph{Exact triangular-lattice counts.}---Use axial unit vectors $\ee,\ff$ at $60^\circ$. In coordinates relative to these vectors, $H_r$ is defined by $\max(|x|,|y|,|x+y|)\le r$. Define
+\begin{equation}
+ z=3r(r+1)+1,\qquad b=3r^2,\qquad m=b+r.
+ \label{eq:sizes}
+\end{equation}
+A unit step loses one point from each of $2r+1$ rows. Every nonzero shift loses at least as many sites, since at least two of its three strip coordinates are nonzero and each excludes an outer edge. Thus $m=z-2r-1$ is the maximum overlap. For integer $r\ge0$, write
+\begin{align}
+ U_r&=2^m-2^{m/2},\quad V_r=2^b+2\cdot2^{r^2},\notag\\
+ W_r&=2^{m/2+r}-2^{m/2+\lceil r/2\rceil}.\notag
+\end{align}
+With $\cg$ identifying rotations and $\dg$ also identifying reflections, the exact counts are
+\begin{align}
+ 6d_{\cg}&=3U_r-2(V_r-3),\label{eq:c}\\
+ 12d_{\dg}&=3(U_r+W_r)-2(V_r-3\cdot 2^{m/2}).\label{eq:d}
+\end{align}
+
+The two terms have a geometric origin. Fix a nonempty interaction support $A$. The allowed translation vectors $t$ with $A+t\subseteq H_r$ form the lattice points of an intersection of three integral strips. The grid lines at all integral values of $x$, $y$, and $x+y$ triangulate this convex intersection. The grid vertices are exactly the legal placements. A segment or point is also allowed. A directed edge transfers an interaction between adjacent placements. Equation~(\ref{eq:balance}) says that these transfers span the displacement space before symmetry averaging. Each elementary triangular face supplies one relation around its boundary. Contractibility implies that these relations are independent and complete.
+
+Taking the direct sum over translation classes and averaging over $G$ preserves exactness, since one can average any preimage of an invariant vector. Thus $d_G$ equals the dimension of the invariant oriented-edge space minus that of the invariant oriented-face space. The three edge directions and two face orientations each form one orbit of types. For a template $B=\{0,\ee\}$ or $\{0,\ee,\ff\}$, let $G_B$ preserve its type up to translation. A nonempty finite support has no nonzero translation period. Each cell of type $B$ thus has a unique base support $A$ with vertices $A+u$ for $u\in B$. Its type contributes
+\begin{equation}
+ \frac{1}{|G_B|}\sum_{g\in G_B}
+ \epsilon_g\big(2^{k_g}-1\big).
+ \label{eq:stabilizer}
+\end{equation}
+Here $gB=B+t_g$, $\epsilon_g$ is the orientation sign, and $k_g$ counts site cycles of $a\mapsto ga+t_g$ on $\cap_{u\in B}(H_r-u)$. A fixed nonempty support is a nonempty union of cycles. The subtraction of one excludes the constant.
+
+The two intersections have $m$ and $b$ sites. For edges the half turn reverses orientation and fixes no site. The two mirrors preserve and reverse orientation, respectively, fixing $2r$ and $2\lceil r/2\rceil$ sites. For faces each nontrivial rotation has $r^2$ cycles and each mirror fixes $r$ sites. Substitution gives Eqs.~(\ref{eq:c}) and (\ref{eq:d}). The Supplemental Material gives the counts and an independent proof by canonical placements used in Lean.
+
+\begin{table}[t]
+ \caption{Numbers of local structures and independent displacements for full hexagons. The first two rows reproduce the corresponding entries of Table I in Ref.~\cite{ronceray}.}
+ \label{tab:counts}
+ \begin{ruledtabular}
+ \begin{tabular}{r r r r r}
+ $z$ & $n_{\cg}$ & $d_{\cg}$ & $n_{\dg}$ & $d_{\dg}$\\
+ \hline
+ 7&28&3&26&3\\
+ 19&87\,600&6\,753&45\,336&3\,504\\
+ 37&22\,906\,582\,400&492\,114\,945&11\,454\,601\,920&246\,106\,624
+ \end{tabular}
+ \end{ruledtabular}
+\end{table}
+
+\emph{A vanishing fraction.}---For both groups the closed forms yield
+\begin{equation}
+ d_G=\frac{3}{h}2^{z-2r-1}-\frac{2}{h}2^{3r^2}
+       +o(2^{3r^2}).
+ \label{eq:asymp}
+\end{equation}
+A nonidentity point symmetry fixes at most $O(r)$ sites. Its remaining cycles have length at least two. Burnside averaging therefore gives $n_G\sim2^z/h$, whence
+\begin{equation}
+ \frac{\log_2 d_G}{z}\longrightarrow 1,\qquad
+ \frac{d_G}{n_G}\sim 3\,2^{-(2r+1)}.
+ \label{eq:relative}
+\end{equation}
+At 37 sites the mirror-invariant gauge already has more than 246 million directions, yet it occupies only $2.15\%$ of the local coordinates (Table~\ref{tab:counts}). The $2r+1$ sites lost under a unit shift control this separation of scales [Fig.~\ref{fig:scaling}]. The pair test determines the asymptotic parameter cost of Eq.~(\ref{eq:ground}) before the covariance matrix is constructed. Writing out a basis still requires exponentially many vectors on the usual clusters. Whether a particular Hamiltonian saturates the ground-state bound at finite range is a separate question.
+
+\emph{Verification and data.}---The accompanying Lean~4 project proves the pair criterion, the sharp rate intervals, and the full-hexagon results from Eq.~(\ref{eq:ham}). The package includes source data and independent integer checks. The derivations, formalization, software, and text were developed with AI assistance. This draft awaits independent human review.
+
+\bibliography{references}
+\end{document}
