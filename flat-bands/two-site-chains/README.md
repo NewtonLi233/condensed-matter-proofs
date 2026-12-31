@@ -28,13 +28,7 @@ Hops from B to A are the reverse of those from A to B. Every site has 15 neighbo
 
 1. Choose two sets of $`n`$ integers. Here they are $`P=\lbrace 0,1,4\rbrace`$ and $`Q=\lbrace 0,2,7\rbrace`$. Let the A → A hops be the differences within $`P`$, the B → B hops those within $`Q`$, and the A → B hops the differences $`P-Q`$.
 2. The positive differences are 1, 3, 4 within $`P`$ and 2, 5, 7 within $`Q`$. No number appears twice, neither within one set nor in both. This also makes all differences $`P-Q`$ distinct. Each bond is therefore counted once, and all hoppings are equal.
-3. With $`p(k)=\sum_{a\in P}e^{ika}`$, $`q(k)=\sum_{b\in Q}e^{ikb}`$ and $`v=(p,q)^{\mathsf T}`$, the Bloch matrix satisfies
-
-   ```math
-   H(k)/J+n=v(k)\,v(k)^\dagger .
-   ```
-
-   The right side has rank at most one, so $`-n`$ is an eigenvalue at every $`k`$.
+3. With $`p(k)=\sum_{a\in P}e^{ika}`$, $`q(k)=\sum_{b\in Q}e^{ikb}`$ and $`v=(p,q)^{\mathsf T}`$, the Bloch matrix satisfies $`H(k)/J+n=v(k)v(k)^\dagger`$. The right side has rank at most one, so $`-n`$ is an eigenvalue at every $`k`$.
 4. For the minimum, compare the constant terms and the values at $`k=0`$ in the flat-band condition $`\det(H/J+n)=0`$. This fixes how many bonds are needed and shows when equality holds.
 
 ## Same number of neighbors, different gap
