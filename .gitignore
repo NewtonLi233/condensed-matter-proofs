@@ -4,3 +4,5 @@ __pycache__/
 recheck_*/
 replay.json
 lean/evidence/
+proof-check.json
+proof_*/

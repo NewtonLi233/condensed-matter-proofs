@@ -7,6 +7,7 @@ Each entry takes one precise question, answers it, and gives everything needed t
 ## Entries
 
 <table>
+<tbody>
   <tr>
     <th align="left" width="25%">Entry</th>
     <th align="left" width="49%">Result</th>
@@ -16,22 +17,37 @@ Each entry takes one precise question, answers it, and gives everything needed t
   <tr>
     <td colspan="4"><b>Flat bands</b></td>
   </tr>
+</tbody>
+<tbody>
   <tr>
     <td><a href="flat-bands/two-site-chains/">Exact flat bands with two sites per cell</a></td>
     <td>With equal positive hopping <i>J</i> and no on-site energies, a flat band at &minus;<i>nJ</i> exists for every integer <i>n</i>&nbsp;&ge;&nbsp;2. It needs at least 2<i>n</i><sup>2</sup>&nbsp;&minus;&nbsp;<i>n</i> neighbors per site on average, and this minimum is reached.</td>
     <td align="center">Main theorems</td>
     <td align="center">2026&#8209;12&#8209;31</td>
   </tr>
+</tbody>
+<tbody>
+  <tr>
+    <td><a href="flat-bands/seven-site-cells/">Two flat-band energies that need seven sites in one cell</a></td>
+    <td>For the energies (&minus;1&nbsp;&plusmn;&nbsp;&radic;17)/2, an eigenstate confined to one cell requires at least seven sites per cell, and seven are enough. An odd number of sites can therefore give new flat-band energies.</td>
+    <td align="center">Main theorems</td>
+    <td align="center">2026&#8209;12&#8209;31</td>
+  </tr>
   <tr>
     <td colspan="4"><b>Spin models</b></td>
   </tr>
+</tbody>
+<tbody>
   <tr>
     <td><a href="spin-models/local-energy-redundancy/">How many ways can the local energy be rewritten?</a></td>
     <td>Local energies can be changed without changing any total energy. For binary spins in two dimensions, cluster geometry fixes how fast the number of such changes grows. For full hexagons the number is exact.</td>
     <td align="center">Main theorems</td>
     <td align="center">2026&#8209;12&#8209;31</td>
   </tr>
+</tbody>
 </table>
+
+<!-- GitHub shades every second row of a tbody. A topic row shares a tbody with the row above it, all other rows have their own. -->
 
 Entries are grouped by topic, one folder per topic. New topics are added as new folders.
 

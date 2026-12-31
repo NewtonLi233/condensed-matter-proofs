@@ -1,0 +1,297 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "startedUTC": "2026-12-31T07:06:01.665495Z",
+  "flags": [
+    "-j2",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "--root=."
+  ],
+  "sources": {
+    "SingleCell/Basic.lean": "1a9842773e5ce56afaec8b4447b972cd0a93129ff72dd1922c41bd5a2d0d6e5d",
+    "SingleCell/Bounds.lean": "4c06e889880be350beb92f7616813509254472ccf632152ab7b7e7cf11d57472",
+    "SingleCell/Cliques.lean": "21886da13167cbc754268fb6ff00f081e4c64114c240c9c037e651a4dd996931",
+    "SingleCell/Conjugate.lean": "fe822be174c2c8bcfef49497b0aada155def1319a3c1467314ac09d1a06c43ae",
+    "SingleCell/Model.lean": "d1a45cda4343a5d8e01dc9a20892b3c10fff43f8b261ef4a1a4cf1d1d4ce0a45",
+    "SingleCell/Obstruction.lean": "e6e2806e81e6236ae3602621536308507995fe8fb2eda6208ead36ba9267e903",
+    "SingleCell/Restriction.lean": "e9b0cc4240a0e5dea70d84a90384098952439c9350f4f6e18de624e01f00dca7",
+    "SingleCell/Witness.lean": "d73f2eaaa5b90c03d4c27cf41964481e39b64ce5b6d0c268db967cb7789057e9",
+    "SingleCell.lean": "34267300cc44798b87be807e0511d1517337c7c3c3a379afff4156347eaa1545",
+    "lake-manifest.json": "4c9a67d10ab636b05e66c89c2133457ac13f155a1f3f3dba825e641a7b5e2875",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "91e681acbedfa8a73ef27e74de864cd61b222fee109d921feb752c22f1a6b1e3",
+    "scripts/verify.py": "656d0f19380ae6c92d1c7625ff2393e8fc1482f86aa1b863d0869e3c8f4ff8a7"
+  },
+  "modules": [
+    {
+      "module": "SingleCell.Basic",
+      "seconds": 32.003
+    },
+    {
+      "module": "SingleCell.Bounds",
+      "seconds": 8.515
+    },
+    {
+      "module": "SingleCell.Cliques",
+      "seconds": 8.696
+    },
+    {
+      "module": "SingleCell.Conjugate",
+      "seconds": 10.787
+    },
+    {
+      "module": "SingleCell.Model",
+      "seconds": 6.398
+    },
+    {
+      "module": "SingleCell.Obstruction",
+      "seconds": 7.709
+    },
+    {
+      "module": "SingleCell.Restriction",
+      "seconds": 6.605
+    },
+    {
+      "module": "SingleCell.Witness",
+      "seconds": 11.45
+    },
+    {
+      "module": "SingleCell",
+      "seconds": 8.163
+    }
+  ],
+  "axioms": {
+    "SingleCell.edge_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.sum_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.eigen_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.sqmass_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.cauchy_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.full_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.no_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.both_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.mem_positiveIndices": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.reverse_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.row_positive_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.positive_mass_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.three_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.nonedge_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.positive_triangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.sign_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.two_cliques": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.root_not_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.detecting_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.coord_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.conjugate_eigen_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.conjugate_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.shift_invariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SingleCell.strengthened_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.clique_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.no_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.exclude_high_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.exclude_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.complex_of_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.real_of_complex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.cellAdj_simple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.cellAdj_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.restrict_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_terms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.seven_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.pad_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.no_small_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.minimal_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.root_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.two_new_energies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingleCell.parity_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "job": null,
+  "status": "PASS",
+  "theorem_count": 46,
+  "seconds": 114.052
+}

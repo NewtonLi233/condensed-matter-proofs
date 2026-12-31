@@ -1,0 +1,127 @@
+% Independent draft. APS reprint format. Build with build.py.
+\documentclass[aps,prl,reprint,groupedaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\F}[1]{\mathcal F^{\mathrm s}_{#1}}
+\newcommand{\tr}{^{\mathsf T}}
+\begin{document}
+\title{Two Single-Cell Flat Bands That Require Exactly Seven Sites}
+\author{Zhiwei Li}
+\noaffiliation
+\date{December 31, 2026}
+\begin{abstract}
+Can increasing the number of sites per cell from even to odd introduce a new flat-band energy with an eigenstate confined to one cell?
+We construct a connected chain with unit hopping and zero on-site energies that supports two such states at $(-1\pm\sqrt{17})/2$.
+Neither energy belongs to the adjacency spectrum of any simple graph on at most six vertices.
+The minimum cell size is therefore seven in every positive lattice dimension.
+On the chain one band is isolated and the other crosses a dispersive band.
+\end{abstract}
+\maketitle
+
+Destructive interference can confine a wave to one unit cell of a connected lattice. A simple way to achieve this confinement is to connect neighboring cells through a group of sites whose amplitudes sum to zero~\cite{Morfonios2021,Sabri2023}. This principle gives a construction for a chosen cell. It also raises an inverse question. How many sites must the cell contain to realize a given energy?
+
+We consider the adjacency operator of a connected, undirected simple periodic graph, with unit hopping, no on-site terms, and finitely many hopping displacements. Let $\F{\nu}$ denote the set of energies attainable by a nonzero eigenstate supported in one cell of $\nu$ sites, over all such graphs, all choices of cell and all finite lattice dimensions. The choice of cell is part of the definition. A flat band requiring a state spread over several cells does not by itself establish membership.
+
+Sabri and Youssef~\cite{Sabri2023} proved monotonicity in $\nu$ and found $\F{2}=\F{3}$ and $\F{4}=\F{5}$. Following Eq.~(4.4) of their preprint, they asked whether $\F{2k}=\F{2k+1}$ holds for every positive integer $k$. We show that the next pair already violates this pattern. Set
+\begin{equation}
+ \alpha=\frac{-1+\sqrt{17}}{2},\qquad
+ \beta=\frac{-1-\sqrt{17}}{2}.
+ \label{eq:roots}
+\end{equation}
+Our result is
+\begin{equation}
+ \{\alpha,\beta\}\subseteq \F{7}\setminus\F{6}.
+ \label{eq:result}
+\end{equation}
+The same motif realizes both energies. In any smaller motif, the two energies would have to occur together. We will show that their simultaneous presence forces the vertices into two triangles that are incompatible with the lower energy.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig1.pdf}
+\caption{\label{fig:cell}The seven-site cell and its bands.
+(a) Site numbers and amplitudes of the single-cell state, with $x=\alpha$ or $\beta$.
+Light lines are bonds to and inside the neighboring cells, where sites 2 and 3 receive zero net amplitude.
+(b) Energies of the chain. The flat bands lie at $\alpha$ (solid), $\beta$ (dashed), and at $0$ and $-1$ (dotted). Gray curves are the dispersive bands.
+The circle marks the crossing at $k=\arccos[(-4-\beta)/2]$.}
+\end{figure*}
+
+\textit{Seven sites suffice.---}Number the sites $0,\ldots,6$ [Fig.~\ref{fig:cell}(a)]. Form a complete bipartite graph with parts $\{0,1,2\}$ and $\{3,4\}$, then attach the triangle $\{2,5,6\}$ at site 2. This motif is graph 570 in the NetworkX distribution of the graph atlas~\cite{Atlas,NetworkX}. Let $A$ be its adjacency matrix and $b=e_2+e_3$ in the site basis. Repeat the motif along $\mathbb Z$. From each of sites 2 and 3 in cell $m$, draw a bond to each of sites 2 and 3 in cell $m+1$. This is the bridge construction of Theorem 4.6 of Ref.~\cite{Sabri2023}. The four bonds per interface connect all cells without loops or multiple edges.
+
+The Bloch Hamiltonian at unit cell spacing is
+\begin{equation}
+ H(k)=A+2\cos(k)\,bb\tr .
+ \label{eq:bloch}
+\end{equation}
+For either root $x$ of $x^2+x=4$, use the amplitudes in Table~\ref{tab:state}. The table also gives every row of the intracell eigenvalue equation. Since $b\tr u=2x-2x=0$, the two adjacent cells receive zero net amplitude. All other cells are out of hopping range. Extending $u$ by zero therefore solves the eigenvalue equation on the infinite chain. Its translates have disjoint supports. Equivalently, $H(k)u=xu$ for every $k$.
+
+\begin{table}[t]
+\caption{\label{tab:state}A single-cell eigenvector and its intracell neighbor sums. Entries apply separately to every listed site. The equality $Au=xu$ follows from $x^2=4-x$.}
+\begin{ruledtabular}
+\begin{tabular}{ccc}
+Site $i$ & Amplitude $u_i$ & $(Au)_i$\\
+\hline
+$0,1$ & $-4$ & $-4x$\\
+$2$ & $2x$ & $8-2x$\\
+$3,4$ & $-2x$ & $-8+2x$\\
+$5,6$ & $4+x$ & $4+3x$
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\textit{Six sites are impossible.---}A single-cell eigenstate restricts to an eigenvector of the graph on that cell~\cite{Sabri2023}. This necessary condition holds even if the induced graph is disconnected. A smaller graph can be padded to six vertices by adjoining isolated vertices. It suffices to exclude both energies from all simple graphs on six vertices.
+
+Suppose that a simple graph on six vertices has one of the two energies as an eigenvalue of its adjacency matrix $M$. Its characteristic polynomial has integer coefficients, so the irreducible quadratic $X^2+X-4$ divides it. Take real eigenvectors $v,w$ for $\alpha,\beta$ respectively. The following three inequalities
+\begin{equation}
+ \alpha>3/2,\qquad \beta<-5/2,\qquad |\beta|>\alpha
+ \label{eq:threshold}
+\end{equation}
+will force incompatible sign constraints.
+
+First, $w$ has full support. Since $M_{ij}\in\{0,1\}$, each term obeys $2M_{ij}w_iw_j\geq w_iw_j-|w_iw_j|$. Summing gives
+\begin{equation}
+ 2\beta\|w\|_2^2\geq
+ \left(\sum_i w_i\right)^2-\|w\|_1^2 .
+ \label{eq:full}
+\end{equation}
+If $w$ had a zero component, Cauchy--Schwarz would give $\|w\|_1^2\leq5\|w\|_2^2$, contradicting Eq.~\eqref{eq:threshold}. Now $M|w|\geq|\beta||w|$ componentwise. If $v$ had only one sign, we could orient it to be nonnegative. Taking its inner product with this inequality and using symmetry would give $\alpha\geq|\beta|$, because $v\tr |w|>0$. Thus $v$ has both signs.
+
+Second, each sign class induces a triangle. At a maximum positive entry, the eigenvalue equation requires at least two positive neighbors since $\alpha>1$. Applying the same reasoning to $-v$ forces at least three sites of each sign. Thus there are exactly three of each. If two positive sites $i,j$ were nonadjacent, the third, $\ell$, would obey
+\begin{equation}
+ \alpha(v_i+v_j)\leq2v_\ell,\qquad
+ \alpha v_\ell\leq v_i+v_j .
+\end{equation}
+This implies $\alpha^2\leq2$, which is impossible. The negative class follows by reversing signs.
+
+Finally, let $S,T$ be the sums of $w$ on the two triangles and $U,V$ the respective sums of absolute values. The within-class blocks of $M+I$ are all ones. Applying the same pairwise inequality to the cross terms yields
+\begin{align}
+ (\beta+1)\|w\|_2^2
+ &\geq S^2+T^2+ST-UV \notag\\
+ &\geq -\tfrac14(U+V)^2
+ \geq -\tfrac32\|w\|_2^2 .
+ \label{eq:triangle}
+\end{align}
+Here $S^2+T^2+ST\geq0$ and $(U+V)^2\leq6\|w\|_2^2$. We obtain $\beta\geq-5/2$, a contradiction. This proves Eq.~\eqref{eq:result} without enumerating graphs.
+
+\textit{Different contacts for the two bands.---}The same cancellation confines both modes, but it does not determine whether a band is isolated. Writing $t=2\cos k$, expansion of Eq.~\eqref{eq:bloch} gives
+\begin{align}
+ \det(EI-H)&=E(E+1)(E^2+E-4)\,C(E,t),\notag\\
+ C(E,t)&=E^3-2(1+t)E^2+2(t-1)E+t .
+ \label{eq:cubic}
+\end{align}
+At either $x=\alpha$ or $\beta$ the cubic reduces to
+\begin{equation}
+ C(x,t)=(4x-7)(t+4+x).
+\end{equation}
+For $\alpha$ the required value $t=-4-\alpha$ lies below $-2$, so the band is isolated. For $\beta$ it lies inside $(-2,2)$, giving crossings at
+$k=\pm\arccos[(-4-\beta)/2]$ [Fig.~\ref{fig:cell}(b)].
+The slope of the dispersive branch is nonzero there since $\partial_E C=18+3\beta$ and $\partial_k C=-2(4\beta-7)\sin k$ are both nonzero. The roots thus have identical minimum cell size but different spectral environments.
+
+\textit{Higher dimensions.---}On $\mathbb Z^d$, repeat the same four bridges in every positive coordinate direction. Every cell connects to all its nearest neighbors. Equation~\eqref{eq:bloch} changes only by replacing $t$ with
+\begin{equation}
+ t_d=2\sum_{j=1}^{d}\cos k_j .
+\end{equation}
+Both states in Table~\ref{tab:state} still cancel on each interface. Since the six-site obstruction is independent of dimension, seven sites are necessary and sufficient in every $d\geq1$. The range of $t_d$ is $[-2d,2d]$. The upper root stays isolated on the square lattice, but in three dimensions $-4-\alpha$ enters this interval and both roots meet dispersive bands. This change in isolation leaves the compact eigenstates intact.
+
+\textit{Verification.---}We used Lean~4 and Mathlib~\cite{Lean4,Mathlib} to check the chain construction and to exclude smaller cells in all dimensions. Independently, exact integer arithmetic excludes the quadratic factor from all $2^{15}$ labeled six-vertex graphs. Integer polynomial arithmetic checks Eq.~\eqref{eq:cubic} separately. The contact analysis and the higher-dimensional construction are analytic consequences. The accompanying files contain the proofs and checks. OpenAI Codex assisted with candidate selection, mathematical arguments, formalization, computational checks and drafting. Anthropic Claude drew the figure from the accompanying data.
+
+\bibliography{references}
+\end{document}

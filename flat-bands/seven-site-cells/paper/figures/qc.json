@@ -1,0 +1,14 @@
+{
+  "python": "3.14.5",
+  "matplotlib": "3.10.9",
+  "numpy": "2.4.6",
+  "momenta": 2402,
+  "largest_difference_from_diagonalization": 9.769962616701378e-15,
+  "largest_eigenvector_residual": 5.329070518200751e-15,
+  "crossing_k_over_pi": 0.7555023113227162,
+  "page_mm": [
+    178,
+    70
+  ],
+  "overlaps": []
+}
