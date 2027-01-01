@@ -44,6 +44,17 @@ Each entry takes one precise question, answers it, and gives everything needed t
     <td align="center">Main theorems</td>
     <td align="center">2026&#8209;12&#8209;31</td>
   </tr>
+  <tr>
+    <td colspan="4"><b>Charge order</b></td>
+  </tr>
+</tbody>
+<tbody>
+  <tr>
+    <td><a href="charge-order/cheapest-rearrangements/">The cheapest ways to rearrange a charge crystal</a></td>
+    <td>In the triangular charge crystal at one-third filling, moving one charge costs the least energy. Moving three charges around a hexagon comes second, before any move of two. This holds for every distance of the screening gates.</td>
+    <td align="center">Key steps</td>
+    <td align="center">2027&#8209;01&#8209;01</td>
+  </tr>
 </tbody>
 </table>
 

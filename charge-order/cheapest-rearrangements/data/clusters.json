@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "meaning": "total cost = m J + sum coefficient * V(sqrt(distance_squared))",
+  "convention": "hole sets contain the origin, no rotational quotient",
+  "rows": {
+    "2": {
+      "connected_hole_sets": 6,
+      "eligible_hole_sets": 6,
+      "selected_position_sets": 270,
+      "surviving": 78,
+      "data": [
+        {
+          "coefficients": [
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "count": 6,
+          "example": {
+            "holes": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "added": [
+              [
+                -1,
+                0
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "count": 24,
+          "example": {
+            "holes": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "added": [
+              [
+                -3,
+                1
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              -1
+            ]
+          ],
+          "count": 24,
+          "example": {
+            "holes": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "added": [
+              [
+                -2,
+                0
+              ],
+              [
+                -1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              -3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "count": 24,
+          "example": {
+            "holes": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "added": [
+              [
+                -3,
+                1
+              ],
+              [
+                -1,
+                0
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "3": {
+      "connected_hole_sets": 33,
+      "eligible_hole_sets": 6,
+      "selected_position_sets": 1716,
+      "surviving": 6,
+      "data": [
+        {
+          "coefficients": [
+            [
+              1,
+              -6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              -3
+            ]
+          ],
+          "count": 6,
+          "example": {
+            "holes": [
+              [
+                -2,
+                1
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "added": [
+              [
+                -2,
+                0
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "4": {
+      "connected_hole_sets": 176,
+      "eligible_hole_sets": 12,
+      "selected_position_sets": 21840,
+      "surviving": 0,
+      "data": []
+    }
+  }
+}

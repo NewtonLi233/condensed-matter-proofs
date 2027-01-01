@@ -1,0 +1,656 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "startedUTC": "2027-01-01T04:27:10.298733Z",
+  "flags": [
+    "-j2",
+    "--trust=0",
+    "-DwarningAsError=true",
+    "--root=."
+  ],
+  "sources": {
+    "FullRange/Basic.lean": "941a2c91ccd6d4c4e7da6a36faf99b65ba74a16e91e099670294c3c3d56a40e3",
+    "FullRange/Defect.lean": "2f6054e9384b2c7d71c5383e489045cab7ff13b66d0849bf3fe56ac8a0f29d8e",
+    "FullRange/Hard.lean": "39d38283d1cf477d4d1e32b08d6577f9eb92410efbc783130f781c887b8918f6",
+    "FullRange/Local.lean": "8c6cbb13ccde1f7919ed630afc22b8b9a4af5e26d211a287e7e865a5605533c6",
+    "FullRange/Plateau.lean": "f273a37c4cebd9af7474c9ad7ee497e3e700a252d7d9e5d128f2dab1cd59c3ae",
+    "FullRange/Polynomials.lean": "304d4cc72f5bee1a85976859c6df38f9df0ab7b07be7994897932d5aafbbf025",
+    "FullRange/Rigidity.lean": "50f045f8c6c86875ee871ab05efa536bd9189cdbb21b3e6cfab626fda1b61312",
+    "FullRange/Small.lean": "54a5ccf5f9656589918417db5d2dca9da69c702b661152eff816295b5aaeb045",
+    "FullRange/SmallSupport.lean": "ff55c71a14756ac176690c49cdd4fb19f280347b29400720fc571fbf7e998ae7",
+    "FullRange/Soft.lean": "7790712410105c0819c1467e61fcd7f2736c6d56fccb674add6414a9ae105f7d",
+    "FullRange/Tail.lean": "e115b034c4269d6ab3061c73020a03e6a6013d0a80d052b5d04e75ba3357f000",
+    "FullRange.lean": "7514f0f7403e1114ce5a276a134a41cf85218868df249fa4764c39a3e9583bc3",
+    "SecondLevel.lean": "237a08ca9eb921fc07c4b3fa13f26d6191f2e9691f5543c5062217ef0d64f33b",
+    "lake-manifest.json": "9de50de42c8d7d51a5296ae018c998fc572907edf6e7950a6f4655d7a069a233",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "9bf32312e1c89b2fedea90d03c66976cbf2063459a27921ef438d97a6193c5a5",
+    "scripts/verify.py": "94601454ba66a1c3573bb9169fb7e616dc4923efecb444342c019c5adac5c85c"
+  },
+  "modules": [
+    {
+      "module": "FullRange.Basic",
+      "seconds": 7.548
+    },
+    {
+      "module": "FullRange.Defect",
+      "seconds": 6.449
+    },
+    {
+      "module": "FullRange.Local",
+      "seconds": 7.129
+    },
+    {
+      "module": "FullRange.Polynomials",
+      "seconds": 6.358
+    },
+    {
+      "module": "FullRange.Rigidity",
+      "seconds": 6.48
+    },
+    {
+      "module": "FullRange.Small",
+      "seconds": 6.688
+    },
+    {
+      "module": "FullRange.SmallSupport",
+      "seconds": 4.427
+    },
+    {
+      "module": "FullRange.Tail",
+      "seconds": 8.485
+    },
+    {
+      "module": "FullRange.Hard",
+      "seconds": 7.043
+    },
+    {
+      "module": "FullRange.Soft",
+      "seconds": 9.822
+    },
+    {
+      "module": "FullRange.Plateau",
+      "seconds": 6.107
+    },
+    {
+      "module": "FullRange",
+      "seconds": 5.969
+    },
+    {
+      "module": "SecondLevel",
+      "seconds": 6.376
+    }
+  ],
+  "axioms": {
+    "FullRange.sum_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.pair_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.pair_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.collide_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.line_ends": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.forced_rim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.rim_corners": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.mem_reflected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.forced_reflected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.small_on_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.two_triangle_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.forced_pair_adjacent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.defect_geometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.same_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.orbit_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.hard_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_off": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_shells": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_hard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.nn_filling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.triangle_square_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.nn_zero_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.nn_zero_perfect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.quad_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.quad_translates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.one_rhombus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.rhombus_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_natural": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_consecutive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_defect_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_defect_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.sum_shell_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.sum_shell_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.sum_shell_incidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.sum_defectFour": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.third_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.sum_defectSix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.third_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.energy_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.energy_floor_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.energy_floor_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.canonical_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.grand_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.plateau_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.charge_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.four_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.hpoly_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.gpoly_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.hpoly_at_48": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.gpoly_at_56": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.hpoly_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.gpoly_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.hpoly_at_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.diagonal_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.period_three_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.color_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FullRange.color_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FullRange.color_units": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.three_color_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_perfect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.perfect_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.perfect_horizontal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.perfect_color_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.binary_three_colors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.perfect_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.dpoly_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.dpoly_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.cluster_quartic_nonpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.cluster_U_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.cluster_costs_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.outgoing_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.line_exits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.line_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.exit_products": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.three_exit_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.eight_outgoing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.eight_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.small_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.volume_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.crystal_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.spectral_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.soft_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.spectral_crystal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.supporting_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.rest_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.rest_crystal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_nsmul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.loss_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.orbit_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.orbit_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.orbit_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.orbit_filling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.fullrange_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.gap_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.shell_polynomial_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.cluster_polynomial_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.incidence_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FullRange.h2poly_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.h2poly_at_54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.second_quartic_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.second_quartic_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.second_remainder_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.second_polynomial_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FullRange.second_level_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "job": null,
+  "status": "PASS",
+  "theorem_count": 114,
+  "seconds": 106.404
+}

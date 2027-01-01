@@ -1,0 +1,193 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{11}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Li}\ \emph {et~al.}(2021)\citenamefont {Li},
+  \citenamefont {Li}, \citenamefont {Regan}, \citenamefont {Wang},
+  \citenamefont {Zhao}, \citenamefont {Kahn}, \citenamefont {Yumigeta},
+  \citenamefont {Blei}, \citenamefont {Taniguchi}, \citenamefont {Watanabe},
+  \citenamefont {Tongay}, \citenamefont {Zettl}, \citenamefont {Crommie},\ and\
+  \citenamefont {Wang}}]{Li}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Li}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Li}}, \bibinfo
+  {author} {\bibfnamefont {E.~C.}\ \bibnamefont {Regan}}, \bibinfo {author}
+  {\bibfnamefont {D.}~\bibnamefont {Wang}}, \bibinfo {author} {\bibfnamefont
+  {W.}~\bibnamefont {Zhao}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Kahn}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Yumigeta}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Blei}}, \bibinfo {author}
+  {\bibfnamefont {T.}~\bibnamefont {Taniguchi}}, \bibinfo {author}
+  {\bibfnamefont {K.}~\bibnamefont {Watanabe}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Tongay}}, \bibinfo {author} {\bibfnamefont
+  {A.}~\bibnamefont {Zettl}}, \bibinfo {author} {\bibfnamefont {M.~F.}\
+  \bibnamefont {Crommie}},\ and\ \bibinfo {author} {\bibfnamefont
+  {F.}~\bibnamefont {Wang}},\ }\bibfield  {title} {\bibinfo {title} {Imaging
+  two-dimensional generalized {Wigner} crystals},\ }\href
+  {https://doi.org/10.1038/s41586-021-03874-9} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature}\ }\textbf {\bibinfo {volume} {597}},\ \bibinfo {pages}
+  {650} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kumar}\ \emph {et~al.}(2025)\citenamefont {Kumar},
+  \citenamefont {Lewandowski},\ and\ \citenamefont {Changlani}}]{Kumar}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kumar}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Lewandowski}},\
+  and\ \bibinfo {author} {\bibfnamefont {H.~J.}\ \bibnamefont {Changlani}},\
+  }\bibfield  {title} {\bibinfo {title} {Origin and stability of generalized
+  {Wigner} crystallinity in triangular moir\'e systems},\ }\href
+  {https://doi.org/10.1038/s41535-025-00792-1} {\bibfield  {journal} {\bibinfo
+  {journal} {npj Quantum Mater.}\ }\textbf {\bibinfo {volume} {10}},\ \bibinfo
+  {pages} {95} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2409.13814} {arXiv:2409.13814} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Baernstein}(1997)}]{Baernstein}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Baernstein}, \bibfnamefont {II}},\ }\bibfield  {title} {\bibinfo {title} {A
+  minimum problem for heat kernels of flat tori},\ }in\ \href@noop {} {\emph
+  {\bibinfo {booktitle} {Extremal Riemann Surfaces}}},\ \bibinfo {series}
+  {Contemporary Mathematics}, Vol.\ \bibinfo {volume} {201}\ (\bibinfo
+  {publisher} {American Mathematical Society},\ \bibinfo {address} {Providence,
+  RI},\ \bibinfo {year} {1997})\ pp.\ \bibinfo {pages} {227--243}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {B{\'e}termin}\ and\ \citenamefont
+  {Kn{\"u}pfer}(2018)}]{Born}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {B{\'e}termin}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Kn{\"u}pfer}},\ }\bibfield  {title} {\bibinfo {title} {On {Born}'s
+  conjecture about optimal distribution of charges for an infinite ionic
+  crystal},\ }\href {https://doi.org/10.1007/s00332-018-9460-3} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Nonlinear Sci.}\ }\textbf {\bibinfo
+  {volume} {28}},\ \bibinfo {pages} {1629} (\bibinfo {year}
+  {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Generalised Superintelligence}}(2026)}]{GSI}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Generalised
+  Superintelligence}}},\ }\href@noop {} {\bibinfo {title} {{Certified ground
+  states of long-range lattice gases}}},\ \bibinfo {howpublished}
+  {\href{https://generalised.si/research/lattice-gas-ground-states}{White
+  paper, Theorem 1}} (\bibinfo {year} {2026}),\ \bibinfo {note} {16
+  November}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Canli}(2026)}]{Canli}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Canli}},\ }\href@noop {} {\bibinfo {title} {{Charge order of strongly
+  repelling electrons on the triangular lattice near filling $1/3$, with
+  explicit constants}}},\ \bibinfo {howpublished}
+  {\href{https://github.com/arhancanli/physics-papers/blob/94dec4544d7caa5b04767d93eed59110679724f5/charge-order-triangular/charge-order-triangular.tex}{GitHub
+  preprint, revision 94dec45}} (\bibinfo {year} {2026}),\ \bibinfo {note} {23
+  December}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{National Institute of Standards and
+  Technology}}(2027)}]{DLMF}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{National Institute of
+  Standards and Technology}}},\ }\href@noop {} {\bibinfo {title} {{Digital
+  Library of Mathematical Functions}}},\ \bibinfo {howpublished} {Chap.~20,
+  Eqs.~\href{https://dlmf.nist.gov/20.5.E4}{20.5.4} and
+  \href{https://dlmf.nist.gov/20.7.E33}{20.7.33}} (\bibinfo {year} {2027}),\
+  \bibinfo {note} {accessed 1 January}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kaburagi}\ and\ \citenamefont
+  {Kanamori}(1978)}]{K78}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Kaburagi}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Kanamori}},\ }\bibfield  {title} {\bibinfo {title} {Ground state structure
+  of triangular lattice gas model with up to 3rd neighbor interactions},\
+  }\href {https://doi.org/10.1143/jpsj.44.718} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. Soc. Jpn.}\ }\textbf {\bibinfo {volume} {44}},\ \bibinfo
+  {pages} {718} (\bibinfo {year} {1978})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Miao}\ \emph {et~al.}(2021)\citenamefont {Miao},
+  \citenamefont {Wang}, \citenamefont {Huang}, \citenamefont {Chen},
+  \citenamefont {Lian}, \citenamefont {Wang}, \citenamefont {Blei},
+  \citenamefont {Taniguchi}, \citenamefont {Watanabe}, \citenamefont {Tongay},
+  \citenamefont {Wang}, \citenamefont {Xiao}, \citenamefont {Cui},\ and\
+  \citenamefont {Shi}}]{optical}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Miao}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Wang}}, \bibinfo
+  {author} {\bibfnamefont {X.}~\bibnamefont {Huang}}, \bibinfo {author}
+  {\bibfnamefont {D.}~\bibnamefont {Chen}}, \bibinfo {author} {\bibfnamefont
+  {Z.}~\bibnamefont {Lian}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Wang}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Blei}}, \bibinfo
+  {author} {\bibfnamefont {T.}~\bibnamefont {Taniguchi}}, \bibinfo {author}
+  {\bibfnamefont {K.}~\bibnamefont {Watanabe}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Tongay}}, \bibinfo {author} {\bibfnamefont
+  {Z.}~\bibnamefont {Wang}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Xiao}}, \bibinfo {author} {\bibfnamefont {Y.-T.}\ \bibnamefont {Cui}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.-F.}\ \bibnamefont {Shi}},\ }\bibfield
+  {title} {\bibinfo {title} {Strong interaction between interlayer excitons and
+  correlated electrons in {WSe$_2$/WS$_2$} moir\'e superlattice},\ }\href
+  {https://doi.org/10.1038/s41467-021-23732-6} {\bibfield  {journal} {\bibinfo
+  {journal} {Nat. Commun.}\ }\textbf {\bibinfo {volume} {12}},\ \bibinfo
+  {pages} {3608} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {de~Moura}\ and\ \citenamefont
+  {Ullrich}(2021)}]{Lean4}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {de~Moura}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ullrich}},\ }\bibfield  {title} {\bibinfo {title} {The {Lean} 4 theorem
+  prover and programming language},\ }in\ \href
+  {https://doi.org/10.1007/978-3-030-79876-5_37} {\emph {\bibinfo {booktitle}
+  {Automated Deduction -- {CADE} 28}}},\ \bibinfo {series} {Lecture Notes in
+  Computer Science}, Vol.\ \bibinfo {volume} {12699},\ \bibinfo {editor}
+  {edited by\ \bibinfo {editor} {\bibfnamefont {A.}~\bibnamefont {Platzer}}\
+  and\ \bibinfo {editor} {\bibfnamefont {G.}~\bibnamefont {Sutcliffe}}}\
+  (\bibinfo  {publisher} {Springer},\ \bibinfo {address} {Cham},\ \bibinfo
+  {year} {2021})\ pp.\ \bibinfo {pages} {625--635}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{The mathlib Community}}(2020)}]{Mathlib}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{The mathlib
+  Community}}},\ }\bibfield  {title} {\bibinfo {title} {The {Lean} mathematical
+  library},\ }in\ \href {https://doi.org/10.1145/3372885.3373824} {\emph
+  {\bibinfo {booktitle} {Proceedings of the 9th {ACM SIGPLAN} International
+  Conference on Certified Programs and Proofs}}}\ (\bibinfo  {publisher}
+  {ACM},\ \bibinfo {address} {New York},\ \bibinfo {year} {2020})\ pp.\
+  \bibinfo {pages} {367--381}\BibitemShut {NoStop}%
+\end{thebibliography}%

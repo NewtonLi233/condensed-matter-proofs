@@ -1,0 +1,20 @@
+{
+  "python": "3.14.5",
+  "matplotlib": "3.10.9",
+  "numpy": "2.4.6",
+  "largest_difference_from_formulas_meV": 4.618527782440651e-14,
+  "fig1": {
+    "page_mm": [
+      178.0,
+      84.0
+    ],
+    "overlaps": []
+  },
+  "fig2": {
+    "page_mm": [
+      178.0,
+      66.0
+    ],
+    "overlaps": []
+  }
+}

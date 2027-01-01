@@ -1,0 +1,250 @@
+% REVTeX 4.2, PRL reprint style. Build with build.py.
+\documentclass[aps,prl,reprint,groupedaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Dt}{D_{\triangle}}
+\newcommand{\Dn}{D_{\mathrm{NN}}}
+\newcommand{\mi}{\mathcal{M}}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\wk}{\mathrm{d}\omega_d}
+\begin{document}
+\title{Low-Energy Charge Rearrangements in Triangular Moir\'e Wigner Crystals}
+\author{Zhiwei Li}
+\noaffiliation
+\date{January 1, 2027}
+\begin{abstract}
+Can the energy of displacing one charge predict the cost of rearranging several charges?
+For a classical lattice gas at one-third filling and any positive separation of two symmetric metallic gates, we determine the first two distinct energies among all nonzero, finite, charge-conserving rearrangements of the crystal.
+A single nearest-neighbor displacement comes first. Three charges reversing the alternating occupation of a hexagon come second.
+A nearest-neighbor repulsion fitted to the first cost always overestimates the second. The two costs approach their large-spacing limits with inverse third and seventh powers.
+\end{abstract}
+\maketitle
+
+
+At one electron per three moir\'e sites, imaging resolves a triangular crystal in WSe$_2$/WS$_2$~\cite{Li}. The long-range electric field of an individual carrier might suggest that many interaction shells are needed even to describe a small displacement. Yet Kumar, Lewandowski, and Changlani~\cite{Kumar} found that a nearest-neighbor interaction fitted to a single displacement captures the charge-ordering temperature remarkably well. They raised the question of which excitations such a reduction might miss.
+
+The simplest test is to rank the static costs of rearranging resident charges. Comparing a few local patterns leaves open whether a large patch, shifted into a different registry, could cost less than any of them. We bound all such patches and show that the single-displacement fit fails already at the second distinct cost. The competing configuration involves three charges. Its unusually weak dependence on the gates follows from two exact cancellations in the distances between the six changed sites.
+
+\textit{Model.---}Use the moir\'e period $a$ and $E_0=e^2/(4\pi\epsilon_0\ep a)$ as units. On $\Lambda=\ZZ u+\ZZ v$, the unit vectors $u,v$ enclose $60^\circ$. We set hopping to zero and take $n_x\in\{0,1\}$, ignoring spin multiplicity. The layer lies halfway between two metal plates separated by $d$ in lattice units. The image interaction~\cite{Kumar} is
+\begin{equation}
+ V_d(r)=\sum_{\ell\in\ZZ}\frac{(-1)^\ell}{\sqrt{r^2+\ell^2d^2}},
+ \quad r>0,\qquad V_d(0)=0 .
+ \label{pot}
+\end{equation}
+The sum is symmetric. We keep the full interaction. The reference $n_*$ occupies $x=iu+jv$ if $i-j=0\bmod 3$. Fix $K$ by $(K\cdot u,K\cdot v)=(2\pi/3,-2\pi/3)$. Write
+\begin{align}
+ J&=-\sum_{x\in\Lambda}V_d(|x|)\cos(K\cdot x),\notag\\
+ (A,B,C)&=(V_d(1),V_d(\sqrt3),V_d(2)).
+ \label{shell}
+\end{align}
+
+Let $\delta=n-n_*$ be nonzero with finite support and $\sum_x\delta_x=0$. If $m$ particles are removed and $m$ are added, the total energy change is
+\begin{equation}
+ \Delta=mJ+\sum_{\{x,y\}}\delta_x\delta_y V_d(|x-y|).
+ \label{diff}
+\end{equation}
+The sum counts unordered pairs of distinct changed sites. Indeed $n_*=(1+2\cos(K\cdot x))/3$, so the background potential on an empty site exceeds that on an occupied site by $J$.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig1.pdf}
+\caption{\label{fig:patterns}Low-energy rearrangements of the crystal at one-third filling.
+(a) One charge moves to a neighboring site. (b) Three charges reverse the occupation around a hexagon (dashed) with a vacant center. (c) Two charges move.
+Gray circles, unchanged charges. Open and filled colored circles, removed and added charges. Lines join the new occupied nearest neighbors, of which there are two, three and three.
+(d) Costs at $d=10$ for the parameters of Table~\ref{tab}. The square is the cost of (b) and (c) in the nearest-neighbor model fitted to (a).}
+\end{figure*}
+
+\textit{Result.---}On the infinite lattice, for every $d>0$ the two lowest distinct costs in Eq.~\eqref{diff} are
+\begin{align}
+ D_1 &= J-A,\qquad \Dt=3J-6A+6B-3C,\label{two}\\
+ 0&< D_1 < \Dt < \tfrac32 D_1 .\label{order}
+\end{align}
+Only a nearest-neighbor displacement gives $D_1$. Only the flip $101010\leftrightarrow010101$ around the six neighbors of a vacant site gives $\Dt$. The center stays vacant [Fig.~\ref{fig:patterns}(b)]. For example, remove charges at $0,u+v,2v-u$ and add them at $u,v-u,2v$. The two triangles have the same center $v$. This describes a change of occupation, without specifying a path or a transition rate.
+
+Count occupied nearest-neighbor pairs by $p$. A displacement to a nearest neighbor creates $p=2$, and the hexagon flip creates $p=3$. We will show that no allowed change has $p<2$. Thus fitting the first cost fixes a pure nearest-neighbor repulsion to $D_1/2$ and forces the next distinct cost to $\Dn=3D_1/2$.
+
+\begin{table}[t]
+\caption{\label{tab}Classical total costs in meV at $d=10$ using $a=7.98$ nm and $\ep=3.9$ from Ref.~\cite{Kumar}. The pair moves from $\{0,u+v\}$ to $\{u,v\}$. The energies agree by construction in the first row.}
+\begin{ruledtabular}
+\begin{tabular}{lcrr}
+Rearrangement & $p$ & Full interaction & Fitted model\\
+\hline
+One displacement & 2 & 25.046 & 25.046\\
+Hexagon flip & 3 & 27.333 & 37.569\\
+Two-charge pair & 3 & 30.618 & 37.569
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+At the parameters of Table~\ref{tab}, our fitted interaction is $12.523$ meV, or $6.92$ times the reference hopping of $1.81$ meV used in Ref.~\cite{Kumar}. The hopping serves only as a unit here. The full model places the flip just $2.287$ meV above the first cost. Counting short bonds alone puts it $12.523$ meV above that cost and makes it degenerate with the two-charge pair [Fig.~\ref{fig:patterns}(d)].
+
+
+Opposite pairs on the hexagon contribute $-3C$.
+
+\textit{A bound independent of the patch size.---}The minimum of the triangular heat kernel~\cite{Baernstein} underlies the Fourier approach to periodic charge order~\cite{Born}. Recent work has certified long-range ground states at discrete gate separations~\cite{GSI}. Canli~\cite{Canli} proves minimality against finite changes at a suitable chemical potential and gives explicit stability windows at six gate distances. Ranking finite changes requires more information than their nonnegativity. We bound the cost from below in terms of the number of occupied nearest-neighbor bonds.
+
+First take a periodic $L\times L$ cell, $3\mid L$, with $N=L^2$, $M=\sum_x n_x$, and $P=M-N/3$. The energy $E_d$ per cell is half the sum of $n_xn_{x+r}V_d(|r|)$ over one cell of $x$ and all nonzero $r\in\Lambda$, including nonzero images. Denote the occupied bond counts at distances $1,\sqrt{3},2$ by $p,b,c$, counted with translation multiplicity. We show
+\begin{equation}
+ E_d(n)-E_d(n_*)\ge \mu_*P+\kappa p,\qquad \kappa>0.
+ \label{mainbound}
+\end{equation}
+
+Put $z=e^{-t}$, with $t$ an integration variable. The Laplace transform and the Jacobi product~\cite{DLMF} give
+\begin{align}
+ V_d(r)&=\int_0^\infty z^{r^2}\,\wk,\quad r>0,\notag\\
+ \wk&=\theta_d(t)\,\dd t/\sqrt{\pi t},\qquad
+ \theta_d(t)=\sum_{\ell\in\ZZ}(-1)^\ell z^{d^2\ell^2}.
+ \label{mix}
+\end{align}
+Symmetric partial sums are bounded by one. The product for $\theta_d$ has factors $(1-y^{2j})(1-y^{2j-1})^2$ with $y=z^{d^2}$, $j\ge1$. Thus the weight is positive and increases strictly in both $t$ and $d$. Poisson summation gives exponential decay in $1/t$ at the origin, ensuring absolute summability of $V_d$ on the lattice at finite $d$.
+
+Split at $t_0=3/5$. Let $R_t,F_t$ be the Fourier values at $0,K$ of $z^{|x|^2}$ with its origin removed. The Poisson transform on the reciprocal lattice is a shifted triangular Gaussian. Its minimum lies at the triangle centers $\pm K$ modulo the reciprocal lattice~\cite{Baernstein}. At density $\rho=M/N$, Parseval and $n_x^2=n_x$ bound the Gaussian energy from below by $N[R_t\rho^2+F_t\rho(1-\rho)]/2$. The crystal saturates this bound. Taking the tangent at $\rho=1/3$ gives a cost of at least $(R_t/3+F_t/6)P$ on the low-$t$ segment.
+
+On the high-$t$ segment, let $Q=i^2+ij+j^2$ and sum over $i\ge1$, $j\ge0$. Set
+\begin{equation}
+ S=\sum z^{3Q},\qquad T=\sum(i+j)z^{3Q}.
+ \label{sectors}
+\end{equation}
+Write $S_d,T_d,W_k$ for the integrals of $S,T,z^k$ over $t\ge t_0$ with measure $\wk$. For a displacement $h$, the loss $M-\sum_x n_x n_{x+h}$ equals half the Hamming distance to the translate. It is subadditive in $h$. On the occupied sublattice use steps $u+v,2v-u$. For a path of $i+j$ steps, summing the loss over its three rotations by $0,60,120$ degrees costs at most $(i+j)(3M-b)$. These paths cover all same-color displacements once up to reversal. Their energy is therefore at least $3MS_d-T_d(3M-b)$, with reference $NS_d$. Among the other colors retain just $W_1p+W_4c$.
+
+Local counting, in the spirit of short-range lattice-gas bounds~\cite{K78}, gives
+\begin{align}
+ 5p+b&\ge12M-3N,\quad p\ge\max(0,3P),\notag\\
+ 6p+2b+c&\ge15M-3N .
+ \label{local}
+\end{align}
+Sum $\binom h2\ge h-1$ for the occupation $h$ of each unit rhombus, then each upward unit triangle. For the last inequality sum $\binom h2\ge(1-n_x)(2h-3)$ over centers $x$ with $h$ occupied neighbors. The left side counts $2p+2b+c$.
+Eliminate $c$ first. The coefficient of $b$ is $T_d-2W_4>0$ \emph{after integration}, as proved below. Eliminating $b$ gives Eq.~\eqref{mainbound} with
+\begin{align}
+ \kappa&=W_1-5T_d+4W_4,\notag\\
+ \mu_*&=\int_0^{t_0}(R_t/3+F_t/6)\,\wk
+       +3S_d+9T_d-9W_4 .
+ \label{constants}
+\end{align}
+At $P=0$, equality at the minimum requires $p=0$. Every unit triangle then has one particle. Comparing triangles sharing an edge forces the occupation to repeat on each color. The three translates exhaust the periodic minima. The crystal minimizes $E_d-\mu M$ for $\mu_*\le\mu\le\mu_*+3\kappa$. Applying Eq.~\eqref{mainbound} at $P=\pm1$ also bounds the addition-removal second difference below by $3\kappa$. Embedding a fixed neutral defect in successively larger compatible cells gives $\Delta\ge\kappa p$ by summability.
+
+
+\textit{Which changes can be cheap?---}Introduce the excess costs
+\begin{equation}
+ U=J-2A+B,\qquad V=2J-5A+6B-3C .
+ \label{excess}
+\end{equation}
+We establish below that
+\begin{equation}
+ 0<V<U,\qquad \Dt=D_1+V<4\kappa .
+ \label{key}
+\end{equation}
+This excludes every $p\ge4$. For $p\le3$ the first inequality of Eq.~\eqref{local} bounds the loss of same-color edges by $N-b\le5p\le15$.
+
+Let $H$ be the $m$ holes in the original color and $Y_1,Y_2$ the added sites in the other colors. If $f_X$ counts edges of length $\sqrt3$ in $X$, then
+\begin{equation}
+ N-b=\sum_{X=H,Y_1,Y_2}(3|X|-f_X).
+\end{equation}
+Each summand bounds from above the sum of the numbers of nonempty lines in the three sublattice directions. Indeed, $k$ points on a line form at most $k-1$ edges. For $H$, and separately for the additions with color retained in the line labels, any two line labels determine a point. The product of any two line counts is thus at least $m$. If $m\ge5$, the three counts sum to at least eight on each side. That would require a loss of at least 16. Hence $m\le4$, regardless of the diameter of the change.
+
+Each added site is the center of a triangle of the original sublattice. Among the $m$ selected triangles let $r$ count incidences with holes, $e$ pairs sharing an edge, and $s_0,s_3$ triangles with zero or three holes. Then $p=3m-r+e$. If $k_i$ counts holes in triangle $i$, then
+\begin{align}
+ r-m+s_0+s_3&=\sum_i\binom{k_i}{2}\le f_H+e,\notag\\
+ f_H&\ge2m-p+s_0+s_3 .
+ \label{incidence}
+\end{align}
+A repeated hole edge requires a shared edge. Equality requires every hole edge to be covered.
+
+Four holes have at most five edges, with equality only for a rhombus. Equation~\eqref{incidence} would force all five edges to be covered with $s_3=0$, impossible for the shared diagonal. Three holes require all three edges and no full triangle. Each edge must be covered from outside, giving precisely the hexagon flip. Two holes require one edge. Choosing both adjacent centers gives $D_1+U$. If only one is chosen, place the holes at $0,u+v$ and this center at $u$. By reflection the other center $w$ touches only $u+v$. For $w\in\{2u+v,u+2v,2u,2v\}$ one has $|w-u|<|w|$. Its extra cost over $D_1+U$ is $V_d(|w-u|)-V_d(|w|)>0$.
+
+In all surviving cases with $m\ge2$ we have $p=3$. A single displacement of length $r$ costs $J-V_d(r)$, with $p=2$ at $r=1$ and $p=3$ otherwise. The next allowed length is 2, since the $\sqrt3$ shell has the original color. Now
+\begin{align}
+ A-C-U&=U-V+4(B-C)>0,\notag\\
+ \Dn-\Dt&=\tfrac32(U-V+B-C)>0 .
+ \label{surplus}
+\end{align}
+With Eq.~\eqref{key} this proves the ranking, including the equality cases. Every remaining energy lies at least $\min(4\kappa-\Dt,U-V)>0$ above $\Dt$.
+
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig2.pdf}
+\caption{\label{fig:gates}Dependence on the gate separation in units of the period $a$.
+(a) The two lowest costs and the second cost in the fitted nearest-neighbor model (squares), for $a=7.98$ nm and $\ep=3.9$.
+(b) Difference between each cost and its limit for large $d$. Dashed lines are the leading terms of Eq.~\eqref{power}.}
+\end{figure*}
+
+\textit{Why the gates distinguish the two changes.---}Write $\eta(s)=(1-2^{1-s})\zeta(s)$ and $\Omega=\sqrt3/2$. For the reciprocal lattice $\Lambda^*$ in the $2\pi$ convention, Poisson summation gives
+\begin{equation}
+ J=J_\infty-\frac{2\log2}{d}
+ +\frac{4\pi}{\Omega}\sum_{G\in\Lambda^*}
+ \frac{1}{q_G(e^{dq_G}+1)},\quad q_G=|K+G|.
+ \label{ewald}
+\end{equation}
+Here $J_\infty=-\int_0^\infty F_t\,\dd t/\sqrt{\pi t}$. The smallest $q_G$ is $4\pi/3$. For fixed $r>0$, subtract the harmonic part of the images in Eq.~\eqref{pot} and expand the remainder to obtain
+\begin{align}
+ V_d(r)&=\frac1r-\frac{2\log2}d+\frac{\eta(3)r^2}{d^3}
+ -\frac{3\eta(5)r^4}{4d^5}\notag\\
+ &\hspace{1.2cm}+\frac{5\eta(7)r^6}{8d^7}+O_r(d^{-9}).
+\end{align}
+The $d^{-1}$ terms cancel in both costs. For the flip the weighted moments $-6+6\cdot3^j-3\cdot4^j$ at $j=1,2,3$ are $0,0,-36$. Thus
+\begin{align}
+ D_1(\infty)-D_1(d)&=\eta(3)d^{-3}+O(d^{-5}),\notag\\
+ \Dt(\infty)-\Dt(d)&=\tfrac{45}{2}\eta(7)d^{-7}+O(d^{-9}).
+ \label{power}
+\end{align}
+These are limits of finite differences. No bare infinite Coulomb energy is needed.
+
+For the parameters of Table~\ref{tab}, the two deficits are $0.0414$ and $0.0000964$ meV. The different powers [Fig.~\ref{fig:gates}(b)] and the splitting of the two $p=3$ patterns provide two checks on models of the resident charges. Charge conservation here refers to a classical rearrangement. A finite-hopping spectrum, an activation barrier or a shift in interlayer exciton emission~\cite{optical} would each require additional physics.
+
+
+\textit{Verification.---}Lean~4 and Mathlib~\cite{Lean4,Mathlib} check the local counting inequalities, a conditional periodic energy bound, support bounds and the final polynomial comparisons. The heat-kernel input, the reduction of the screened potential to the assumed data, the geometric case analysis and the limits use written proofs. Integer and rational programs check the small patterns and scalar integrals. OpenAI Codex assisted with the derivations, searches, formalization, numerical checks and writing. Anthropic Claude prepared this version, repeated the numerical ranking with separate code and drew the figures.
+\bibliography{references}
+
+\section*{End Matter}
+
+\textit{Uniform sign estimates.---}Here we prove Eq.~\eqref{key} for the continuous range of $d$. In this section an unweighted integral uses $\dd t/\sqrt{\pi t}$. If a lower function changes sign once from negative to positive and has positive unweighted integral, its integral weighted by $\theta_d$ is positive. To see this, bound the weight by its value at the crossing on both sides, with the inequality reversed on the negative side. On $[t_0,\infty)$, $z^3-2z^4$ crosses at $\log 2$ and has unweighted integral greater than $0.004899$. Hence $T_d\ge W_3>2W_4$.
+
+Set $J(t)=-F_t$. On $0<t\le t_0$,
+\begin{equation}
+ 0\le1-J(t)=\frac{\pi}{\Omega t}\sum_G e^{-q_G^2/(4t)}<0.015 .
+ \label{recbound}
+\end{equation}
+Indeed $9q_G^2/(16\pi^2)=1+3(i^2-ij+j^2+i-j)$ for integers $i,j$. The value 1 occurs three times. Each other value $\ell\ge4$ occurs at most $36\ell$ times by enclosing the corresponding ellipse in a square. Each term including $1/t$ increases up to $t_0$. There the prefactor is below $6.1$ and the first exponential is below $1/1400$. This proves Eq.~\eqref{recbound}. To obtain Eq.~\eqref{ewald}, split $J(t)=1-(1+F_t)$ in $J-J_\infty$. The constant gives the alternating harmonic sum. In the reciprocal part each nonzero image $\ell$ uses
+\[
+ \int_0^\infty t^{-3/2}e^{-\ell^2 d^2 t-q_G^2/(4t)}\,\dd t
+ =2\sqrt\pi\, e^{-|\ell|dq_G}/q_G .
+\]
+The resulting double sum converges absolutely.
+
+On $t\ge t_0$ let $R=\sum_{i-j\ne0\bmod 3}z^Q$ in the sector of Eq.~\eqref{sectors}. Rotation and the two values of the cosine give $J(t)=3R-6S$. With $z\le0.55$ we have
+\begin{align}
+ 0&\le S-z^3-z^9-z^{12}\le4z^{21},\notag\\
+ T&\le z^3+2z^9+2z^{12}+10z^{21},\notag\\
+ 0&\le R-z-z^4-2z^7\le5z^{12}.
+ \label{tay}
+\end{align}
+For $k=i+j$ there are $k$ terms and $Q\ge3k^2/4$. The $k=3$ contribution to $S$ is $2z^{21}+z^{27}$. For $k\ge4$, $3Q\ge k+32$, so the remaining tails are bounded by the sums of $kz^{k+32}$ and $k^2z^{k+32}$. For $R$, the $k=4$ term is $2z^{13}+z^{16}$ and $Q\ge k+14$ for $k\ge5$. Summing the geometric bounds gives Eq.~\eqref{tay}.
+
+For $t\ge t_0$, the integrand $\lambda=z-5T+4z^4$ of $\kappa$ satisfies
+\[
+ \lambda/z\ge 1-5z^2+4z^3-10z^8-10z^{11}-50z^{20}>0
+\]
+because the polynomial decreases up to $0.55$ and stays positive there. For $U-V$, use $J(t)\le1$ on the low segment and Eq.~\eqref{tay} on the high segment. The respective lower bounds are
+\begin{align*}
+ &(1-z)^2(3z^2+z-1)>0 &&(z\ge e^{-t_0}),\\
+ &z^3(1-6z^4+6z^6-9z^9)>0 &&(z\le e^{-t_0}).
+\end{align*}
+Thus the overestimate in Eq.~\eqref{surplus} also grows strictly with $d$, since its integrand is positive at every $t$.
+
+For $V$ and $4\kappa-\Dt$ use the low-segment lower functions
+\begin{align*}
+ l_1&=1.97-5z+6z^3-3z^4,\\
+ l_2&=-3(1-z)^3(1+z).
+\end{align*}
+Both are negative for $e^{-t_0}\le z<1$. For $l_1$ use convexity on $[0.54,1]$. The high-segment bounds from Eq.~\eqref{tay} are $zP_1,zP_2$ with
+\begin{align*}
+ P_1&=1-6z^2+3z^3+12z^6-12z^8\\
+ &\hspace{13mm}-12z^{11}-48z^{20},\\
+ P_2&=1-8z^2+10z^3-18z^6-22z^8\\
+ &\hspace{13mm}-67z^{11}-200z^{20}.
+\end{align*}
+Both decrease on $[0,0.55]$ and are negative at $0.54$. Indeed $P_1'/z\le-12+9z+72z^4$ and $P_2'/z\le-16+30z-108z^4$, using a split at $1/2$ for the latter. The joined lower functions therefore have one sign change each. Their respective unweighted integrals lie in $(0.023399,0.023400)$ and $(0.044212,0.044213)$. The weight argument proves Eq.~\eqref{key}.
+
+For reproducibility, the low integral of $z^k$ divided by $2\sqrt{t_0/\pi}$ is enclosed by the sum of $(-kt_0)^j/[j!(2j+1)]$ for $0\le j<84$ with absolute error at most $(kt_0)^{84}/(84!\,169)$. For $k>0$ the full integral is $1/\sqrt{k}$. The quoted intervals follow by subtraction with outward rational bounds on square roots and $\pi$. The gate-dependent energies in Table~\ref{tab} use floating-point sums separately from these sign tests.
+\end{document}
