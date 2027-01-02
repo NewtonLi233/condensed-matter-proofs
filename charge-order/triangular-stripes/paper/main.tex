@@ -1,0 +1,134 @@
+% REVTeX 4.2, PRL reprint style. Build with build.py.
+\documentclass[aps,prl,reprint,groupedaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage{graphicx,bm,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ee}{{\bm e}}
+\newcommand{\ff}{{\bm f}}
+\newcommand{\kk}{{\bm k}}
+\newcommand{\rr}{{\bm r}}
+\newcommand{\xx}{{\bm x}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\Dt}{\mathcal D}
+\newcommand{\Lt}{\mathcal L}
+\newcommand{\Bt}{\mathcal B}
+\newcommand{\HC}{\mathcal H}
+\begin{document}
+\title{Stripes at Half Filling of a Triangular Lattice with Long-Range Repulsion}
+\author{Zhiwei Li}
+\noaffiliation
+\date{January 2, 2027}
+\begin{abstract}
+Charges on a half-filled triangular lattice are often found to form straight stripes when the repulsion has a long range. We prove that exactly six stripe patterns have the lowest energy among all periodic patterns of any period, and among all translation-invariant states, for every summable repulsion that is a positive mixture of Gaussians. This covers all inverse powers $r^{-\alpha}$ with $\alpha>2$ and point charges or Gaussian orbitals between two metal gates at any distance. The zero-field Ising antiferromagnet with these couplings has the same six ground states. The argument also settles the fillings $1/4$, $1/3$, $2/3$, and $3/4$, gives charge gaps with a bound that does not depend on the system size, and extends to sites that can hold several particles. The main statements are checked in Lean~4.
+\end{abstract}
+\maketitle
+
+The charge patterns imaged in WSe$_2$/WS$_2$ moir\'e lattices change from triangular at one third to stripes at one half and honeycomb at two thirds~\cite{Jin,Li}. Why does the half-filled system give up threefold rotation symmetry? With a repulsion between nearest neighbors alone, the number of ground states grows exponentially with the area~\cite{Wannier}. Adding distant neighbors often selects stripes~\cite{Slutskin,Matty,Koziol,Kumar}. Yet the Fourier transform of the repulsion is lowest at the corners $K$ of the Brillouin zone, while a stripe lives at an edge midpoint $M$.
+
+This mismatch leaves room for a crystal with an arbitrarily large period. Koziol \emph{et al.}~\cite{Koziol} found six stripes in a search over bounded cells and pointed out that a rigorous proof for the full lattice was pending. A recent white paper~\cite{GSI} combined local constraints with Fourier bounds to certify the stripes and four other crystals for a list of inverse powers and gate distances. Here we treat all inverse powers and gate distances at once, together with every other positive mixture of Gaussians. For triangular sublattices, as at fillings $1/3$ and $1/4$, universal optimality in the plane~\cite{A2} already gives the minimum. It cannot help at half filling, because no sublattice of index two is triangular: $i^2+ij+j^2$ never equals two.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig1.pdf}
+\caption{\label{fig:patterns}All ground states at the five fillings. Large dots are occupied sites, and lines join occupied nearest neighbors. (a)~The six stripes: three directions and two positions. (b)--(e)~One representative for each of the other fillings, with the number of patterns that differ by a translation.}
+\end{figure*}
+
+Our local observable is the total charge of an elementary triangle. It is an integer, and its form factor vanishes at $K$. Counting integer charges on triangles and on blocks of four sites removes the corner minimum from the competition. Repeating the triangle sum extends the argument to very broad interactions.
+
+\emph{Model and result.}---Use unit primitive vectors $\ee,\ff$ at $60^\circ$, with $Q(i,j)=i^2+ij+j^2$ for the squared length of $\rr=i\ee+j\ff$. Let $n_{\xx}$ be the particle number at site $\xx$ of an $L\times L$ torus, $N=L^2$, and $\nu=N^{-1}\sum_{\xx} n_{\xx}$. Without hopping the energy is
+\begin{equation}
+ 2\HC_V(n)=\sum_{\xx,\rr}V(\rr)n_{\xx} n_{\xx+\rr}-U N\nu .
+ \label{eq:energy}
+\end{equation}
+Here $U=V(0)$, $\rr$ ranges over the infinite lattice and $n$ is continued periodically. This keeps all period images and counts an on-site pair once. For $\rr\ne0$ take a nonzero positive measure $\mu$ on $t>0$ and set
+\begin{equation}
+ V(\rr)=\int_0^\infty e^{-tQ(\rr)}\,d\mu(t),\qquad
+ \sum_{\rr\ne0} V(\rr)<\infty .
+ \label{eq:class}
+\end{equation}
+We allow two versions. For $n_{\xx}\in\{0,1\}$ the value of $U$ does not matter. For arbitrary $n_{\xx}=0,1,2,\ldots$ we require $U=\int d\mu<\infty$.
+
+\emph{Theorem.}---In either version, the minimizers at fillings $1/4$, $1/3$, $1/2$, $2/3$, $3/4$ on every compatible torus are exactly the $4$, $3$, $6$, $3$, $4$ patterns of Fig.~\ref{fig:patterns}. Compatible means $2\mid L$ for $\rho=m/4$ and $3\mid L$ for $\rho=m/3$. At each $\rho$ an open interval of chemical potentials, independent of $L$, selects just those patterns. With $E_L(j)$ the minimum at particle number $j$, the charge gap
+\begin{equation}
+ \Delta_L(\rho)=E_L(N\rho+1)+E_L(N\rho-1)-2E_L(N\rho)
+ \label{eq:gap}
+\end{equation}
+has a strictly positive lower bound independent of $L$.
+
+Every periodic pattern, with any cell, fits on some compatible torus, so no period is excluded. For translation-invariant states of mean density $\rho$ and finite second moment, minimal energy forces support on the same patterns. In open boxes the patterns minimize the limiting energy per site at fixed limiting filling.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig2.pdf}
+\caption{\label{fig:bound}Why the stripes win. (a)~Fourier sum $v(\kk)$ of the repulsion $1/r^3$ without the on-site term, and a lower bound of the form of Eq.~(\ref{eq:M}). The corner $K$ is lower than the edge midpoint $M$, where the stripes have their weight. (b)~Energy per site above the stripes for the best other half-filled pattern with at most $16$ sites per cell, from a complete enumeration, for $V(1)=1$. Dots are the computed exponents.}
+\end{figure*}
+
+\emph{Two Fourier bounds.}---Write $x=\kk\cdot\ee$, $y=\kk\cdot\ff$ and $v(\kk)=\sum_{\rr} V(\rr)\cos(ix+jy)$. Use subscripts $\Gamma,M,K$ for $(x,y)=(0,0)$, $(\pi,0)$, $(4\pi/3,2\pi/3)$. Define
+\begin{align}
+ P(\kk)&=\abs{1+e^{ix}+e^{iy}}^2, \nonumber\\
+ D(\kk)&=3-\cos 2x-\cos 2y-\cos 2(x-y).
+ \label{eq:PD}
+\end{align}
+The corner minimizes the Fourier series of a Gaussian on the triangular lattice~\cite{Baernstein,Faulhuber}. We need a quantitative version. There are $a,b,k>0$ for which
+\begin{align}
+ v(\kk)&\ge v_K+kP(\kk), \label{eq:K}\\
+ v(\kk)&\ge v_M+a[P(\kk)-1]+bD(\kk).
+ \label{eq:M}
+\end{align}
+Equation~(\ref{eq:M}) subtracts a nearest-neighbor term as in Ref.~\cite{GSI}. Its factor $P-1$ is negative at $K$ [Fig.~\ref{fig:bound}(a)]. The term $bD$ vanishes only at $\Gamma$ and at the three edge midpoints, and will enforce a period of two. The Supplemental Material (SM), Secs.~I--V, derives both bounds for every Gaussian width, and they survive integration over $\mu$.
+
+\emph{Thirds.}---Let $X=\sum_{\xx} n_{\xx}(n_{\xx}-1)$ and $\Lt_m=\sum_\triangle(\sum_{\xx\in\triangle}n_{\xx}-m)^2$, counting both triangle orientations. For $\rho=m/3$, put $s=\nu-\rho$, $\gamma_K=v_\Gamma-v_K-9k$ and
+\begin{equation}
+ e_\rho=\tfrac12[v_\Gamma\rho^2+v_*\rho(1-\rho)-U\rho],
+ \label{eq:eref}
+\end{equation}
+with $*=K$. Parseval's identity applied to Eq.~(\ref{eq:K}) gives
+\begin{align}
+ \HC_V(n)&\ge N(e_\rho+\mu_\rho s+\gamma_Ks^2/2)
+                      +k\Lt_m/4+v_K X/2,\label{eq:kbound}\\
+ 2\mu_\rho&=2\rho(v_\Gamma-v_K)+v_K-U.\nonumber
+\end{align}
+Here $\gamma_K\ge0$, and $\Lt_m\ge6N|s|$ because the counts are integers. At $s=0$, attaining $\HC_V=Ne_\rho$ forces single occupation and the correct count on every triangle. Comparing adjacent triangles then fixes the charge on each color class $i-j\bmod 3$. This gives $\Delta_L\ge 3k+\gamma_K/N$.
+
+\emph{How integers select the stripe.}---At $\rho=m/4$ the patterns of period two have all their nonuniform weight at the three $M$ points. Their energy is Eq.~(\ref{eq:eref}) with $*=M$. Define $\Dt$ by summing $(n_{\xx+2\bm u}-n_{\xx})^2$ over all origins and $\bm u=\ee,\ff,\ee-\ff$. Write $\Bt_m$ for the squared count error summed over all translates of the block $\{0,\ee,\ff,\ee+\ff\}$. For $\delta=\min(a,b)$ and $\gamma_M=v_\Gamma-v_M-8a$, Eq.~(\ref{eq:M}) implies
+\begin{align}
+ \HC_V(n)&\ge N(e_\rho+\mu_\rho s+\gamma_Ms^2/2)
+       +\delta\Bt_m/4 \nonumber\\
+ &\quad + b\Dt/8+(v_M-a+\delta)X/2 .
+ \label{eq:mbound}
+\end{align}
+For the derivation, let $C$ sum nearest-neighbor products over the three positive directions and put $S=\sum_{\xx} n_{\xx}^2$. The triangle and block counts $t_\triangle$ and $B_{\xx}$ satisfy
+\begin{align}
+ \sum_\triangle t_\triangle^2&=6S+4C,\nonumber\\
+ \sum_{\xx}B_{\xx}^2&\le4(S+C)+\Dt/2 .
+ \label{eq:count}
+\end{align}
+The long diagonal of a block contributes a correlation at $\ee+\ff$. Replacing it by the short-diagonal correlation at $\ee-\ff$ costs at most the two-step term. Use $(t_\triangle-m)(t_\triangle-m+1)\ge0$, valid for integers, on the portion $a-\delta$ of the nearest-neighbor term and the block inequality on the remaining $\delta$. Collecting the constant and linear terms gives Eq.~(\ref{eq:mbound}).
+
+The block count obeys $\Bt_m\ge4N|s|$. For single occupation $X=0$, so $\Delta_L\ge2\delta+\gamma_M/N$. At $\nu=\rho$ the reference energy forces $\Dt=0$, hence period two in both directions. Such a pattern occupies $m$ of four parity classes. At half filling the six choices of two classes are the six stripes. In spin variables $\sigma_{\xx}=2n_{\xx}-1$ the chemical potential at the center of the interval cancels the field. Thus the translation-invariant ground states of the zero-field antiferromagnetic Ising model with couplings $r^{-\alpha}$, for every $\alpha>2$, are supported on the six stripes.
+
+\emph{Enumeration.}---As a test that does not use the proof, we computed the energies of all patterns with up to $16$ sites per cell at the five fillings, for $13$ inverse powers and $12$ gate geometries. The patterns of Fig.~\ref{fig:patterns} have the lowest energy in every case. Figure~\ref{fig:bound}(b) shows the next pattern at half filling. Its energy per site is not a gap of the infinite system, because larger cells admit patterns closer in energy, such as stripes with a few faults.
+
+\emph{Several particles per site.}---Now an on-site pair must cost more than it gains, and Eq.~(\ref{eq:mbound}) is not sufficient for broad Gaussians. For a single Gaussian with $V(0)=1$, write $v=\theta_t$. Our construction has $a<\theta_t(M)$ at $t\ge3/4$. At $0<t\le3/4$ we obtain
+\begin{equation}
+ \theta_t(\kk)\ge\theta_t(M)P(\kk)^p+b_t D(\kk),\qquad
+ p=\left\lceil\frac{3}{5t}\right\rceil,\quad b_t>0 .
+ \label{eq:power}
+\end{equation}
+The exponent $p$ diverges as the Gaussian broadens. It has a simple meaning in real space. Let $A n_{\xx}=n_{\xx}+n_{\xx+\ee}+n_{\xx+\ff}$. The multiplier $P^p$ measures the squared norm of $A^p n$. This field takes integer values and has mean $3^p\rho$ at the target filling. Since $3^p\equiv\pm1\bmod 4$, its variance is at least $\rho(1-\rho)$, which is exactly the variance of a pattern of period two. Equation~(\ref{eq:power}) therefore leaves a strictly positive cost for $\Dt$, and at period two an extra on-site pair costs $\theta_t(M)>0$. SM Sec.~VI turns this into a charge gap and integrates it over $\mu$.
+
+\emph{Gates and orbitals.}---For a point charge anywhere between two grounded plates the image sum is a positive mixture of Gaussians. For circular Gaussian orbitals whose relative separation has the mean square $h$, in units of the lattice constant, completing the square replaces $t$ by $t/(1+ht)$ and the weight by $(1+ht)^{-1}$ times itself. The mixture stays positive and $V(0)$ becomes finite. The theorem then holds for unrestricted occupations, for every $h>0$ and every position of the layer between the plates (SM, Sec.~VII).
+
+If $U$ is changed independently and each site holds at most two particles, the filling $2/3$ has one transition, at
+\begin{equation}
+ U_c=-\sum_{\rr\ne0}V(\rr)\cos(\kk_K\cdot\rr)>0 .
+ \label{eq:uc}
+\end{equation}
+Above $U_c$ the three honeycomb patterns win. Below $U_c$ the three patterns with pairs on one color class win. At $U_c$ exactly these six patterns have the lowest energy. This extends the known competition at $U=3V_1$ for nearest neighbors~\cite{Watanabe,Tocchio,Kapcia} to every repulsion that satisfies Eq.~(\ref{eq:K}), without intervening orders. For the orbitals above, $U$ always exceeds $U_c$.
+
+The unscreened Coulomb repulsion is not summable and needs a neutralizing background. With a uniform background on the lattice sites, the same patterns minimize the energy at fixed filling for every $\alpha>0$ (SM, Sec.~IX). There the half-filled stripe need not be stable against a change of density, and for $\alpha$ above a value between $1$ and $4/3$ it is not.
+
+\emph{Scope.}---The theorem concerns charges without hopping at zero temperature. It counts charge patterns, and spin multiplicities are unrestricted. Nearby work treats charge order near one third with hopping~\cite{Canli}. Whether the stripes remain the only ground states for a given hopping is a separate question.
+
+\emph{Proof and data.}---The SM contains the full proofs. The Lean~4 project~\cite{Lean,Mathlib} checks the analytical bounds, the five classifications, the charge gaps, the statements for translation-invariant states and for open boxes, and the Coulomb case. The scripts for the figures and the enumeration are included. This draft was prepared with AI assistance and has not been peer reviewed.
+
+\bibliography{references}
+\end{document}

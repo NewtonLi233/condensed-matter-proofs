@@ -1,0 +1,49 @@
+\section{Infinite volume, zero field, and finite defects}\label{sec:infinite}
+
+\term{Which energy is minimized}
+For a random field of nonnegative integers write $\rho_{\rm law}=\E n_0$,
+$C_{\rm law}(\rr)=\E(n_0n_{\rr})$. Assume coordinate measurability, a finite second moment and translation-invariant first and second moments. We do not need ergodicity. The ordered energy per site is $\sum_{\rr} V(\rr)C_{\rm law}(\rr)$. Its physical counterpart subtracts $U\rho_{\rm law}$ and divides by two. Integrability follows from $0\le\E(n_{\xx} n_{\xx+\rr})\le\E n_0^2$ and $\sum |V|<\infty$.
+
+\term{Passage from periodic inequalities}
+Restrict the field to $\{0,\ldots,L-1\}^2$ in primitive coordinates and extend the sample periodically. A pair with displacement $\rr=(i,j)$ changes its relative position only on crossing a seam. The proportion affected is at most
+\begin{equation}
+ \epsilon_L(\rr)=\min(1,(|i|+|j|)/L).
+\end{equation}
+Both expected products are in $[0,\E n_0^2]$. Hence the expected energy per site changes by at most $\E n_0^2\sum_{\rr} |V(\rr)|\epsilon_L(\rr)\to0$. The mean density and mean on-site pair count are exact under restriction. For local losses retain only origins away from the seams. Their proportion tends to one. This proves, for example, the stationary version of Eq.~(\ref{eq:cusp}),
+\begin{align}
+ \sum_{\rr} V(\rr)C_{\rm law}(\rr)\ge e_\rho^o+c_p(\rho_{\rm law}-\rho)
+ +w\left[|\rho_{\rm law}-\rho|+\E\Dt_0+\E(n_0^2-n_0)\right],
+\end{align}
+where $\Dt_0=\sum_{\uu=\ee,\ff,\ee-\ff}(n_{2\uu}-n_0)^2$. For the absolute value one may apply the two affine inequalities with slopes $c_p\pm w$ separately. No replacement of the individual sample density by its ensemble mean inside a nonlinear expression is needed.
+
+When $\rho_{\rm law}=\rho$ and the ordered energy per site equals $e_\rho^o$, the on-site pair term is zero. Since the lattice is countable, the field is binary simultaneously at all sites with probability one. For quarters, one must still fix the number of occupied parity classes in \emph{each} realization. Apply the binary version of Eq.~(\ref{eq:quarters}) and keep both $\Bt_m$ and $\Dt$. They vanish almost surely on every translate. Each sample has period two and exactly $m$ occupied parity classes. At thirds the same argument uses both orientations in $\Lt_m$. Conversely, every admissible law supported on those patterns has the reference energy. This follows by averaging over a full period of each realization and summing the absolutely convergent series. Uniform translation of any one realization supplies such a law. The six stripes consist of three orientations and two translations per orientation. Stationarity allows arbitrary weights between the three orientations.
+
+The same reasoning at two thirds with the occupation cap two and arbitrary $U$ keeps $\Lt_2$ and the nonnegative slack $\mathcal S$ of Sec.~\ref{sec:linear}. Almost surely the field is a lift of a three-color configuration. The two admissible triples and the sign of $\lambda$ give the same three, six or three charge patterns as in finite volume. In an interior chemical-potential window the positive coefficient of $|\rho_{\rm law}-\rho|$ forces the prescribed mean as well. The two-flavor conclusion therefore holds at the grand-canonical level.
+
+\term{Binary open boxes}
+If pairs with either end outside the box are omitted, the difference between the open ordered energy per site and its periodic restriction for a binary field is at most $\sum_{\rr} |V(\rr)|\epsilon_L(\rr)$. The same bound works for any sequence of configurations, even if the configuration is changed whenever $L$ is increased. The finite lower bounds apply to these restrictions at their actual densities. Continuity of the reference support as a function of density gives the lower limit for any sequence with density tending to $\rho$. A periodic crystal realizes it along the full integer sequence of sides by averaging its finite period and using dominated convergence in $\rr$. Thus an interface of vanishing density cannot improve the energy. It need not raise its limiting value.
+
+\term{Zero-field antiferromagnet}
+With $\sigma=2n-1$ define $e_{\rm I}=\tfrac12\sum_{\rr\ne0}V(\rr)\E(\sigma_0\sigma_{\rr})$. The spin energy is
+\begin{equation}
+ e_{\rm I}=\tfrac12\left[4\sum_{\rr} V(\rr) C_{\rm law}(\rr)
+                  +(1-4\rho_{\rm law})v_\Gamma-U\right].
+\end{equation}
+At half filling $c_M=v_\Gamma$. Applying the binary bound without fixing magnetization gives
+\begin{equation}
+ e_{\rm I}\ \ge\ (v_M-U)/2 + 2\delta\,|\E\sigma_0| + (b/2)\E\Dt_0 .
+\end{equation}
+Equality with $(v_M-U)/2$ is equivalent to support on the six stripes, by the preceding rigidity argument. This proves the unrestricted stationary zero-field result for all summable inverse powers $\alpha>2$ and finite on-site conventions. In the nearest-neighbor limit one loses the strictly positive two-step coefficient.
+
+\term{Local stability of a stripe or another parity crystal}
+Let $\eta$ be a binary parity crystal and $d$ a finitely supported edit such that $\eta+d$ is binary. Compute the total ordered energy change by summing
+\begin{equation}
+ V(\rr)\,[d_{\xx}\eta_{\xx+\rr}+\eta_{\xx} d_{\xx+\rr}+d_{\xx} d_{\xx+\rr}]
+\end{equation}
+over sites and displacements. This is absolutely summable. Copy the edit onto a growing even torus. For every fixed displacement its correlation change eventually agrees with the lattice value, and is bounded uniformly by twice the number of edited sites. The two-step loss stabilizes exactly. Thus the periodic bounds pass to the local change. For the physical grand potential at $|\mu-(c_M-U)/2|\le\delta$,
+\begin{equation}
+ \Delta(\HC_V-\mu N_{\rm part})\ge b\,\Dt(\eta+d)/8\ge 3b/4
+\end{equation}
+for a nonempty edit. Each changed parity class contributes at least two differences in each of three directions by taking endpoints on a line. A charge-conserving edit requires at least two changed classes. In that case the stronger direct lower bound $b\Dt/4$ for the physical fixed-density change gives at least $3b$. These finite-edit statements do not classify all possible infinite-volume local ground states.
+
+\proofkey{\code{BoxLimit}, \code{BoxPeriodic}, \code{KBox}, \code{Law}, \code{KLaw}, \code{AtomicLaw}, \code{AtomicLawPhase}, \code{NeutralLawExamples}, \code{Ising}, \code{Local}, \code{LocalGrand}.}

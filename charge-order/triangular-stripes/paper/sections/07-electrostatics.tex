@@ -1,0 +1,60 @@
+\section{Screened interactions and Gaussian orbitals}\label{sec:gates}
+
+\subsection{Positive representations}
+
+All distances here are in units of the triangular period $a_{\rm M}$. Energy is measured in units of $E_C=e^2/(4\pi\varepsilon_0\varepsilon a_{\rm M})$ for a uniform isotropic dielectric. We take ideal grounded metal plates. Real devices can have layer polarizability and nonlocal screening.
+
+For $s>0$ the weight $W_s(t)=t^{s-1}/\Gamma(s)$ gives $r^{-2s}=\int_0^\infty W_s(t)e^{-tr^2}\dd t$ for $r>0$. The lattice sum without the origin converges for $s>1$ by comparison with the radial integral. A single metal plane gives $1/r-1/\sqrt{r^2+d^2}$ with $d$ twice the distance to the plane and positive weight $(1-e^{-d^2t})/\sqrt{\pi t}$. Twice this potential is also the direct interaction of two parallel ideal point-charge pairs of opposite charges, with $d$ then the separation of the two charge sheets. Particle counting, exchange and tunneling for excitons require separate modeling.
+
+For two plates set $d=u+v$, $\xi=u/d$, with $u,v>0$ the two distances to a point-charge sheet. Pairing positive and negative images at equal cell index gives
+\begin{align}
+ V_{d,\xi}(r)&=\sum_{n\in\Z}
+ \left[\frac1{\sqrt{r^2+4d^2 n^2}}-
+             \frac1{\sqrt{r^2+4d^2(n-\xi)^2}}\right],\qquad r>0,\nonumber\\
+ &=\int_0^\infty W_{d,\xi}(t)e^{-tr^2}\dd t,\qquad
+ W_{d,\xi}(t)=\frac1{dt}\sum_{n\in\Z}\sin^2(\pi n\xi)
+       \exp\left(-\frac{\pi^2 n^2}{4d^2t}\right).
+ \label{eq:gates}
+\end{align}
+The image pairs are absolutely summable. On each half-axis their magnitudes are bounded by consecutive differences of the monotone single-image function. This bound telescopes before one applies the Gaussian Poisson formula in the transverse direction. The zero mode vanishes identically. For $0<\xi<1$ the two first modes give strict positivity. Interchanging the plates replaces $\xi$ by $1-\xi$ and preserves the weight. At $\xi=1/2$ only odd transverse modes remain, and the real-space series is the alternating image sum with spacing $d$. Gate spacing in Eq.~(\ref{eq:gates}) is the full plate separation.
+
+The small-$t$ estimate $W_{d,\xi}(t)\le C_d t$ follows from $e^{-x}\le2/x^2$ in each nonzero term, with $C_d=32d^3\sum_{n\ne0}|n|^{-4}/\pi^4$. Thus the off-site interaction is bounded by $C_d/r^4$. The complementary bound $W_{d,\xi}(t)\le1/\sqrt{\pi t}$ follows by retaining the central positive charge and pairing the other terms in the image representation with nearer negative images. A divergent point self-energy is never assigned to an occupied site.
+
+\subsection{Direct interaction of extended orbitals}
+
+Write $\rho_g(y)=(\pi g)^{-1}e^{-|y|^2/g}$ in the plane. Normalization gives $\int |y|^2\rho_g(y)\dd^2y=g$. For profiles with parameters $g_1,g_2$, the relative charge distribution is $\rho_h$ with $h=g_1+g_2$. With $\rr=(i+j/2,\sqrt3\,j/2)$ in Cartesian coordinates, completing the square yields
+\begin{align}
+ V_h(\rr)&=\int\!\!\int \rho_{g_1}(y)\rho_{g_2}(z)
+       V_{d,\xi}(|\rr+z-y|)\,\dd^2y\,\dd^2z\nonumber\\
+ &=\int_0^\infty\frac{W_{d,\xi}(t)}{1+ht}
+       \exp\left[-\frac{t}{1+ht}Q(\rr)\right]\dd t .
+ \label{eq:smear}
+\end{align}
+The coincidence set has measure zero. The last integral is finite even at the origin. At infinity its integrand is $O(t^{-3/2})$ and at zero it is $O(t)$. For $t\le1/h$ the exponential is at most $\exp[-tQ/2]$, and for larger $t$ it is at most $\exp[-Q/(2h)]$. This proves full lattice summability. The scalar change $s=t/(1+ht)$ transfers the measure to the open interval $(0,1/h)$, with density
+\begin{equation}
+ W_h(s)=\frac{W_{d,\xi}(s/(1-hs))}{1-hs}\ge W_{d,\xi}(s) .
+ \label{eq:change}
+\end{equation}
+The inequality uses monotonicity of $tW_{d,\xi}(t)$ term by term. There is no atom at the upper endpoint. Thus all five crystals remain minimizing even when multiple occupation is allowed with $U_{\rm nat}=V_h(0)$. The projected orbitals in this statement define direct density interactions. It assumes neither a Wannier orthogonality construction nor values for omitted exchange integrals.
+
+\term{Excess above the pairing threshold}
+For $R=R(i,j)$ in Eq.~(\ref{eq:cornerdist}), $R_0=4\pi^2/9$, define
+\begin{align}
+ A(R)&=\frac{2\pi}{\sqrt3}\int_0^\infty W_{d,\xi}(t)e^{-R/t}\frac{\dd t}{t}
+       =\frac{2\pi}{\sqrt3\,d}\sum_{n\in\Z}
+            \frac{\sin^2(\pi n\xi)}{R+\pi^2 n^2/(4d^2)}\nonumber\\
+ &=\frac{2\pi}{\sqrt{3R}}\,
+    \frac{(1-e^{-4u\sqrt R})(1-e^{-4v\sqrt R})}
+         {1-e^{-4(u+v)\sqrt R}} .
+ \label{eq:Aexp}
+\end{align}
+The integral of $t^{-2}e^{-c/t}$ is $1/c$. In the last step use the Fourier series of $\sum_j e^{-b|x-j|}$ whose $n$th coefficient is $2b/(b^2+4\pi^2n^2)$. Subtract its value at $\xi$ from that at zero, put $b=4d\sqrt R$, and sum the geometric series in real space.
+
+Inserting the reciprocal expression at $K$ into Eq.~(\ref{eq:smear}) cancels $1+ht$ from the prefactor. Positivity justifies interchanging sum and integral. Thus in Coulomb units
+\begin{equation}
+ \lambda(h)=U_{\rm nat}(h)-U_c(h)=\sum_{i,j} A(R(i,j)) e^{-R(i,j)h}>0.
+ \label{eq:series}
+\end{equation}
+For $h_2>h_1>0$, $\lambda(h_2)<e^{-R_0(h_2-h_1)}\lambda(h_1)$, since modes with $R>R_0$ have positive weight. The nearest three terms contribute $3A(R_0)e^{-R_0h}$. Every other $R$ is at least $4R_0$. The remaining sum for $h\ge1$ is bounded by its value at $h=1$ times $e^{-4R_0(h-1)}$, yielding the asymptotic form $\lambda(h)\sim3A(R_0)e^{-R_0h}$. Positivity of the full symbol at every frequency follows from the same argument or Eq.~(\ref{eq:ks}). For $h\ge10/11$, every contracted width lies below $11/10$. Equation~(\ref{eq:rate}) then permits $k=\lambda(h)/600$ even if the on-site entry is subsequently changed, with $\lambda(h)$ evaluated at the natural value.
+
+\proofkey{\code{Power}, \code{Gate}, \code{Offset}, \code{GateRates}, \code{SmearOrbitals}, \code{SmearPositive}, \code{SmearDecayClosed}, \code{SmearDecaySupport}, \code{SmearChangeMeasure}.}

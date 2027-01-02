@@ -1,0 +1,74 @@
+\section{Local inequalities, the five orders, and the on-site transition}\label{sec:linear}
+
+\term{Integrating the linear supports}
+The coefficients in Eqs.~(\ref{eq:ms}) and (\ref{eq:ks}) are measurable. In the direct range $\ell$ is a convergent series of polynomials in $q$. In the reciprocal range one uses the Gaussian sums. At $(\pi/2,0)$ and $\Gamma$ the supports imply
+\begin{equation}
+ 4(a_t+b_t)\le\theta_t(\pi/2,0)-\theta_t(M),\qquad
+ 9 k_t\le\theta_t(\Gamma)-\theta_t(K).
+\end{equation}
+Both differences are bounded in absolute value by $2\sum_{\rr\ne0}g_t(\rr)$, an integrable majorant. Thus the coefficients integrate to finite, strictly positive $a,b,k$. Fourier differences at every frequency integrate term by term by the same argument. No integral of an infinite on-site energy has been split into two divergent terms. With the natural finite on-site value, $v_K=\int\theta_t(K)\,\dd\mu(t)>0$.
+
+\term{Triangle and block identities}
+Write $C=C(\ee)+C(\ff)+C(\ee-\ff)$. This convention retains the distinct period images even for $L=2$. For every site use the two elementary triangles $(0,\ee,\ff)$ and $(\ee+\ff,\ee,\ff)$ translated by that site, and call their counts $t_\triangle$. Let $B n$ be the four-site sum over $(0,\ee,\ff,\ee+\ff)$. The three losses are
+\begin{align}
+ \Lt_m&=\sum_\triangle(t_\triangle-m)^2,\qquad
+ \Bt_m=\sum_{\xx}(B n_{\xx}-m)^2,\nonumber\\
+ \Dt&=\sum_{\xx}\sum_{\uu=\ee,\ff,\ee-\ff}
+       (n_{\xx+2\uu}-n_{\xx})^2 .
+\end{align}
+Direct expansion gives
+\begin{align}
+ \sum_\triangle t_\triangle^2&=6S+4C,\qquad \sum_\triangle t_\triangle=6N\nu,\nonumber\\
+ \sum_{\xx}(Bn_{\xx})^2&=4(S+C)+2[C(\ee+\ff)-C(\ee-\ff)]\le4(S+C)+\Dt/2 .
+ \label{eq:blocks}
+\end{align}
+For the last inequality put $D_{\uu} n_{\xx}=n_{\xx+\uu}-n_{\xx-\uu}$. The sum of $(D_\ee n)(D_\ff n)$ is $2[C(\ee-\ff)-C(\ee+\ff)]$. Apply $-2ab\le a^2+b^2$. Since $z^2\ge|z|$ on $\Z$, we also have $\Bt_m\ge4N|\nu-m/4|$ and $\Lt_m\ge6N|\nu-m/3|$.
+
+\term{Thirds}
+Fix $\rho=m/3$ and put $s=\nu-\rho$, $\lambda=v_K$, $\gamma_K=v_\Gamma-v_K-9k$. With $e_\rho$ the physical energy per site, let $e^o_\rho=2e_\rho+U\rho=v_\Gamma\rho^2+v_K\rho(1-\rho)$ denote its ordered version. Using $\sum w_{\kk} P=3S+2C$ and treating the uniform mode exactly gives
+\begin{align}
+ \Ev_V&\ge N\gamma_K\nu^2+v_K S+k(3S+2C)\nonumber\\
+ &=N(e_\rho^o+c_Ks+\gamma_Ks^2)+k\Lt_m/2+\lambda X,
+ \qquad c_K=2\rho(v_\Gamma-v_K)+v_K .
+ \label{eq:thirds}
+\end{align}
+Here and below the curvature is nonnegative by the corresponding inequality at $\Gamma$. At $\rho$ a binary three-color crystal attains the reference value since its only nonconstant Fourier modes are $\pm K$. If $X=0$ by constraint or $\lambda>0$, the condition $\Ev_V=N e_\rho^o$ at the target density implies $\Lt_m=0$ and binary charges. Equality of the counts on neighboring triangles equates their opposite vertices. For instance the two triangles in each block imply translation invariance by $\ee+\ff$. The other shared edges similarly yield invariance by $2\ee-\ff$. These vectors generate the kernel of $i-j\bmod3$. The three charges must sum to $m$. There are $\binom{3}{m}=3$ choices for $m=1,2$.
+
+\term{Two flavors at two thirds}
+For $n_{\xx}\in\{0,1,2\}$ one has $0\le X\le N\nu$. The right side of Eq.~(\ref{eq:thirds}) can be written using
+\begin{equation}
+ e_\rho^{o\,\prime}=e_\rho^o+\lambda_-\rho,\qquad c'_K=c_K+\lambda_-,\qquad
+ \lambda_-=\min(\lambda,0),\qquad
+ \mathcal S=\lambda X-\lambda_-N\nu\ge0
+\end{equation}
+in place of $e_\rho^o,c_K,\lambda X$. At $m=2$ and $\nu=\rho$ the shifted reference is attained for all $\lambda$. The condition $\Ev_V=N e_\rho^{o\,\prime}$ requires $\Lt_2=\mathcal S=0$. There are just two unordered triples of nonnegative integers of sum two. The $110$ orbit has $X=0$, the $200$ orbit has $X=2N/3$, and the physical difference per site is $\lambda/3$. Consequently
+\begin{equation}
+ \lambda=U-U_c,\qquad U_c=-\widehat V_{\rm off}(K),\qquad
+ \mu_{\rm center}=(c_K+\lambda_--U)/2 .
+\end{equation}
+For $|\mu-\mu_{\rm center}|<3k/2$ the same charge patterns minimize $\HC_V-\mu N\nu$. This gives the exact long-range counterpart of the nearest-neighbor competition~\cite{Watanabe,Tocchio,Kapcia}. Strict positivity of $U_c$ follows by testing Eq.~(\ref{eq:ks}) after integration on a single occupied site of a growing cell, giving $v_K+3k\le V(0)$. Equivalently average the symbol over the Brillouin zone.
+
+A further observation holds for unrestricted occupations. At $\rho=m/3$,
+$\Lt_m=6[X-N(m-1)\rho]+4C$. Since $C\ge0$, a negative $\lambda$ may be absorbed by replacing $k$ by $k+\lambda/3$ in the triangle penalty and adding $\lambda N(m-1)\rho$ to the reference. For $-3k<\lambda<0$ this still selects the single occupied color at one third and the paired color at two thirds. This extension does not assert a full phase diagram without a cap for $\lambda\le-3k$.
+
+\term{Quarters and half}
+Now $\rho=m/4$ and $e_\rho^o=v_\Gamma\rho^2+v_M\rho(1-\rho)$. Write $\gamma_M=v_\Gamma-v_M-8a$, $\delta=\min(a,b)$. Because $\sum w_{\kk} D=\Dt/2$ and $P-1=2+\nn$, the ordered support is
+\begin{equation}
+ \Ev_V\ge N\gamma_M\nu^2+v_M S+2a(S+C)+b\Dt/2 .
+\end{equation}
+The inequality $(t_\triangle-m)(t_\triangle-m+1)\ge0$ summed over both triangle orientations gives
+\begin{equation}
+ C+\tfrac32 X\ \ge N[3(m-1)\nu-m(m-1)/2].
+\end{equation}
+Apply this to $2(a-\delta)(S+C)$ and Eq.~(\ref{eq:blocks}) to $2\delta(S+C)$. Since $b/2-\delta/4\ge b/4$, collecting terms yields
+\begin{align}
+ \Ev_V&\ge N(e_\rho^o+c_Ms+\gamma_Ms^2)+\tfrac{\delta}2\Bt_m+\tfrac b4\Dt+(v_M-a+\delta)X,
+ \label{eq:quarters}\\
+ c_M&=2\gamma_M\rho+v_M+2(a-\delta)(3m-2)+4\delta m .\nonumber
+\end{align}
+For a binary field the last term vanishes. For unrestricted fields the same argument gives rigidity provided $v_M-a+\delta>0$. A binary period-two configuration at this filling has support only on $\Gamma$ and the three $M$ points and so attains $N e_\rho^o$. Conversely $\Dt=0$ forces invariance under $2\ee,2\ff$. Together with binarity this leaves exactly $\binom4m$ charge patterns. The two-element subsets of $(\Z/2)^2$ are precisely cosets of the three subgroups of order two, hence the six stripes.
+
+\term{Consequences of a linear cost}
+In either version an ordered bound $N(e_\rho^o+c s+\gamma s^2+r|s|)$ gives an open interval $|\mu-(c-U)/2|<r/2$ of physical chemical potentials. For the two fillings adjacent in particle number to $N\rho$, add the inequalities at $s=\pm1/N$ and divide by two. The self subtraction and slope cancel. This gives $\Delta_L(\rho)\ge r+\gamma/N$, with $r=3k$ at thirds and $r=2\delta$ at quarters whenever the pair cost is nonnegative. The result bounds the guaranteed width from below. The actual largest interval can be wider.
+
+\proofkey{\code{Gas}, \code{GapBlock}, \code{Gap}, \code{Mixture}, \code{KMixture}, \code{HubbardKGap}, \code{HubbardPhase}, \code{HubbardTwoFlavor}, \code{HubbardThirds}, \code{HubbardFourGap}, \code{HubbardQuarters}, \code{Charge}.}

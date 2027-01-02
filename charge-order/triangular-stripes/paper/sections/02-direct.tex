@@ -1,0 +1,57 @@
+\section{A direct-space supporting inequality at the edge}\label{sec:direct}
+
+We first treat $q=e^{-t}\le1/3$, which holds for $t\ge11/10$ by the positive Taylor series of $e^{11/10}$. The difficulty is to control the remainder \emph{relative} to distance from a stripe wave vector. A fixed error tolerance on $\theta_t$ would destroy the equality at $M$.
+
+\term{Grouping the triangular shells}
+Let $u_1=e^{\mathrm{i}x}$, $u_2=e^{-\mathrm{i}y}$, $u_3=e^{\mathrm{i}(y-x)}$. Their product is one. Set $z=u_1+u_2+u_3=l+\mathrm{i}Y$, $X_0=l+1$. On this domain $|z|\le3$, $P-1=2X_0$ and
+\begin{equation}
+ D=4X_0-X_0^2+Y^2 .
+ \label{eq:deltoid}
+\end{equation}
+Write $F_n=\sum_{i=1}^3u_i^n$. The roots $u_i$ satisfy $u_i^3-zu_i^2+\bar z u_i-1=0$. Hence
+\begin{equation}
+ F_0=3,\quad F_1=z,\quad F_2=z^2-2\bar z,\qquad
+ F_{n+3}=zF_{n+2}-\bar z F_{n+1}+F_n,\qquad F_{-n}=\overline{F_n}.
+\end{equation}
+For $i,j>0$ put $H_{ij}=F_i\overline{F_j}-F_{i-j}$. Use $H_{i0}=F_i$, $H_{0j}=\overline{F_j}$ on the positive axes and $H_{00}=0$. Then
+\begin{equation}
+ \theta_t=1+\sum_{d\ge1}S_d,\qquad
+ S_d=\sum_{i+j=d}q^{i^2+ij+j^2}\Real H_{ij}.
+ \label{eq:shell}
+\end{equation}
+Indeed a Fourier monomial has an exponent triple for the $u_i$, determined up to a common shift. Subtract its median and sort to get $(i,0,-j)$. For $i,j>0$ its six different permutations occur in $H_{ij}$, as the subtraction removes the three terms with equal indices. On an axis there are three permutations. All have the same $Q$, and the zero vector contributes the constant one. The grouping is legitimate by absolute summability. These power sums are now polynomials on the entire disk $|z|\le3$.
+
+\term{Subtract the exact first derivative}
+At $M$ we have $z=-1$. Put $s_d=\partial_l S_d(-1)$, $\ell=\sum_d s_d/2$, and $R_d=S_d(z)-S_d(-1)-s_d X_0$. The first three degrees give
+\begin{align}
+ R_1&=0,\qquad R_2=q^3(X_0^2+Y^2)+2q^4(X_0^2-Y^2),\nonumber\\
+ R_3&=2q^7[(l-4)X_0^2+(l+2)Y^2]+2q^9[(l-5)X_0^2-3(l+1)Y^2].
+ \label{eq:head}
+\end{align}
+The coefficient of $X_0^2$ divided by $q^3$ is at least $1-14/81-16/729$. That of $Y^2$ is at least $1-2/3-2/81-24/729$. Both exceed $1/4$. Also,
+\begin{align}
+ \sum_{d\le3}s_d&=2q-2q^3-8q^4+12q^7+18q^9\ \ge q+q^3/4,\nonumber\\
+ \sum_{d\le3}S_d(-1)&=-2q-2q^3+6q^4-4q^7-2q^9 .
+\end{align}
+
+\term{Tail with an exact zero of order two}
+For a polynomial $H$ of degree at most $d$, with real $H(-1)=B$ and real derivative $C$ along the real axis, carry a bound $M_0$ such that, for $r=|z+1|$,
+\begin{align}
+ |H|,|B|&\le M_0,\qquad |C|\le d M_0/3,\qquad |H-B|\le dM_0r/3,\nonumber\\
+ \abs{\Real H-B-CX_0}&\le d^2M_0r^2/18 .
+\end{align}
+The bounds hold for $z,\bar z$ with $M_0=3$ and for real constants with their absolute values. They add at common degree. For a product, the two degrees add and the masses multiply. Expand the product around its two values at $-1$ and bound the product of the two differences by $d_1d_2M_1M_2r^2/9$. This accounts for the cross term in $(d_1+d_2)^2$. Induction in the displayed recurrence gives $M_0=4^n$ for $F_n$ with $n>0$ and $M_0=3$ at $n=0$. Thus $H_{ij}$ admits $2\cdot4^{i+j}$ for $i+j>0$.
+
+For $d=n+4$, $Q(i,j)\ge3d^2/4\ge12+6n$. The total coefficient multiplying $r^2$ is bounded by
+\begin{equation}
+ W_n=(n+5)q^{12+6n}\frac{(n+4)^2\,2\cdot4^{n+4}}{18}
+ \le q^3\,\frac{15}{128}\,16^{-n}.
+\end{equation}
+At $n=0$ this follows by $q^9\le3^{-9}$. The successive ratio is bounded by $32/729<1/16$. Both the absolute value of the shell and its real derivative at $-1$ are bounded by $2W_n$. In particular the series defining $\ell$ converges and $\ell\ge q/2$. Summing the geometric majorant gives
+\begin{equation}
+ \theta_t(\kk)-\theta_t(M)-2\ell X_0\ge(q^3/8)(X_0^2+Y^2).
+\end{equation}
+By Eq.~(\ref{eq:deltoid}), take $b_t=q^3/8$, $a_t=\ell-2b_t>0$. In fact $\theta_t(M)-\ell\ge q^3$. To verify this, subtract half the derivative sum from the value at $-1$, including the constant term. The resulting expression through degree three is
+$1-3q-q^3+10q^4-10q^7-11q^9$ with error at most $3q^3/8$. Use $(1-3q)(1-10q^3/3)\ge0$ and $q^7\le q^3/81$, $q^9\le q^3/729$.
+
+\proofkey{\code{Shell}, \code{DirectDefs}, \code{DirectOrbit}, \code{DirectBound}, \code{DirectPowers}, \code{DirectFirst}, \code{DirectTail}, \code{Direct}, \code{FullHigh}.}

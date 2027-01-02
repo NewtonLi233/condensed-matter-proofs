@@ -1,0 +1,59 @@
+% One-column companion to main.tex. Build with build.py.
+\documentclass[aps,prl,onecolumn,amsmath,amssymb,10pt,groupedaddress,longbibliography]{revtex4-2}
+\usepackage{graphicx,bm,microtype}
+\setcounter{secnumdepth}{1}
+\renewcommand{\thesection}{S\Roman{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\Roman{table}}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ee}{{\bm e}}
+\newcommand{\ff}{{\bm f}}
+\newcommand{\kk}{{\bm k}}
+\newcommand{\rr}{{\bm r}}
+\newcommand{\xx}{{\bm x}}
+\newcommand{\uu}{{\bm u}}
+\newcommand{\bb}{{\bm b}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\Dt}{\mathcal D}
+\newcommand{\Lt}{\mathcal L}
+\newcommand{\Bt}{\mathcal B}
+\newcommand{\HC}{\mathcal H}
+\newcommand{\wt}{\widetilde}
+\newcommand{\code}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\Ev}{\mathcal E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Real}{\operatorname{Re}}
+\newcommand{\Imag}{\operatorname{Im}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\nn}{\mathcal J}
+\newcommand{\trp}{\mathcal T}
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\term}[1]{\par\smallskip\noindent\emph{#1.}\enspace}
+\newcommand{\proofkey}[1]{\par\smallskip{\raggedright\noindent\textit{Proof files.}\enspace #1\par}}
+\begin{document}
+\hypersetup{pdftitle={Supplemental Material for Stripes at Half Filling of a Triangular Lattice with Long-Range Repulsion},pdfauthor={Zhiwei Li}}
+\title{Supplemental Material for\texorpdfstring{\\}{ }Stripes at Half Filling of a Triangular Lattice with Long-Range Repulsion}
+\author{Zhiwei Li}
+\noaffiliation
+\date{January 2, 2027}
+\maketitle
+\input{sections/01-model}
+\input{sections/02-direct}
+\input{sections/03-reciprocal}
+\input{sections/04-corner}
+\input{sections/05-linear}
+\input{sections/06-integer}
+\input{sections/07-electrostatics}
+\input{sections/08-infinite}
+\input{sections/09-neutral}
+\input{sections/10-verification}
+\clearpage
+\bibliography{references}
+\end{document}

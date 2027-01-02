@@ -1,0 +1,93 @@
+\section{Power laws with a compensating lattice background}\label{sec:neutral}
+
+The unscreened Coulomb interaction is outside the summable class. We specify a different, binary, model here. A uniform background of magnitude equal to the particle density is subtracted \emph{at each lattice site}. It is adjusted when particle number changes. All on-site self-pairs of the resulting contrast are excluded. This is a precise energy prescription. A fixed external background, a continuous sheet or an added electrostatic capacitance can yield different comparisons between densities.
+
+\subsection{Periodic energy and fixed filling}
+
+In this section $s$ denotes the exponent in $Q^{-s}$, so that the inverse power of distance is $\alpha=2s$. Use $W_s=t^{s-1}/\Gamma(s)$ and define the physical energy per site for $s>0$ by
+\begin{equation}
+ e_s^{\rm n}(n)=\int_0^\infty\frac{W_s(t)}{2N}
+ \left[\Ev_{g_t}(n)-N\nu^2\theta_t(\Gamma)-N\nu(1-\nu)\right]\dd t .
+ \label{eq:neutral}
+\end{equation}
+Keep the three terms together. For binary $n$, the bracket is
+$\sum_{\kk\ne0}w_\kk(\theta_t(\kk)-1)$. Each fixed nonzero mode has an exponentially small Poisson sum as $t\downarrow0$ up to the prefactor $1/t$. As $t\to\infty$, $\theta_t(\kk)-1=O(e^{-t/2})$ uniformly in $\kk$. There are finitely many modes at fixed $L$. The combined expression is integrable at both ends, also for $s=1/2$. For $s>1$ the result is $(\Ev_{Q^{-s}}-N\nu^2\widehat{Q^{-s}}(\Gamma))/(2N)$ with the zero displacement assigned zero.
+
+Write
+\begin{equation}
+ M_s=\int W_s[\theta_t(M)-1]\dd t,\quad
+ K_s=\int W_s[\theta_t(K)-1]\dd t,\quad
+ (A_s,B_s,J_s)=\int W_s(a_t,b_t,k_t)\dd t .
+\end{equation}
+All unspecified $t$ integrals in this section are over the positive half-line. All five integrals are finite. The three coefficients $A_s,B_s,J_s$ are strictly positive. For example the $M$ bounds follow from the nonzero test mode of Sec.~\ref{sec:linear}, and $3k_t\le1-\theta_t(K)$ by the single-site test. The reference energy is $M_s\rho(1-\rho)/2$ or $K_s\rho(1-\rho)/2$ according to the pattern.
+
+At quarters the fixed-density argument of Sec.~\ref{sec:linear} can be applied before integration. Its zero mode cancels identically. At $\rho=m/4$ the excess is at least $B_s\Dt/(4N)$. At thirds the excess is at least $J_s\Lt_m/(4N)$. Hence the same binary classifications hold on compatible tori for every $s>0$. For a finite edit $d$ of a binary parity crystal $n^0$ with $\sum_x d_x=0$ and $n^0+d$ binary, the uniform component cancels. Only the $M$ modes of the reference remain, and $2\sum_x n^0_xd_x=-\sum_x d_x^2$. At each Gaussian width the diagonal cancels before integration. The physical cost under the same heat prescription is therefore
+\begin{equation}
+ \frac12\left[\sum_{x\ne y}d_xd_y Q(y-x)^{-s}-M_s\sum_x d_x^2\right].
+\end{equation}
+The sums are over the finite support. This establishes integrability without rearranging any divergent Coulomb sum. For a nonempty edit the two-step line bound of Sec.~\ref{sec:infinite} gives a cost at least $3B_s$.
+
+\term{A local cusp and a global plateau are different}
+Use $\Delta=\nu-\rho$. At quarters put
+\begin{align}
+ \delta_s&=\min(A_s,B_s),\qquad c_s=-M_s/2-4A_s,\nonumber\\
+ u_s&=2c_s\rho+M_s/2+(A_s-\delta_s)(3m-2)+2m\delta_s .
+\end{align}
+The integrated linear support followed by block rounding gives
+\begin{equation}
+ e_s^{\rm n}(n)\ge M_s\rho(1-\rho)/2+u_s\Delta+c_s\Delta^2+
+        \delta_s|\Delta|+B_s\Dt/(8N).
+\end{equation}
+The curvature $c_s$ need not be positive. The bound gives a local cusp. On a compatible torus the second difference of \emph{total} energy, obtained by multiplying the per-site combination at $\rho\pm1/N$ and $\rho$ by $N$ after minimization in each sector, is at least $2\delta_s+2c_s/N$. It gives no global window at half filling without more information.
+
+At thirds we can reduce the coefficient in Eq.~(\ref{eq:ks}) to $k_t/3$ since $P\ge0$. This ensures nonnegative curvature because $K_s+3J_s\le0$. More precisely
+\begin{equation}
+ e_s^{\rm n}(n)\ge \frac{K_s}2\rho(1-\rho)
+     +\frac{K_s}2(1-2\rho)\Delta-\frac{K_s+3J_s}2\Delta^2+\frac{J_s}2|\Delta| .
+\end{equation}
+Thus there is a genuine global chemical-potential interval of width at least $J_s$ at the thirds in the periodic problem.
+
+\subsection{Open samples and stationary fields}
+
+In an open sample of side $L$ use the empirical density $\nu_L$ and sum
+$Q(y-x)^{-s}(n_x-\nu_L)(n_y-\nu_L)/(2N)$ over distinct endpoints inside the sample. The finite sum has the heat representation of Eq.~(\ref{eq:neutral}) with the open contrast form replacing the first two terms. To bound this form, pad the contrast by zeros on a growing torus. For fixed $t$ the Gaussian is summable and the unwanted images vanish. Its symbol is nonnegative by the Poisson formula, so the resulting open quadratic form is positive semidefinite. The same argument transfers the local Fourier minorants to the padded field.
+
+For clarity define $f(\nu)=\max(0,3\nu-1,6\nu-3)$. Write $\Dt_{\rm in}$ for the unnormalized two-step sum restricted to pairs with both endpoints inside. The open lower bound at quarters is
+\begin{equation}
+ e_{s,L}^{\rm open}\ge
+ \frac{M_s}2\nu_L(1-\nu_L)+A_s[f(\nu_L)+\nu_L-4\nu_L^2]
+ +\frac{B_s}{4N}\Dt_{\rm in}-\frac{4A_s+4B_s}{L}.
+\end{equation}
+Here the bracket vanishes at every $\rho=m/4$ in the theorem. The surface term follows by counting the missing wrap pairs. There are at most $4L$ across the three positive nearest directions, and $8L$ across the doubled directions. In the correlation representation each missing contrast product has modulus at most one. Its physical coefficient is $A_s$ for a nearest pair and $B_s/2$ for a doubled pair. The periodic sum of squared doubled differences majorizes the interior sum. At thirds the preceding cusp bound holds with an extra subtraction $4J_s/(3L)$. These estimates give lower limits for arbitrary sequences of box configurations whose empirical densities tend to the target, without imposing a period on the competitor.
+
+To show attainment along \emph{all} side lengths we need a majorant uniform in $L$ at small $t$. For a periodic binary pattern, average the functions
+$n_x-n_{x+v}+\overline{n_{\cdot+v}}_L-\nu_L$ over representatives $v$ of one period. This gives exactly $n_x-\nu_L$. Positivity of the Gaussian quadratic form $G$ allows Jensen's inequality. It also gives $G(a+b)\le2G(a)+2G(b)$ by expanding $G(a-b)\ge0$, so each of the following two contributions can be bounded separately. Decompose each function into a difference of translated charges whose two endpoints remain inside, plus a remainder of $\ell^1$ norm at most $3(|v_1|+|v_2|)L$. Its remainder energy per site is bounded uniformly by the square of this coefficient. The interior part uses
+\begin{equation}
+ 2g_t(z)-g_t(z+v)-g_t(z-v)\le2tQ(v)g_t(z),
+\end{equation}
+which follows by pairing the exponentials and using $1-e^{-x}\le x$. The weights multiplying this expression are nonnegative. For $0<t\le1$, $t\theta_t(\Gamma)\le4\theta_1(\Gamma)$ by iterating the first parity identity below. This bounds the interior term uniformly in $L$ and $t$. For $t\ge1$ the contrast self subtraction leaves the exponentially summable off-site tail. Fixed-$t$ convergence and dominated convergence now give the periodic value on the full open-box sequence. In particular no commensurability condition on the side sequence is needed for attainment.
+
+For a stationary binary law use the common density $\nu=\E n_0$ in the background and integrate the per-site expected bracket over $[1/R,R]$, $R\ge1$. At each of the five target means the Gaussian comparison supplies an integrable lower function. Subtract it before taking the limit. The remaining integral is increasing, so the extended energy exists and may equal $+\infty$. The block, two-step or triangle losses force exactly the claimed support in the equality case. A uniform random translation of any minimizing crystal attains the finite value. A background determined by the law and one determined by the sample need not agree for nonergodic mixtures. For example, a half-empty, half-full mixture of uniform configurations has identically zero empirically centered open energy, but has a divergent positive infrared contribution with a common half-filling background when $s\le1$.
+
+\subsection{An exact obstruction to global windows}
+
+Projection onto the even sublattice and onto the norm-three sublattice gives
+\begin{equation}
+ \theta_t(\Gamma)+3\theta_t(M)=4\theta_{4t}(\Gamma),\qquad
+ \theta_t(\Gamma)+2\theta_t(K)=3\theta_{3t}(\Gamma).
+\end{equation}
+The two dilation operators commute. Applying them to $\theta_t(\Gamma)-1$ in opposite orders eliminates the divergent uniform mode. Integrate the resulting combination of only the $M$ and $K$ modes to obtain
+\begin{equation}
+ 3(3^{1-s}-1)M_s=2(4^{1-s}-1)K_s .
+ \label{eq:mellin}
+\end{equation}
+At $s=1$, integrate the same identity with weight $\log t$ to obtain $3\log(3)M_1=2\log(4)K_1$. Both integrals converge. In particular $K_s<0$ because $J_s>0$.
+
+At $\rho=m/4$ compare the reference against the two adjacent densities in the set $\{0,1/3,2/3,1\}$. A necessary condition for global grand minimization on a torus with $3\mid L$ (and hence $6\mid L$ for the specified parity fillings) is
+\begin{equation}
+ \mu\in [u_-,u_-+(8K_s-9M_s)/6],\qquad
+ u_-=\tfrac32\rho M_s-\tfrac23(4\rho-1)K_s .
+\end{equation}
+There is a unique $s_*<1$ solving $3\cdot4^{1-s_*}+1=4\cdot3^{1-s_*}$. In fact $1/2<s_*<2/3$. To see uniqueness put $x=1-s$ and divide $3\cdot4^x+1-4\cdot3^x$ by $3^x$. The result is strictly convex, vanishes at zero, has negative derivative there and is positive at $x=1/2$. The sign at $x=1/3$ is negative. Using Eq.~(\ref{eq:mellin}) and the logarithmic case, the necessary interval has negative length for $s>s_*$. None of the three parity fillings is then a global grand minimizer. At $s=s_*$ the comparison leaves only $\mu=(2-m)K_s/3$ as a candidate at filling $m/4$. It does not establish attainment. For $s<s_*$, including the unscreened Coulomb value $s=1/2$, the test leaves a positive interval but does not prove it sufficient. The critical exponent concerns this comparison between sectors under a moving neutralizer. Fixed-density stripe minimality holds on both sides.
+
+\proofkey{\code{NeutralEnergy}, \code{NeutralGap}, \code{KNeutralAverage}, \code{KNeutralGap}, \code{LocalNeutral}, \code{NeutralBox}, \code{NeutralLaw}, \code{NeutralLawExamples}, \code{NeutralRelationMellin}, \code{NeutralRelationLog}, \code{NeutralRelationSectors}.}

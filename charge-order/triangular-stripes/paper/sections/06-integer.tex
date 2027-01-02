@@ -1,0 +1,88 @@
+\section{Iterated integer sums and a common gap after mixing}\label{sec:integer}
+
+\subsection{Recovering a positive cost of changing the filling}
+
+For a summable potential with equal values at the three $M$ points, suppose first that $v_M>0$ and
+\begin{equation}
+ v(\kk)\ge v_M P(\kk)^p+bD(\kk),\qquad b>0,\quad p\in\Z_{\ge1}.
+ \label{eq:tp}
+\end{equation}
+The case $p=1$ is Eq.~(\ref{eq:ms}) with $a=v_M$, so that $v_M-a+\delta=\delta>0$. Suppose $p\ge2$. Let $A=1+\tau_{\ee}+\tau_{\ff}$ with $\tau_\uu n_{\xx}=n_{\xx+\uu}$, $B=(1+\tau_{\ee})(1+\tau_{\ff})$, and $R=3^p$. Put $\rho=m/4$ and $s=\nu-\rho$ with $1\le m\le3$. Since $R\equiv\pm1\bmod4$, write $R\rho=q+\sigma\rho$ for $q\in\Z$, $\sigma=\pm1$. The recentered field $g=\sigma(A^p n-q)$ is integer and has mean $\bar g=\rho+\sigma R s$. It may take negative values. Its ordered pair polynomial $X(g)=\sum_{\xx} g_{\xx}(g_{\xx}-1)$ is still nonnegative.
+
+The nonconstant Fourier mass of $A^p n$ equals its unnormalized variance and is also that of $g$. Explicitly,
+\begin{equation}
+ \sum_{\kk\ne0}w_{\kk} P^p=X(g)+N[\rho(1-\rho)+\sigma R(1-2\rho)s-R^2s^2].
+\end{equation}
+At $s=0$ this proves the claimed variance lower bound. For general $s$, keeping the uniform mode separately in Eq.~(\ref{eq:tp}) gives
+\begin{align}
+ \Ev_V&\ge N[e_\rho^o+c_p s+(v_\Gamma-v_M R^2)s^2]+v_M X(g)+b\Dt/2,\nonumber\\
+ c_p&=2v_\Gamma\rho+v_M\sigma R(1-2\rho).
+ \label{eq:triplebound}
+\end{align}
+The coefficient of $s^2$ is nonnegative by Eq.~(\ref{eq:tp}) at $\Gamma$.
+
+\term{Block estimate}
+Set $E_p=B A^p n-R B n$. The commutation of $A$ and $B$ gives
+\begin{equation}
+ E_{p+1}=A E_p+3^p(A-3)Bn,\qquad
+ \|E_p\|_1\le 2p\,3^{p-1}\Dt .
+\end{equation}
+Indeed a horizontal block difference involves two horizontal differences across two lattice steps, and likewise vertically. Since all differences are integers, their absolute values are bounded by their squares. Thus $\|(A-3)Bn\|_1\le2\Dt$ and induction proves the claim.
+
+For each block,
+\begin{equation}
+ Bg-m=\sigma[R(Bn-m)+E_p],\qquad
+ |Bg-m|\le3+B[g(g-1)] .
+\end{equation}
+The last inequality follows from the nonnegative squares $g^2$ and $(g-1)^2$ at all four sites. Whenever $Bn\ne m$, $|Bn-m|\ge1$. Since $g(g-1)\ge0$, the estimate
+$(R-3)|Bn-m|\le B[g(g-1)]+|E_p|$ also holds when $Bn=m$. Sum over origins and use $\sum|Bn-m|\ge4N|s|$ to obtain
+\begin{equation}
+ (R-3)N|s|\le X(g)+\frac{pR}{6}\Dt .
+ \label{eq:densitypen}
+\end{equation}
+
+\term{Pair estimate}
+We also need a bound on the original $X=X(n)$, rather than just $X(g)$. The elementary sharp inequality
+\begin{equation}
+ 9(P-1)+2D\ge0
+ \label{eq:sharp}
+\end{equation}
+has equality at $K$. To check it, let $c=|\cos((x-y)/2)|$, $d=|\cos((x+y)/2)|$. A lower bound for the left side divided by four is $15c^2+2d^2-9cd-4c^2d^2-4c^4$. For $c\le7/20$ this is at least $14c^2+3d^2/2-9cd\ge0$. For larger $c$ its minimum on $0\le d\le1$ occurs at $d=1$, giving $(1-c)(2c-1)^2(c+2)$. Now $P^p\ge1+p(P-1)\ge1-2pD/9$. Comparing nonuniform variances and using $\sum w_{\kk} D=\Dt/2$ gives
+\begin{equation}
+ X(n)\le X(g)+(p/9)\Dt+(R+1)N|s| .
+\end{equation}
+Here the discarded quadratic term is $-(R^2-1)Ns^2$, and $|1-2\rho|\le1$. Combine with Eq.~(\ref{eq:densitypen}) and $R+2\le2(R-3)$ to get
+\begin{equation}
+ N|s|+\Dt+X(n)\le3X(g)+(1+p/9+pR/3)\Dt .
+\end{equation}
+Thus Eq.~(\ref{eq:triplebound}) implies the uniform estimate
+\begin{equation}
+ \Ev_V(n)\ge N(e_\rho^o+c_p s)+w[N|s|+\Dt+X(n)],\quad
+ w=\min\left(\frac{v_M}3,\frac{b}{2(1+p/9+pR/3)}\right)>0 .
+ \label{eq:cusp}
+\end{equation}
+At $\nu=\rho$ and $\Ev_V=N e_\rho^o$ both $\Dt$ and $X$ must vanish. No bound on occupation per site was assumed.
+
+\subsection{Passing to positive measures}
+
+For every Gaussian width, Eq.~(\ref{eq:cusp}) holds at quarters with some $c_p,w$. Use the nonlinear estimate for $t\le3/4$ and Eq.~(\ref{eq:quarters}) for larger $t$. In the latter case $w=\min(2\delta,b/4,v_M-a+\delta)>0$ works. At thirds there is a parallel statement with $\Lt_m$ in place of $\Dt$. One can reserve half the triangle penalty in Eq.~(\ref{eq:thirds}) for the density term. For a fixed binary field the linear proof already integrates directly using the off-site majorant in Sec.~\ref{sec:linear}. For multiple occupations the exponent and the supporting slope can depend on the width.
+
+Here is a way to integrate without a measurable choice of those slopes. For each periodic test configuration $f$, possibly on a different torus, write
+\begin{equation}
+ s_f=\nu_f-\rho,\qquad
+ P_f=|s_f|+[\Dt(f)+X(f)]/N,\qquad
+ R_f(t)=\Ev_{g_t}(f)/N-e_\rho^o(g_t).
+\end{equation}
+The same construction applies with $\Lt_m$. For each $t$ there are a real $c_t$ and $w_t>0$ such that $R_f(t)\ge c_t s_f+w_tP_f$ for every $f$. Each $R_f$ is integrable for a summable full mixture, since each finite configuration is bounded and the total mass of the on-site term is finite.
+
+For $s_f=0$ use the test pair $(R_f,P_f)$. For $s_f>0>s_g$ use the pair
+\begin{equation}
+ (F,B)=\left(\frac{R_f}{s_f}-\frac{R_g}{s_g},
+              \frac{P_f}{s_f}-\frac{P_g}{s_g}\right).
+\end{equation}
+All such tests have $F(t)\ge w_t B$ with $B\ge0$. They admit a common $w>0$ after integration. Otherwise choose a sequence of tests with $B_j>0$ and $\int F_j/B_j\to0$. The countable infimum $\inf_j F_j(t)/B_j$ is measurable, positive on all positive widths and bounded by the first integrable member. Its integral against the nonzero positive measure is strictly positive, a contradiction. The zero-penalty tests need only nonnegativity. Accordingly all left slopes of $(\int R_f-wP_f)/s_f$ are bounded above by all right slopes. Both sides are nonempty by the constant empty and full binary fields. Choosing any separating slope proves Eq.~(\ref{eq:cusp}) for the mixture. This argument gives a single bound for all periods and all finite nonnegative integer test configurations.
+
+\term{Attainment and a common interval}
+On a finite torus with fixed integer particle number $j$, occupations are automatically bounded by $j$. A minimizing configuration exists in any nonempty sector, including for an unrestricted site. At each compatible $\rho\in(0,1)$, the neighboring sectors are nonempty even with a hard core. On subtracting the origin and dividing by two, the previous inequality gives a physical gap at least $w$. One may use a closed interval of any smaller width, for instance $w/2$, leaving a strict density penalty. The same center works in the stationary problem by Sec.~\ref{sec:infinite}.
+
+\proofkey{\code{TripleFourier}, \code{TripleVariance}, \code{TripleDrift}, \code{TripleCompress}, \code{HubbardTight}, \code{TriplePair}, \code{TripleCharge}, \code{TripleUniform}, \code{TripleSecants}, \code{TriplePlateauMix}, \code{TripleResults}, \code{TripleCanonical}, \code{Interval}, \code{Crystals}.}

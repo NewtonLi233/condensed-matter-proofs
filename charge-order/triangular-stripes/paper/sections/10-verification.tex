@@ -1,0 +1,24 @@
+\section{Formal verification}\label{sec:verify}
+
+The entry point is \code{Stripe.lean}. The main theorem \code{Stripe.universal_crystals} takes an explicit positive measure representation at every lattice displacement, absolute summability and a positive nearest-neighbor interaction. Its conclusion \code{CertifiedCrystals} combines the periodic classification, minimality in open boxes for binary fields, rigidity and intervals of chemical potential for stationary integer fields, and positive lower bounds on the canonical charge gaps. A cap may be imposed on the occupation as long as all binary fields are admitted. The chemical-potential interval does not depend on the size of the torus.
+
+\begin{center}
+\begin{tabular}{ll}
+\hline\hline
+Result & Theorem after the \code{Stripe.} prefix\\\hline
+Gaussian inequalities & \code{gaussian_supports}, \code{corner_supports}\\
+Integral powers & \code{gaussian_triple_low}, \code{gaussian_triple_mid}\\
+Mixtures without on-site term, Ising model & \code{positive_measure_five}, \code{ising_power}\\
+Full interaction and orbitals & \code{universal_crystals}, \code{projected_crystals}\\
+Gaps with unrestricted occupations & \code{measure_integer_gaps}, \code{FiveWindows.canonical}\\
+Screened orbitals & \code{smearedGate_orbital_images}\\
+Threshold and orbital scaling & \code{hubbard_two_thirds_threshold}, \code{Smear.lambda_asymptotic_closed}\\
+Stationary two-flavor result & \code{OccupationLaw.two_thirds_window}\\
+Neutralized inverse powers & \code{neutral_box_ground_states}, \code{neutral_coulomb_stripes}\\
+Neutralized sector comparison & \code{neutral_sector_crossing}, \code{neutral_no_M_above}\\\hline\hline
+\end{tabular}
+\end{center}
+
+The project pins Lean~4.19.0 and a mathlib revision~\cite{Lean,Mathlib}. The script \code{scripts/verify.py} compiles every module from source in a new directory with warnings treated as errors, replays all declarations with the Lean kernel in an environment that contains only the external imports, and lists the axioms of every theorem. Only \code{propext}, \code{Classical.choice} and \code{Quot.sound} occur. The polynomial comparisons of Secs.~\ref{sec:reciprocal} and \ref{sec:corner} are checked with exact rational numbers.
+
+Three scripts test the results numerically without using the proofs. \code{data/bounds.py} evaluates the three Fourier inequalities of Sec.~\ref{sec:model} with the coefficients given above on a mesh of wave vectors. \code{data/enumerate_cells.py} computes the energies of all patterns with up to 16 sites per cell. \code{data/several_charges.py} does this for up to three charges per site and 9 sites per cell, and for the transition at filling $2/3$.

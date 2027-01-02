@@ -56,6 +56,14 @@ Each entry takes one precise question, answers it, and gives everything needed t
     <td align="center">2027&#8209;01&#8209;01</td>
   </tr>
 </tbody>
+<tbody>
+  <tr>
+    <td><a href="charge-order/triangular-stripes/">Six stripes at half filling of the triangular lattice</a></td>
+    <td>If charges on a half-filled triangular lattice repel each other as 1/<i>r</i><sup>&alpha;</sup> with &alpha;&nbsp;&gt;&nbsp;2, exactly six patterns have the lowest energy, and all of them are straight stripes. The same holds between two metal gates at any distance.</td>
+    <td align="center">Main theorems</td>
+    <td align="center">2027&#8209;01&#8209;02</td>
+  </tr>
+</tbody>
 </table>
 
 <!-- GitHub shades every second row of a tbody. A topic row shares a tbody with the row above it, all other rows have their own. -->
